@@ -1,0 +1,90 @@
+{
+  "schema_version": 2,
+  "region": "global_dc",
+  "builds": [
+    {
+      "version": "OS3.0.304.0.WNEMIDC",
+      "build_date": "2026-10-20",
+      "android": "16.0",
+      "hyperos": "3.1",
+      "filename": "degas_dc_global_images_OS3.0.304.0.WNEMIDC_20261020.0000.00_16.0_global_dc_339bf3af5f.tgz",
+      "md5_prefix": "339bf3af5f",
+      "md5": null,
+      "sha256": null,
+      "size_bytes": 7311615780,
+      "status": "pending",
+      "release_tag": null,
+      "released_at": null
+    },
+    {
+      "version": "OS3.0.6.0.WNEMIDC",
+      "build_date": "2026-03-21",
+      "android": "16.0",
+      "hyperos": "3.0",
+      "filename": "degas_dc_global_images_OS3.0.6.0.WNEMIDC_20260321.0000.00_16.0_global_dc_6141a76109.tgz",
+      "md5_prefix": "6141a76109",
+      "md5": "6141a76109d491c4aa3e38f75223f04b",
+      "sha256": null,
+      "size_bytes": 7234884382,
+      "status": "pending",
+      "release_tag": null,
+      "released_at": null
+    },
+    {
+      "version": "OS3.0.3.0.WNEMIDC",
+      "build_date": "2026-01-07",
+      "android": "16.0",
+      "hyperos": "3.0",
+      "filename": "degas_dc_global_images_OS3.0.3.0.WNEMIDC_20260107.0000.00_16.0_global_dc_21e245542e.tgz",
+      "md5_prefix": "21e245542e",
+      "md5": "21e245542e4ad6dc562eb2d05eeace2a",
+      "sha256": null,
+      "size_bytes": 7238927944,
+      "status": "pending",
+      "release_tag": null,
+      "released_at": null
+    },
+    {
+      "version": "OS2.0.8.0.VNEMIDC",
+      "build_date": "2025-04-28",
+      "android": "15.0",
+      "hyperos": "2.0",
+      "filename": "degas_dc_global_images_OS2.0.8.0.VNEMIDC_20250428.0000.00_15.0_global_dc_ff7a928061.tgz",
+      "md5_prefix": "ff7a928061",
+      "md5": "ff7a928061c359e90bcd542378d794c3",
+      "sha256": null,
+      "size_bytes": 6822703158,
+      "status": "pending",
+      "release_tag": null,
+      "released_at": null
+    },
+    {
+      "version": "OS2.0.5.0.VNEMIDC",
+      "build_date": "2025-01-09",
+      "android": "15.0",
+      "hyperos": "2.0",
+      "filename": "degas_dc_global_images_OS2.0.5.0.VNEMIDC_20250109.0000.00_15.0_global_dc_25289577d7.tgz",
+      "md5_prefix": "25289577d7",
+      "md5": "25289577d701899cad526196b549415a",
+      "sha256": null,
+      "size_bytes": 6820413769,
+      "status": "pending",
+      "release_tag": null,
+      "released_at": null
+    },
+    {
+      "version": "OS1.0.6.0.UNEMIDC",
+      "build_date": "2024-11-15",
+      "android": "14.0",
+      "hyperos": "1.0",
+      "filename": "degas_dc_global_images_OS1.0.6.0.UNEMIDC_20241115.0000.00_14.0_global_dc_77cb79d38d.tgz",
+      "md5_prefix": "77cb79d38d",
+      "md5": "77cb79d38d62ca124b5252fcac727b90",
+      "sha256": null,
+      "size_bytes": 6507352931,
+      "status": "pending",
+      "release_tag": null,
+      "released_at": null
+    }
+  ]
+}

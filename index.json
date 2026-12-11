@@ -1,0 +1,2525 @@
+{
+  "schema_version": 2,
+  "repository": "nicodotgit/android_firmware_xiaomi_degas",
+  "device": {
+    "codename": "degas",
+    "name": "Xiaomi 14T",
+    "soc": "MediaTek Dimensity 8300 Ultra (MT6897)"
+  },
+  "summary": {
+    "total_builds": 122,
+    "released_builds": 0
+  },
+  "regions": {
+    "global": {
+      "name": "Global",
+      "code": "MIXM",
+      "build_count": 19,
+      "released_count": 0,
+      "latest_version": "OS3.0.305.0.WNEMIXM",
+      "latest_released_version": null,
+      "builds": [
+        {
+          "version": "OS3.0.305.0.WNEMIXM",
+          "build_date": "2026-09-16",
+          "android": "16.0",
+          "hyperos": "3.1",
+          "filename": "degas_global_images_OS3.0.305.0.WNEMIXM_20260916.0000.00_16.0_global_dfdcd114cb.tgz",
+          "md5_prefix": "dfdcd114cb",
+          "md5": null,
+          "sha256": null,
+          "size_bytes": 8966479998,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS3.0.305.0.WNEMIXM/degas_global_images_OS3.0.305.0.WNEMIXM_20260916.0000.00_16.0_global_dfdcd114cb.tgz",
+            "https://bn.d.miui.com/OS3.0.305.0.WNEMIXM/degas_global_images_OS3.0.305.0.WNEMIXM_20260916.0000.00_16.0_global_dfdcd114cb.tgz"
+          ]
+        },
+        {
+          "version": "OS3.0.303.0.WNEMIXM",
+          "build_date": "2026-08-06",
+          "android": "16.0",
+          "hyperos": "3.1",
+          "filename": "degas_global_images_OS3.0.303.0.WNEMIXM_20260806.0000.00_16.0_global_f26ce211e9.tgz",
+          "md5_prefix": "f26ce211e9",
+          "md5": "f26ce211e9975f91f9d2843f895514c2",
+          "sha256": null,
+          "size_bytes": 8962134415,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS3.0.303.0.WNEMIXM/degas_global_images_OS3.0.303.0.WNEMIXM_20260806.0000.00_16.0_global_f26ce211e9.tgz",
+            "https://bn.d.miui.com/OS3.0.303.0.WNEMIXM/degas_global_images_OS3.0.303.0.WNEMIXM_20260806.0000.00_16.0_global_f26ce211e9.tgz"
+          ]
+        },
+        {
+          "version": "OS3.0.302.0.WNEMIXM",
+          "build_date": "2026-06-08",
+          "android": "16.0",
+          "hyperos": "3.1",
+          "filename": "degas_global_images_OS3.0.302.0.WNEMIXM_20260608.0000.00_16.0_global_2c86759df3.tgz",
+          "md5_prefix": "2c86759df3",
+          "md5": "2c86759df3b23755ecf2f61db5e2be2f",
+          "sha256": null,
+          "size_bytes": 8985936673,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS3.0.302.0.WNEMIXM/degas_global_images_OS3.0.302.0.WNEMIXM_20260608.0000.00_16.0_global_2c86759df3.tgz",
+            "https://bn.d.miui.com/OS3.0.302.0.WNEMIXM/degas_global_images_OS3.0.302.0.WNEMIXM_20260608.0000.00_16.0_global_2c86759df3.tgz"
+          ]
+        },
+        {
+          "version": "OS3.0.301.0.WNEMIXM",
+          "build_date": "2026-04-22",
+          "android": "16.0",
+          "hyperos": "3.1",
+          "filename": "degas_global_images_OS3.0.301.0.WNEMIXM_20260422.0000.00_16.0_global_4b6e5bb286.tgz",
+          "md5_prefix": "4b6e5bb286",
+          "md5": "4b6e5bb286d63805227d125f6b0ff4af",
+          "sha256": null,
+          "size_bytes": 8954442852,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS3.0.301.0.WNEMIXM/degas_global_images_OS3.0.301.0.WNEMIXM_20260422.0000.00_16.0_global_4b6e5bb286.tgz",
+            "https://bn.d.miui.com/OS3.0.301.0.WNEMIXM/degas_global_images_OS3.0.301.0.WNEMIXM_20260422.0000.00_16.0_global_4b6e5bb286.tgz"
+          ]
+        },
+        {
+          "version": "OS3.0.4.0.WNEMIXM",
+          "build_date": "2026-03-11",
+          "android": "16.0",
+          "hyperos": "3.0",
+          "filename": "degas_global_images_OS3.0.4.0.WNEMIXM_20260311.0000.00_16.0_global_c590f859b6.tgz",
+          "md5_prefix": "c590f859b6",
+          "md5": "c590f859b64db52d182a20985ef0022c",
+          "sha256": null,
+          "size_bytes": 8893872002,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS3.0.4.0.WNEMIXM/degas_global_images_OS3.0.4.0.WNEMIXM_20260311.0000.00_16.0_global_c590f859b6.tgz",
+            "https://bn.d.miui.com/OS3.0.4.0.WNEMIXM/degas_global_images_OS3.0.4.0.WNEMIXM_20260311.0000.00_16.0_global_c590f859b6.tgz"
+          ]
+        },
+        {
+          "version": "OS3.0.3.0.WNEMIXM",
+          "build_date": "2026-01-07",
+          "android": "16.0",
+          "hyperos": "3.0",
+          "filename": "degas_global_images_OS3.0.3.0.WNEMIXM_20260107.0000.00_16.0_global_fe0a65fc97.tgz",
+          "md5_prefix": "fe0a65fc97",
+          "md5": "fe0a65fc978d93bd735d35fcff13be17",
+          "sha256": null,
+          "size_bytes": 8922468637,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS3.0.3.0.WNEMIXM/degas_global_images_OS3.0.3.0.WNEMIXM_20260107.0000.00_16.0_global_fe0a65fc97.tgz",
+            "https://bn.d.miui.com/OS3.0.3.0.WNEMIXM/degas_global_images_OS3.0.3.0.WNEMIXM_20260107.0000.00_16.0_global_fe0a65fc97.tgz"
+          ]
+        },
+        {
+          "version": "OS2.0.208.0.VNEMIXM",
+          "build_date": "2025-12-17",
+          "android": "15.0",
+          "hyperos": "2.2",
+          "filename": "degas_global_images_OS2.0.208.0.VNEMIXM_20251217.0000.00_15.0_global_bf44d9d759.tgz",
+          "md5_prefix": "bf44d9d759",
+          "md5": "bf44d9d759da69713245e41383177ed0",
+          "sha256": null,
+          "size_bytes": 8516354793,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS2.0.208.0.VNEMIXM/degas_global_images_OS2.0.208.0.VNEMIXM_20251217.0000.00_15.0_global_bf44d9d759.tgz",
+            "https://bn.d.miui.com/OS2.0.208.0.VNEMIXM/degas_global_images_OS2.0.208.0.VNEMIXM_20251217.0000.00_15.0_global_bf44d9d759.tgz"
+          ]
+        },
+        {
+          "version": "OS2.0.206.0.VNEMIXM",
+          "build_date": "2025-11-13",
+          "android": "15.0",
+          "hyperos": "2.2",
+          "filename": "degas_global_images_OS2.0.206.0.VNEMIXM_20251113.0000.00_15.0_global_8b00d3e074.tgz",
+          "md5_prefix": "8b00d3e074",
+          "md5": "8b00d3e07447a3f8f786eece9492775c",
+          "sha256": null,
+          "size_bytes": 8515299579,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS2.0.206.0.VNEMIXM/degas_global_images_OS2.0.206.0.VNEMIXM_20251113.0000.00_15.0_global_8b00d3e074.tgz",
+            "https://bn.d.miui.com/OS2.0.206.0.VNEMIXM/degas_global_images_OS2.0.206.0.VNEMIXM_20251113.0000.00_15.0_global_8b00d3e074.tgz"
+          ]
+        },
+        {
+          "version": "OS2.0.205.0.VNEMIXM",
+          "build_date": "2025-10-15",
+          "android": "15.0",
+          "hyperos": "2.2",
+          "filename": "degas_global_images_OS2.0.205.0.VNEMIXM_20251015.0000.00_15.0_global_9329a66607.tgz",
+          "md5_prefix": "9329a66607",
+          "md5": "9329a66607fd1060e60be2187ce3af95",
+          "sha256": null,
+          "size_bytes": 8516409983,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS2.0.205.0.VNEMIXM/degas_global_images_OS2.0.205.0.VNEMIXM_20251015.0000.00_15.0_global_9329a66607.tgz",
+            "https://bn.d.miui.com/OS2.0.205.0.VNEMIXM/degas_global_images_OS2.0.205.0.VNEMIXM_20251015.0000.00_15.0_global_9329a66607.tgz"
+          ]
+        },
+        {
+          "version": "OS2.0.204.0.VNEMIXM",
+          "build_date": "2025-09-18",
+          "android": "15.0",
+          "hyperos": "2.2",
+          "filename": "degas_global_images_OS2.0.204.0.VNEMIXM_20250918.0000.00_15.0_global_69499db77e.tgz",
+          "md5_prefix": "69499db77e",
+          "md5": "69499db77e448e691787f0b6a0375a7f",
+          "sha256": null,
+          "size_bytes": 8515829239,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS2.0.204.0.VNEMIXM/degas_global_images_OS2.0.204.0.VNEMIXM_20250918.0000.00_15.0_global_69499db77e.tgz",
+            "https://bn.d.miui.com/OS2.0.204.0.VNEMIXM/degas_global_images_OS2.0.204.0.VNEMIXM_20250918.0000.00_15.0_global_69499db77e.tgz"
+          ]
+        },
+        {
+          "version": "OS2.0.203.0.VNEMIXM",
+          "build_date": "2025-08-13",
+          "android": "15.0",
+          "hyperos": "2.2",
+          "filename": "degas_global_images_OS2.0.203.0.VNEMIXM_20250813.0000.00_15.0_global_42421d4a10.tgz",
+          "md5_prefix": "42421d4a10",
+          "md5": "42421d4a106126e1703857e4895349d0",
+          "sha256": null,
+          "size_bytes": 8621949199,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS2.0.203.0.VNEMIXM/degas_global_images_OS2.0.203.0.VNEMIXM_20250813.0000.00_15.0_global_42421d4a10.tgz",
+            "https://bn.d.miui.com/OS2.0.203.0.VNEMIXM/degas_global_images_OS2.0.203.0.VNEMIXM_20250813.0000.00_15.0_global_42421d4a10.tgz"
+          ]
+        },
+        {
+          "version": "OS2.0.202.0.VNEMIXM",
+          "build_date": "2025-06-26",
+          "android": "15.0",
+          "hyperos": "2.2",
+          "filename": "degas_global_images_OS2.0.202.0.VNEMIXM_20250626.0000.00_15.0_global_bea07c0802.tgz",
+          "md5_prefix": "bea07c0802",
+          "md5": "bea07c0802259f74f61f42531e5b7e23",
+          "sha256": null,
+          "size_bytes": 8610279255,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS2.0.202.0.VNEMIXM/degas_global_images_OS2.0.202.0.VNEMIXM_20250626.0000.00_15.0_global_bea07c0802.tgz",
+            "https://bn.d.miui.com/OS2.0.202.0.VNEMIXM/degas_global_images_OS2.0.202.0.VNEMIXM_20250626.0000.00_15.0_global_bea07c0802.tgz"
+          ]
+        },
+        {
+          "version": "OS2.0.103.0.VNEMIXM",
+          "build_date": "2025-04-28",
+          "android": "15.0",
+          "hyperos": "2.1",
+          "filename": "degas_global_images_OS2.0.103.0.VNEMIXM_20250428.0000.00_15.0_global_513fde570d.tgz",
+          "md5_prefix": "513fde570d",
+          "md5": "513fde570df2d4d60cdc01cb8cd961e0",
+          "sha256": null,
+          "size_bytes": 8727147626,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS2.0.103.0.VNEMIXM/degas_global_images_OS2.0.103.0.VNEMIXM_20250428.0000.00_15.0_global_513fde570d.tgz",
+            "https://bn.d.miui.com/OS2.0.103.0.VNEMIXM/degas_global_images_OS2.0.103.0.VNEMIXM_20250428.0000.00_15.0_global_513fde570d.tgz"
+          ]
+        },
+        {
+          "version": "OS2.0.102.0.VNEMIXM",
+          "build_date": "2025-03-26",
+          "android": "15.0",
+          "hyperos": "2.1",
+          "filename": "degas_global_images_OS2.0.102.0.VNEMIXM_20250326.0000.00_15.0_global_9f81a16493.tgz",
+          "md5_prefix": "9f81a16493",
+          "md5": "9f81a16493bed68805c21f021043e9b4",
+          "sha256": null,
+          "size_bytes": 8709663576,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS2.0.102.0.VNEMIXM/degas_global_images_OS2.0.102.0.VNEMIXM_20250326.0000.00_15.0_global_9f81a16493.tgz",
+            "https://bn.d.miui.com/OS2.0.102.0.VNEMIXM/degas_global_images_OS2.0.102.0.VNEMIXM_20250326.0000.00_15.0_global_9f81a16493.tgz"
+          ]
+        },
+        {
+          "version": "OS2.0.3.0.VNEMIXM",
+          "build_date": "2025-01-23",
+          "android": "15.0",
+          "hyperos": "2.0",
+          "filename": "degas_global_images_OS2.0.3.0.VNEMIXM_20250123.0000.00_15.0_global_36823a8468.tgz",
+          "md5_prefix": "36823a8468",
+          "md5": "36823a8468f9a809d0724dd34ea8f497",
+          "sha256": null,
+          "size_bytes": 8679091262,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS2.0.3.0.VNEMIXM/degas_global_images_OS2.0.3.0.VNEMIXM_20250123.0000.00_15.0_global_36823a8468.tgz",
+            "https://bn.d.miui.com/OS2.0.3.0.VNEMIXM/degas_global_images_OS2.0.3.0.VNEMIXM_20250123.0000.00_15.0_global_36823a8468.tgz"
+          ]
+        },
+        {
+          "version": "OS2.0.2.0.VNEMIXM",
+          "build_date": "2024-12-19",
+          "android": "15.0",
+          "hyperos": "2.0",
+          "filename": "degas_global_images_OS2.0.2.0.VNEMIXM_20241219.0000.00_15.0_global_294e8195c3.tgz",
+          "md5_prefix": "294e8195c3",
+          "md5": "294e8195c3611d378e94251b3ab3dfbb",
+          "sha256": null,
+          "size_bytes": 8184171442,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS2.0.2.0.VNEMIXM/degas_global_images_OS2.0.2.0.VNEMIXM_20241219.0000.00_15.0_global_294e8195c3.tgz",
+            "https://bn.d.miui.com/OS2.0.2.0.VNEMIXM/degas_global_images_OS2.0.2.0.VNEMIXM_20241219.0000.00_15.0_global_294e8195c3.tgz"
+          ]
+        },
+        {
+          "version": "OS1.0.8.0.UNEMIXM",
+          "build_date": "2024-11-15",
+          "android": "14.0",
+          "hyperos": "1.0",
+          "filename": "degas_global_images_OS1.0.8.0.UNEMIXM_20241115.0000.00_14.0_global_11b273fa9b.tgz",
+          "md5_prefix": "11b273fa9b",
+          "md5": "11b273fa9bf56646e9236369251dc102",
+          "sha256": null,
+          "size_bytes": 7897492285,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS1.0.8.0.UNEMIXM/degas_global_images_OS1.0.8.0.UNEMIXM_20241115.0000.00_14.0_global_11b273fa9b.tgz",
+            "https://bn.d.miui.com/OS1.0.8.0.UNEMIXM/degas_global_images_OS1.0.8.0.UNEMIXM_20241115.0000.00_14.0_global_11b273fa9b.tgz"
+          ]
+        },
+        {
+          "version": "OS1.0.7.0.UNEMIXM",
+          "build_date": "2024-10-18",
+          "android": "14.0",
+          "hyperos": "1.0",
+          "filename": "degas_global_images_OS1.0.7.0.UNEMIXM_20241018.0000.00_14.0_global_0337322c8f.tgz",
+          "md5_prefix": "0337322c8f",
+          "md5": "0337322c8f63bd85a15531061c41547a",
+          "sha256": null,
+          "size_bytes": 8177086193,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS1.0.7.0.UNEMIXM/degas_global_images_OS1.0.7.0.UNEMIXM_20241018.0000.00_14.0_global_0337322c8f.tgz",
+            "https://bn.d.miui.com/OS1.0.7.0.UNEMIXM/degas_global_images_OS1.0.7.0.UNEMIXM_20241018.0000.00_14.0_global_0337322c8f.tgz"
+          ]
+        },
+        {
+          "version": "OS1.0.6.0.UNEMIXM",
+          "build_date": "2024-09-12",
+          "android": "14.0",
+          "hyperos": "1.0",
+          "filename": "degas_global_images_OS1.0.6.0.UNEMIXM_20240912.0000.00_14.0_global_6bd26d7ea8.tgz",
+          "md5_prefix": "6bd26d7ea8",
+          "md5": "6bd26d7ea8bd9cd1ac9081d9bad5ebc5",
+          "sha256": null,
+          "size_bytes": 8178719385,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS1.0.6.0.UNEMIXM/degas_global_images_OS1.0.6.0.UNEMIXM_20240912.0000.00_14.0_global_6bd26d7ea8.tgz",
+            "https://bn.d.miui.com/OS1.0.6.0.UNEMIXM/degas_global_images_OS1.0.6.0.UNEMIXM_20240912.0000.00_14.0_global_6bd26d7ea8.tgz"
+          ]
+        }
+      ]
+    },
+    "eea": {
+      "name": "Europe (EEA)",
+      "code": "EUXM",
+      "build_count": 21,
+      "released_count": 0,
+      "latest_version": "OS3.0.306.0.WNEEUXM",
+      "latest_released_version": null,
+      "builds": [
+        {
+          "version": "OS3.0.306.0.WNEEUXM",
+          "build_date": "2026-09-16",
+          "android": "16.0",
+          "hyperos": "3.1",
+          "filename": "degas_eea_global_images_OS3.0.306.0.WNEEUXM_20260916.0000.00_16.0_eea_be2619498d.tgz",
+          "md5_prefix": "be2619498d",
+          "md5": "be2619498d5ab3e8420aeb9d8d2f55ee",
+          "sha256": null,
+          "size_bytes": 8379050383,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS3.0.306.0.WNEEUXM/degas_eea_global_images_OS3.0.306.0.WNEEUXM_20260916.0000.00_16.0_eea_be2619498d.tgz",
+            "https://bn.d.miui.com/OS3.0.306.0.WNEEUXM/degas_eea_global_images_OS3.0.306.0.WNEEUXM_20260916.0000.00_16.0_eea_be2619498d.tgz"
+          ]
+        },
+        {
+          "version": "OS3.0.305.0.WNEEUXM",
+          "build_date": "2026-07-28",
+          "android": "16.0",
+          "hyperos": "3.1",
+          "filename": "degas_eea_global_images_OS3.0.305.0.WNEEUXM_20260728.0000.00_16.0_eea_1914a77a6d.tgz",
+          "md5_prefix": "1914a77a6d",
+          "md5": "1914a77a6d58060a2931662c2bae486a",
+          "sha256": null,
+          "size_bytes": 8374662432,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS3.0.305.0.WNEEUXM/degas_eea_global_images_OS3.0.305.0.WNEEUXM_20260728.0000.00_16.0_eea_1914a77a6d.tgz",
+            "https://bn.d.miui.com/OS3.0.305.0.WNEEUXM/degas_eea_global_images_OS3.0.305.0.WNEEUXM_20260728.0000.00_16.0_eea_1914a77a6d.tgz"
+          ]
+        },
+        {
+          "version": "OS3.0.304.0.WNEEUXM",
+          "build_date": "2026-07-10",
+          "android": "16.0",
+          "hyperos": "3.1",
+          "filename": "degas_eea_global_images_OS3.0.304.0.WNEEUXM_20260710.0000.00_16.0_eea_d47994093d.tgz",
+          "md5_prefix": "d47994093d",
+          "md5": null,
+          "sha256": null,
+          "size_bytes": 8374671836,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS3.0.304.0.WNEEUXM/degas_eea_global_images_OS3.0.304.0.WNEEUXM_20260710.0000.00_16.0_eea_d47994093d.tgz",
+            "https://bn.d.miui.com/OS3.0.304.0.WNEEUXM/degas_eea_global_images_OS3.0.304.0.WNEEUXM_20260710.0000.00_16.0_eea_d47994093d.tgz"
+          ]
+        },
+        {
+          "version": "OS3.0.303.0.WNEEUXM",
+          "build_date": "2026-05-20",
+          "android": "16.0",
+          "hyperos": "3.1",
+          "filename": "degas_eea_global_images_OS3.0.303.0.WNEEUXM_20260520.0000.00_16.0_eea_99e5b08e91.tgz",
+          "md5_prefix": "99e5b08e91",
+          "md5": "99e5b08e917e40daf63e5e6e81641984",
+          "sha256": null,
+          "size_bytes": 8340016181,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS3.0.303.0.WNEEUXM/degas_eea_global_images_OS3.0.303.0.WNEEUXM_20260520.0000.00_16.0_eea_99e5b08e91.tgz",
+            "https://bn.d.miui.com/OS3.0.303.0.WNEEUXM/degas_eea_global_images_OS3.0.303.0.WNEEUXM_20260520.0000.00_16.0_eea_99e5b08e91.tgz"
+          ]
+        },
+        {
+          "version": "OS3.0.302.0.WNEEUXM",
+          "build_date": "2026-04-16",
+          "android": "16.0",
+          "hyperos": "3.1",
+          "filename": "degas_eea_global_images_OS3.0.302.0.WNEEUXM_20260416.0000.00_16.0_eea_bfbaffc36a.tgz",
+          "md5_prefix": "bfbaffc36a",
+          "md5": "bfbaffc36ab1fc813a4a88f6b8629018",
+          "sha256": null,
+          "size_bytes": 8339645449,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS3.0.302.0.WNEEUXM/degas_eea_global_images_OS3.0.302.0.WNEEUXM_20260416.0000.00_16.0_eea_bfbaffc36a.tgz",
+            "https://bn.d.miui.com/OS3.0.302.0.WNEEUXM/degas_eea_global_images_OS3.0.302.0.WNEEUXM_20260416.0000.00_16.0_eea_bfbaffc36a.tgz"
+          ]
+        },
+        {
+          "version": "OS3.0.9.0.WNEEUXM",
+          "build_date": "2026-02-04",
+          "android": "16.0",
+          "hyperos": "3.0",
+          "filename": "degas_eea_global_images_OS3.0.9.0.WNEEUXM_20260204.0000.00_16.0_eea_3a20a1a685.tgz",
+          "md5_prefix": "3a20a1a685",
+          "md5": "3a20a1a6853040a82311c7a6477c590f",
+          "sha256": null,
+          "size_bytes": 8306033691,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS3.0.9.0.WNEEUXM/degas_eea_global_images_OS3.0.9.0.WNEEUXM_20260204.0000.00_16.0_eea_3a20a1a685.tgz",
+            "https://bn.d.miui.com/OS3.0.9.0.WNEEUXM/degas_eea_global_images_OS3.0.9.0.WNEEUXM_20260204.0000.00_16.0_eea_3a20a1a685.tgz"
+          ]
+        },
+        {
+          "version": "OS3.0.8.0.WNEEUXM",
+          "build_date": "2026-01-27",
+          "android": "16.0",
+          "hyperos": "3.0",
+          "filename": "degas_eea_global_images_OS3.0.8.0.WNEEUXM_20260127.0000.00_16.0_eea_be487b9a39.tgz",
+          "md5_prefix": "be487b9a39",
+          "md5": null,
+          "sha256": null,
+          "size_bytes": 8306067085,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS3.0.8.0.WNEEUXM/degas_eea_global_images_OS3.0.8.0.WNEEUXM_20260127.0000.00_16.0_eea_be487b9a39.tgz",
+            "https://bn.d.miui.com/OS3.0.8.0.WNEEUXM/degas_eea_global_images_OS3.0.8.0.WNEEUXM_20260127.0000.00_16.0_eea_be487b9a39.tgz"
+          ]
+        },
+        {
+          "version": "OS3.0.6.0.WNEEUXM",
+          "build_date": "2026-01-04",
+          "android": "16.0",
+          "hyperos": "3.0",
+          "filename": "degas_eea_global_images_OS3.0.6.0.WNEEUXM_20260104.0000.00_16.0_eea_ffda60ba70.tgz",
+          "md5_prefix": "ffda60ba70",
+          "md5": null,
+          "sha256": null,
+          "size_bytes": 8305591876,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS3.0.6.0.WNEEUXM/degas_eea_global_images_OS3.0.6.0.WNEEUXM_20260104.0000.00_16.0_eea_ffda60ba70.tgz",
+            "https://bn.d.miui.com/OS3.0.6.0.WNEEUXM/degas_eea_global_images_OS3.0.6.0.WNEEUXM_20260104.0000.00_16.0_eea_ffda60ba70.tgz"
+          ]
+        },
+        {
+          "version": "OS3.0.4.0.WNEEUXM",
+          "build_date": "2025-11-26",
+          "android": "16.0",
+          "hyperos": "3.0",
+          "filename": "degas_eea_global_images_OS3.0.4.0.WNEEUXM_20251126.0000.00_16.0_eea_ea39769fd6.tgz",
+          "md5_prefix": "ea39769fd6",
+          "md5": "ea39769fd6d498a041c316fec49db5df",
+          "sha256": null,
+          "size_bytes": 8233507518,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS3.0.4.0.WNEEUXM/degas_eea_global_images_OS3.0.4.0.WNEEUXM_20251126.0000.00_16.0_eea_ea39769fd6.tgz",
+            "https://bn.d.miui.com/OS3.0.4.0.WNEEUXM/degas_eea_global_images_OS3.0.4.0.WNEEUXM_20251126.0000.00_16.0_eea_ea39769fd6.tgz"
+          ]
+        },
+        {
+          "version": "OS2.0.207.0.VNEEUXM",
+          "build_date": "2025-10-10",
+          "android": "15.0",
+          "hyperos": "2.2",
+          "filename": "degas_eea_global_images_OS2.0.207.0.VNEEUXM_20251010.0000.00_15.0_eea_45d24a9714.tgz",
+          "md5_prefix": "45d24a9714",
+          "md5": "45d24a9714abed9eec0589ba6c008e27",
+          "sha256": null,
+          "size_bytes": 7925928513,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS2.0.207.0.VNEEUXM/degas_eea_global_images_OS2.0.207.0.VNEEUXM_20251010.0000.00_15.0_eea_45d24a9714.tgz",
+            "https://bn.d.miui.com/OS2.0.207.0.VNEEUXM/degas_eea_global_images_OS2.0.207.0.VNEEUXM_20251010.0000.00_15.0_eea_45d24a9714.tgz"
+          ]
+        },
+        {
+          "version": "OS2.0.206.0.VNEEUXM",
+          "build_date": "2025-09-03",
+          "android": "15.0",
+          "hyperos": "2.2",
+          "filename": "degas_eea_global_images_OS2.0.206.0.VNEEUXM_20250903.0000.00_15.0_eea_bedd50c74e.tgz",
+          "md5_prefix": "bedd50c74e",
+          "md5": "bedd50c74ee0b59e9942710413507e5f",
+          "sha256": null,
+          "size_bytes": 7922496970,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS2.0.206.0.VNEEUXM/degas_eea_global_images_OS2.0.206.0.VNEEUXM_20250903.0000.00_15.0_eea_bedd50c74e.tgz",
+            "https://bn.d.miui.com/OS2.0.206.0.VNEEUXM/degas_eea_global_images_OS2.0.206.0.VNEEUXM_20250903.0000.00_15.0_eea_bedd50c74e.tgz"
+          ]
+        },
+        {
+          "version": "OS2.0.205.0.VNEEUXM",
+          "build_date": "2025-08-13",
+          "android": "15.0",
+          "hyperos": "2.2",
+          "filename": "degas_eea_global_images_OS2.0.205.0.VNEEUXM_20250813.0000.00_15.0_eea_f3e2ef6e53.tgz",
+          "md5_prefix": "f3e2ef6e53",
+          "md5": "f3e2ef6e530550566afbc2b2ef96002a",
+          "sha256": null,
+          "size_bytes": 8029413660,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS2.0.205.0.VNEEUXM/degas_eea_global_images_OS2.0.205.0.VNEEUXM_20250813.0000.00_15.0_eea_f3e2ef6e53.tgz",
+            "https://bn.d.miui.com/OS2.0.205.0.VNEEUXM/degas_eea_global_images_OS2.0.205.0.VNEEUXM_20250813.0000.00_15.0_eea_f3e2ef6e53.tgz"
+          ]
+        },
+        {
+          "version": "OS2.0.204.0.VNEEUXM",
+          "build_date": "2025-07-15",
+          "android": "15.0",
+          "hyperos": "2.2",
+          "filename": "degas_eea_global_images_OS2.0.204.0.VNEEUXM_20250715.0000.00_15.0_eea_33673809da.tgz",
+          "md5_prefix": "33673809da",
+          "md5": "33673809daf691eebed0cb63bbb516ab",
+          "sha256": null,
+          "size_bytes": 8023154919,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS2.0.204.0.VNEEUXM/degas_eea_global_images_OS2.0.204.0.VNEEUXM_20250715.0000.00_15.0_eea_33673809da.tgz",
+            "https://bn.d.miui.com/OS2.0.204.0.VNEEUXM/degas_eea_global_images_OS2.0.204.0.VNEEUXM_20250715.0000.00_15.0_eea_33673809da.tgz"
+          ]
+        },
+        {
+          "version": "OS2.0.203.0.VNEEUXM",
+          "build_date": "2025-06-17",
+          "android": "15.0",
+          "hyperos": "2.2",
+          "filename": "degas_eea_global_images_OS2.0.203.0.VNEEUXM_20250617.0000.00_15.0_eea_9c9bb0aa8b.tgz",
+          "md5_prefix": "9c9bb0aa8b",
+          "md5": "9c9bb0aa8b1676ad809e03d4bfb1c512",
+          "sha256": null,
+          "size_bytes": 8150752773,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS2.0.203.0.VNEEUXM/degas_eea_global_images_OS2.0.203.0.VNEEUXM_20250617.0000.00_15.0_eea_9c9bb0aa8b.tgz",
+            "https://bn.d.miui.com/OS2.0.203.0.VNEEUXM/degas_eea_global_images_OS2.0.203.0.VNEEUXM_20250617.0000.00_15.0_eea_9c9bb0aa8b.tgz"
+          ]
+        },
+        {
+          "version": "OS2.0.105.0.VNEEUXM",
+          "build_date": "2025-04-18",
+          "android": "15.0",
+          "hyperos": "2.1",
+          "filename": "degas_eea_global_images_OS2.0.105.0.VNEEUXM_20250418.0000.00_15.0_eea_c346f8cc87.tgz",
+          "md5_prefix": "c346f8cc87",
+          "md5": "c346f8cc8767e5506a5295c1ea590e4e",
+          "sha256": null,
+          "size_bytes": 8086061153,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS2.0.105.0.VNEEUXM/degas_eea_global_images_OS2.0.105.0.VNEEUXM_20250418.0000.00_15.0_eea_c346f8cc87.tgz",
+            "https://bn.d.miui.com/OS2.0.105.0.VNEEUXM/degas_eea_global_images_OS2.0.105.0.VNEEUXM_20250418.0000.00_15.0_eea_c346f8cc87.tgz"
+          ]
+        },
+        {
+          "version": "OS2.0.103.0.VNEEUXM",
+          "build_date": "2025-03-13",
+          "android": "15.0",
+          "hyperos": "2.1",
+          "filename": "degas_eea_global_images_OS2.0.103.0.VNEEUXM_20250313.0000.00_15.0_eea_3f5bf4f474.tgz",
+          "md5_prefix": "3f5bf4f474",
+          "md5": "3f5bf4f474be8bb57ef1faae8af560e3",
+          "sha256": null,
+          "size_bytes": 8078206076,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS2.0.103.0.VNEEUXM/degas_eea_global_images_OS2.0.103.0.VNEEUXM_20250313.0000.00_15.0_eea_3f5bf4f474.tgz",
+            "https://bn.d.miui.com/OS2.0.103.0.VNEEUXM/degas_eea_global_images_OS2.0.103.0.VNEEUXM_20250313.0000.00_15.0_eea_3f5bf4f474.tgz"
+          ]
+        },
+        {
+          "version": "OS2.0.5.0.VNEEUXM",
+          "build_date": "2025-01-20",
+          "android": "15.0",
+          "hyperos": "2.0",
+          "filename": "degas_eea_global_images_OS2.0.5.0.VNEEUXM_20250120.0000.00_15.0_eea_320d1f79a8.tgz",
+          "md5_prefix": "320d1f79a8",
+          "md5": "320d1f79a8045e365b1053dd7f346fac",
+          "sha256": null,
+          "size_bytes": 8133890727,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS2.0.5.0.VNEEUXM/degas_eea_global_images_OS2.0.5.0.VNEEUXM_20250120.0000.00_15.0_eea_320d1f79a8.tgz",
+            "https://bn.d.miui.com/OS2.0.5.0.VNEEUXM/degas_eea_global_images_OS2.0.5.0.VNEEUXM_20250120.0000.00_15.0_eea_320d1f79a8.tgz"
+          ]
+        },
+        {
+          "version": "OS2.0.2.0.VNEEUXM",
+          "build_date": "2024-11-27",
+          "android": "15.0",
+          "hyperos": "2.0",
+          "filename": "degas_eea_global_images_OS2.0.2.0.VNEEUXM_20241127.0000.00_15.0_eea_efc0929e69.tgz",
+          "md5_prefix": "efc0929e69",
+          "md5": "efc0929e69e69425d4e76fe106aa6a63",
+          "sha256": null,
+          "size_bytes": 7835114494,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS2.0.2.0.VNEEUXM/degas_eea_global_images_OS2.0.2.0.VNEEUXM_20241127.0000.00_15.0_eea_efc0929e69.tgz",
+            "https://bn.d.miui.com/OS2.0.2.0.VNEEUXM/degas_eea_global_images_OS2.0.2.0.VNEEUXM_20241127.0000.00_15.0_eea_efc0929e69.tgz"
+          ]
+        },
+        {
+          "version": "OS1.0.12.0.UNEEUXM",
+          "build_date": "2024-11-15",
+          "android": "14.0",
+          "hyperos": "1.0",
+          "filename": "degas_eea_global_images_OS1.0.12.0.UNEEUXM_20241115.0000.00_14.0_eea_1ac4b87319.tgz",
+          "md5_prefix": "1ac4b87319",
+          "md5": null,
+          "sha256": null,
+          "size_bytes": 7465142023,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS1.0.12.0.UNEEUXM/degas_eea_global_images_OS1.0.12.0.UNEEUXM_20241115.0000.00_14.0_eea_1ac4b87319.tgz",
+            "https://bn.d.miui.com/OS1.0.12.0.UNEEUXM/degas_eea_global_images_OS1.0.12.0.UNEEUXM_20241115.0000.00_14.0_eea_1ac4b87319.tgz"
+          ]
+        },
+        {
+          "version": "OS1.0.11.0.UNEEUXM",
+          "build_date": "2024-10-18",
+          "android": "14.0",
+          "hyperos": "1.0",
+          "filename": "degas_eea_global_images_OS1.0.11.0.UNEEUXM_20241018.0000.00_14.0_eea_00f04d6ea0.tgz",
+          "md5_prefix": "00f04d6ea0",
+          "md5": "00f04d6ea048d1886601a900e0a5628b",
+          "sha256": null,
+          "size_bytes": 7741254775,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS1.0.11.0.UNEEUXM/degas_eea_global_images_OS1.0.11.0.UNEEUXM_20241018.0000.00_14.0_eea_00f04d6ea0.tgz",
+            "https://bn.d.miui.com/OS1.0.11.0.UNEEUXM/degas_eea_global_images_OS1.0.11.0.UNEEUXM_20241018.0000.00_14.0_eea_00f04d6ea0.tgz"
+          ]
+        },
+        {
+          "version": "OS1.0.10.0.UNEEUXM",
+          "build_date": "2024-09-10",
+          "android": "14.0",
+          "hyperos": "1.0",
+          "filename": "degas_eea_global_images_OS1.0.10.0.UNEEUXM_20240910.0000.00_14.0_eea_a19881c518.tgz",
+          "md5_prefix": "a19881c518",
+          "md5": "a19881c518775b1e5a92fca0008ce909",
+          "sha256": null,
+          "size_bytes": 7630669775,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS1.0.10.0.UNEEUXM/degas_eea_global_images_OS1.0.10.0.UNEEUXM_20240910.0000.00_14.0_eea_a19881c518.tgz",
+            "https://bn.d.miui.com/OS1.0.10.0.UNEEUXM/degas_eea_global_images_OS1.0.10.0.UNEEUXM_20240910.0000.00_14.0_eea_a19881c518.tgz"
+          ]
+        }
+      ]
+    },
+    "global_dc": {
+      "name": "Global DC",
+      "code": "MIDC",
+      "build_count": 6,
+      "released_count": 0,
+      "latest_version": "OS3.0.304.0.WNEMIDC",
+      "latest_released_version": null,
+      "builds": [
+        {
+          "version": "OS3.0.304.0.WNEMIDC",
+          "build_date": "2026-10-20",
+          "android": "16.0",
+          "hyperos": "3.1",
+          "filename": "degas_dc_global_images_OS3.0.304.0.WNEMIDC_20261020.0000.00_16.0_global_dc_339bf3af5f.tgz",
+          "md5_prefix": "339bf3af5f",
+          "md5": null,
+          "sha256": null,
+          "size_bytes": 7311615780,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS3.0.304.0.WNEMIDC/degas_dc_global_images_OS3.0.304.0.WNEMIDC_20261020.0000.00_16.0_global_dc_339bf3af5f.tgz",
+            "https://bn.d.miui.com/OS3.0.304.0.WNEMIDC/degas_dc_global_images_OS3.0.304.0.WNEMIDC_20261020.0000.00_16.0_global_dc_339bf3af5f.tgz"
+          ]
+        },
+        {
+          "version": "OS3.0.6.0.WNEMIDC",
+          "build_date": "2026-03-21",
+          "android": "16.0",
+          "hyperos": "3.0",
+          "filename": "degas_dc_global_images_OS3.0.6.0.WNEMIDC_20260321.0000.00_16.0_global_dc_6141a76109.tgz",
+          "md5_prefix": "6141a76109",
+          "md5": "6141a76109d491c4aa3e38f75223f04b",
+          "sha256": null,
+          "size_bytes": 7234884382,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS3.0.6.0.WNEMIDC/degas_dc_global_images_OS3.0.6.0.WNEMIDC_20260321.0000.00_16.0_global_dc_6141a76109.tgz",
+            "https://bn.d.miui.com/OS3.0.6.0.WNEMIDC/degas_dc_global_images_OS3.0.6.0.WNEMIDC_20260321.0000.00_16.0_global_dc_6141a76109.tgz"
+          ]
+        },
+        {
+          "version": "OS3.0.3.0.WNEMIDC",
+          "build_date": "2026-01-07",
+          "android": "16.0",
+          "hyperos": "3.0",
+          "filename": "degas_dc_global_images_OS3.0.3.0.WNEMIDC_20260107.0000.00_16.0_global_dc_21e245542e.tgz",
+          "md5_prefix": "21e245542e",
+          "md5": "21e245542e4ad6dc562eb2d05eeace2a",
+          "sha256": null,
+          "size_bytes": 7238927944,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS3.0.3.0.WNEMIDC/degas_dc_global_images_OS3.0.3.0.WNEMIDC_20260107.0000.00_16.0_global_dc_21e245542e.tgz",
+            "https://bn.d.miui.com/OS3.0.3.0.WNEMIDC/degas_dc_global_images_OS3.0.3.0.WNEMIDC_20260107.0000.00_16.0_global_dc_21e245542e.tgz"
+          ]
+        },
+        {
+          "version": "OS2.0.8.0.VNEMIDC",
+          "build_date": "2025-04-28",
+          "android": "15.0",
+          "hyperos": "2.0",
+          "filename": "degas_dc_global_images_OS2.0.8.0.VNEMIDC_20250428.0000.00_15.0_global_dc_ff7a928061.tgz",
+          "md5_prefix": "ff7a928061",
+          "md5": "ff7a928061c359e90bcd542378d794c3",
+          "sha256": null,
+          "size_bytes": 6822703158,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS2.0.8.0.VNEMIDC/degas_dc_global_images_OS2.0.8.0.VNEMIDC_20250428.0000.00_15.0_global_dc_ff7a928061.tgz",
+            "https://bn.d.miui.com/OS2.0.8.0.VNEMIDC/degas_dc_global_images_OS2.0.8.0.VNEMIDC_20250428.0000.00_15.0_global_dc_ff7a928061.tgz"
+          ]
+        },
+        {
+          "version": "OS2.0.5.0.VNEMIDC",
+          "build_date": "2025-01-09",
+          "android": "15.0",
+          "hyperos": "2.0",
+          "filename": "degas_dc_global_images_OS2.0.5.0.VNEMIDC_20250109.0000.00_15.0_global_dc_25289577d7.tgz",
+          "md5_prefix": "25289577d7",
+          "md5": "25289577d701899cad526196b549415a",
+          "sha256": null,
+          "size_bytes": 6820413769,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS2.0.5.0.VNEMIDC/degas_dc_global_images_OS2.0.5.0.VNEMIDC_20250109.0000.00_15.0_global_dc_25289577d7.tgz",
+            "https://bn.d.miui.com/OS2.0.5.0.VNEMIDC/degas_dc_global_images_OS2.0.5.0.VNEMIDC_20250109.0000.00_15.0_global_dc_25289577d7.tgz"
+          ]
+        },
+        {
+          "version": "OS1.0.6.0.UNEMIDC",
+          "build_date": "2024-11-15",
+          "android": "14.0",
+          "hyperos": "1.0",
+          "filename": "degas_dc_global_images_OS1.0.6.0.UNEMIDC_20241115.0000.00_14.0_global_dc_77cb79d38d.tgz",
+          "md5_prefix": "77cb79d38d",
+          "md5": "77cb79d38d62ca124b5252fcac727b90",
+          "sha256": null,
+          "size_bytes": 6507352931,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS1.0.6.0.UNEMIDC/degas_dc_global_images_OS1.0.6.0.UNEMIDC_20241115.0000.00_14.0_global_dc_77cb79d38d.tgz",
+            "https://bn.d.miui.com/OS1.0.6.0.UNEMIDC/degas_dc_global_images_OS1.0.6.0.UNEMIDC_20241115.0000.00_14.0_global_dc_77cb79d38d.tgz"
+          ]
+        }
+      ]
+    },
+    "id": {
+      "name": "Indonesia",
+      "code": "IDXM",
+      "build_count": 18,
+      "released_count": 0,
+      "latest_version": "OS3.0.305.0.WNEIDXM",
+      "latest_released_version": null,
+      "builds": [
+        {
+          "version": "OS3.0.305.0.WNEIDXM",
+          "build_date": "2026-09-28",
+          "android": "16.0",
+          "hyperos": "3.1",
+          "filename": "degas_id_global_images_OS3.0.305.0.WNEIDXM_20260928.0000.00_16.0_id_d11ac9d4cc.tgz",
+          "md5_prefix": "d11ac9d4cc",
+          "md5": null,
+          "sha256": null,
+          "size_bytes": 8262238767,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS3.0.305.0.WNEIDXM/degas_id_global_images_OS3.0.305.0.WNEIDXM_20260928.0000.00_16.0_id_d11ac9d4cc.tgz",
+            "https://bn.d.miui.com/OS3.0.305.0.WNEIDXM/degas_id_global_images_OS3.0.305.0.WNEIDXM_20260928.0000.00_16.0_id_d11ac9d4cc.tgz"
+          ]
+        },
+        {
+          "version": "OS3.0.304.0.WNEIDXM",
+          "build_date": "2026-07-10",
+          "android": "16.0",
+          "hyperos": "3.1",
+          "filename": "degas_id_global_images_OS3.0.304.0.WNEIDXM_20260710.0000.00_16.0_id_08ef6decc6.tgz",
+          "md5_prefix": "08ef6decc6",
+          "md5": null,
+          "sha256": null,
+          "size_bytes": 8257958541,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS3.0.304.0.WNEIDXM/degas_id_global_images_OS3.0.304.0.WNEIDXM_20260710.0000.00_16.0_id_08ef6decc6.tgz",
+            "https://bn.d.miui.com/OS3.0.304.0.WNEIDXM/degas_id_global_images_OS3.0.304.0.WNEIDXM_20260710.0000.00_16.0_id_08ef6decc6.tgz"
+          ]
+        },
+        {
+          "version": "OS3.0.303.0.WNEIDXM",
+          "build_date": "2026-05-20",
+          "android": "16.0",
+          "hyperos": "3.1",
+          "filename": "degas_id_global_images_OS3.0.303.0.WNEIDXM_20260520.0000.00_16.0_id_53621cf098.tgz",
+          "md5_prefix": "53621cf098",
+          "md5": null,
+          "sha256": null,
+          "size_bytes": 8234064262,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS3.0.303.0.WNEIDXM/degas_id_global_images_OS3.0.303.0.WNEIDXM_20260520.0000.00_16.0_id_53621cf098.tgz",
+            "https://bn.d.miui.com/OS3.0.303.0.WNEIDXM/degas_id_global_images_OS3.0.303.0.WNEIDXM_20260520.0000.00_16.0_id_53621cf098.tgz"
+          ]
+        },
+        {
+          "version": "OS3.0.301.0.WNEIDXM",
+          "build_date": "2026-04-22",
+          "android": "16.0",
+          "hyperos": "3.1",
+          "filename": "degas_id_global_images_OS3.0.301.0.WNEIDXM_20260422.0000.00_16.0_id_58518e613e.tgz",
+          "md5_prefix": "58518e613e",
+          "md5": null,
+          "sha256": null,
+          "size_bytes": 8233966559,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS3.0.301.0.WNEIDXM/degas_id_global_images_OS3.0.301.0.WNEIDXM_20260422.0000.00_16.0_id_58518e613e.tgz",
+            "https://bn.d.miui.com/OS3.0.301.0.WNEIDXM/degas_id_global_images_OS3.0.301.0.WNEIDXM_20260422.0000.00_16.0_id_58518e613e.tgz"
+          ]
+        },
+        {
+          "version": "OS3.0.2.0.WNEIDXM",
+          "build_date": "2026-02-01",
+          "android": "16.0",
+          "hyperos": "3.0",
+          "filename": "degas_id_global_images_OS3.0.2.0.WNEIDXM_20260201.0000.00_16.0_id_a66493edf0.tgz",
+          "md5_prefix": "a66493edf0",
+          "md5": null,
+          "sha256": null,
+          "size_bytes": 8193969684,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS3.0.2.0.WNEIDXM/degas_id_global_images_OS3.0.2.0.WNEIDXM_20260201.0000.00_16.0_id_a66493edf0.tgz",
+            "https://bn.d.miui.com/OS3.0.2.0.WNEIDXM/degas_id_global_images_OS3.0.2.0.WNEIDXM_20260201.0000.00_16.0_id_a66493edf0.tgz"
+          ]
+        },
+        {
+          "version": "OS2.0.206.0.VNEIDXM",
+          "build_date": "2025-12-18",
+          "android": "15.0",
+          "hyperos": "2.2",
+          "filename": "degas_id_global_images_OS2.0.206.0.VNEIDXM_20251218.0000.00_15.0_id_4443fa20a4.tgz",
+          "md5_prefix": "4443fa20a4",
+          "md5": null,
+          "sha256": null,
+          "size_bytes": 7810444364,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS2.0.206.0.VNEIDXM/degas_id_global_images_OS2.0.206.0.VNEIDXM_20251218.0000.00_15.0_id_4443fa20a4.tgz",
+            "https://bn.d.miui.com/OS2.0.206.0.VNEIDXM/degas_id_global_images_OS2.0.206.0.VNEIDXM_20251218.0000.00_15.0_id_4443fa20a4.tgz"
+          ]
+        },
+        {
+          "version": "OS2.0.205.0.VNEIDXM",
+          "build_date": "2025-11-17",
+          "android": "15.0",
+          "hyperos": "2.2",
+          "filename": "degas_id_global_images_OS2.0.205.0.VNEIDXM_20251117.0000.00_15.0_id_de67914ae4.tgz",
+          "md5_prefix": "de67914ae4",
+          "md5": null,
+          "sha256": null,
+          "size_bytes": 7809565749,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS2.0.205.0.VNEIDXM/degas_id_global_images_OS2.0.205.0.VNEIDXM_20251117.0000.00_15.0_id_de67914ae4.tgz",
+            "https://bn.d.miui.com/OS2.0.205.0.VNEIDXM/degas_id_global_images_OS2.0.205.0.VNEIDXM_20251117.0000.00_15.0_id_de67914ae4.tgz"
+          ]
+        },
+        {
+          "version": "OS2.0.204.0.VNEIDXM",
+          "build_date": "2025-10-15",
+          "android": "15.0",
+          "hyperos": "2.2",
+          "filename": "degas_id_global_images_OS2.0.204.0.VNEIDXM_20251015.0000.00_15.0_id_8036e1ec36.tgz",
+          "md5_prefix": "8036e1ec36",
+          "md5": "8036e1ec366f05f38e7f4919d4c108a7",
+          "sha256": null,
+          "size_bytes": 7811110892,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS2.0.204.0.VNEIDXM/degas_id_global_images_OS2.0.204.0.VNEIDXM_20251015.0000.00_15.0_id_8036e1ec36.tgz",
+            "https://bn.d.miui.com/OS2.0.204.0.VNEIDXM/degas_id_global_images_OS2.0.204.0.VNEIDXM_20251015.0000.00_15.0_id_8036e1ec36.tgz"
+          ]
+        },
+        {
+          "version": "OS2.0.203.0.VNEIDXM",
+          "build_date": "2025-09-18",
+          "android": "15.0",
+          "hyperos": "2.2",
+          "filename": "degas_id_global_images_OS2.0.203.0.VNEIDXM_20250918.0000.00_15.0_id_b95d26f8c5.tgz",
+          "md5_prefix": "b95d26f8c5",
+          "md5": "b95d26f8c5cb360f2985e2f0169794a5",
+          "sha256": null,
+          "size_bytes": 7810414595,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS2.0.203.0.VNEIDXM/degas_id_global_images_OS2.0.203.0.VNEIDXM_20250918.0000.00_15.0_id_b95d26f8c5.tgz",
+            "https://bn.d.miui.com/OS2.0.203.0.VNEIDXM/degas_id_global_images_OS2.0.203.0.VNEIDXM_20250918.0000.00_15.0_id_b95d26f8c5.tgz"
+          ]
+        },
+        {
+          "version": "OS2.0.202.0.VNEIDXM",
+          "build_date": "2025-08-14",
+          "android": "15.0",
+          "hyperos": "2.2",
+          "filename": "degas_id_global_images_OS2.0.202.0.VNEIDXM_20250814.0000.00_15.0_id_ecb0461b8c.tgz",
+          "md5_prefix": "ecb0461b8c",
+          "md5": "ecb0461b8c75178748fe1c54b469ac28",
+          "sha256": null,
+          "size_bytes": 7802082633,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS2.0.202.0.VNEIDXM/degas_id_global_images_OS2.0.202.0.VNEIDXM_20250814.0000.00_15.0_id_ecb0461b8c.tgz",
+            "https://bn.d.miui.com/OS2.0.202.0.VNEIDXM/degas_id_global_images_OS2.0.202.0.VNEIDXM_20250814.0000.00_15.0_id_ecb0461b8c.tgz"
+          ]
+        },
+        {
+          "version": "OS2.0.201.0.VNEIDXM",
+          "build_date": "2025-06-19",
+          "android": "15.0",
+          "hyperos": "2.2",
+          "filename": "degas_id_global_images_OS2.0.201.0.VNEIDXM_20250619.0000.00_15.0_id_1b1ed7e873.tgz",
+          "md5_prefix": "1b1ed7e873",
+          "md5": "1b1ed7e873198f19c4b718263d375214",
+          "sha256": null,
+          "size_bytes": 7790087811,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS2.0.201.0.VNEIDXM/degas_id_global_images_OS2.0.201.0.VNEIDXM_20250619.0000.00_15.0_id_1b1ed7e873.tgz",
+            "https://bn.d.miui.com/OS2.0.201.0.VNEIDXM/degas_id_global_images_OS2.0.201.0.VNEIDXM_20250619.0000.00_15.0_id_1b1ed7e873.tgz"
+          ]
+        },
+        {
+          "version": "OS2.0.102.0.VNEIDXM",
+          "build_date": "2025-05-06",
+          "android": "15.0",
+          "hyperos": "2.1",
+          "filename": "degas_id_global_images_OS2.0.102.0.VNEIDXM_20250506.0000.00_15.0_id_6ef6c4c849.tgz",
+          "md5_prefix": "6ef6c4c849",
+          "md5": "6ef6c4c8490648a8ce95f3bd7211efc6",
+          "sha256": null,
+          "size_bytes": 7774185065,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS2.0.102.0.VNEIDXM/degas_id_global_images_OS2.0.102.0.VNEIDXM_20250506.0000.00_15.0_id_6ef6c4c849.tgz",
+            "https://bn.d.miui.com/OS2.0.102.0.VNEIDXM/degas_id_global_images_OS2.0.102.0.VNEIDXM_20250506.0000.00_15.0_id_6ef6c4c849.tgz"
+          ]
+        },
+        {
+          "version": "OS2.0.101.0.VNEIDXM",
+          "build_date": "2025-03-26",
+          "android": "15.0",
+          "hyperos": "2.1",
+          "filename": "degas_id_global_images_OS2.0.101.0.VNEIDXM_20250326.0000.00_15.0_id_b1ed3c96a9.tgz",
+          "md5_prefix": "b1ed3c96a9",
+          "md5": "b1ed3c96a938540819fe9105d1a8d36d",
+          "sha256": null,
+          "size_bytes": 7756952027,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS2.0.101.0.VNEIDXM/degas_id_global_images_OS2.0.101.0.VNEIDXM_20250326.0000.00_15.0_id_b1ed3c96a9.tgz",
+            "https://bn.d.miui.com/OS2.0.101.0.VNEIDXM/degas_id_global_images_OS2.0.101.0.VNEIDXM_20250326.0000.00_15.0_id_b1ed3c96a9.tgz"
+          ]
+        },
+        {
+          "version": "OS2.0.6.0.VNEIDXM",
+          "build_date": "2025-02-10",
+          "android": "15.0",
+          "hyperos": "2.0",
+          "filename": "degas_id_global_images_OS2.0.6.0.VNEIDXM_20250210.0000.00_15.0_id_fd54542849.tgz",
+          "md5_prefix": "fd54542849",
+          "md5": "fd545428495b6a9f26fdcf502c63a9c0",
+          "sha256": null,
+          "size_bytes": 7779228210,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS2.0.6.0.VNEIDXM/degas_id_global_images_OS2.0.6.0.VNEIDXM_20250210.0000.00_15.0_id_fd54542849.tgz",
+            "https://bn.d.miui.com/OS2.0.6.0.VNEIDXM/degas_id_global_images_OS2.0.6.0.VNEIDXM_20250210.0000.00_15.0_id_fd54542849.tgz"
+          ]
+        },
+        {
+          "version": "OS1.0.7.0.UNEIDXM",
+          "build_date": "2024-11-25",
+          "android": "14.0",
+          "hyperos": "1.0",
+          "filename": "degas_id_global_images_OS1.0.7.0.UNEIDXM_20241125.0000.00_14.0_id_962af24a5b.tgz",
+          "md5_prefix": "962af24a5b",
+          "md5": "962af24a5b8966f445e34b7916bf0eee",
+          "sha256": null,
+          "size_bytes": 7176981894,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS1.0.7.0.UNEIDXM/degas_id_global_images_OS1.0.7.0.UNEIDXM_20241125.0000.00_14.0_id_962af24a5b.tgz",
+            "https://bn.d.miui.com/OS1.0.7.0.UNEIDXM/degas_id_global_images_OS1.0.7.0.UNEIDXM_20241125.0000.00_14.0_id_962af24a5b.tgz"
+          ]
+        },
+        {
+          "version": "OS1.0.5.0.UNEIDXM",
+          "build_date": "2024-10-25",
+          "android": "14.0",
+          "hyperos": "1.0",
+          "filename": "degas_id_global_images_OS1.0.5.0.UNEIDXM_20241025.0000.00_14.0_id_1b7368ac46.tgz",
+          "md5_prefix": "1b7368ac46",
+          "md5": null,
+          "sha256": null,
+          "size_bytes": 7318753244,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS1.0.5.0.UNEIDXM/degas_id_global_images_OS1.0.5.0.UNEIDXM_20241025.0000.00_14.0_id_1b7368ac46.tgz",
+            "https://bn.d.miui.com/OS1.0.5.0.UNEIDXM/degas_id_global_images_OS1.0.5.0.UNEIDXM_20241025.0000.00_14.0_id_1b7368ac46.tgz"
+          ]
+        },
+        {
+          "version": "OS1.0.4.0.UNEIDXM",
+          "build_date": "2024-09-20",
+          "android": "14.0",
+          "hyperos": "1.0",
+          "filename": "degas_id_global_images_OS1.0.4.0.UNEIDXM_20240920.0000.00_14.0_id_7b5c5d143c.tgz",
+          "md5_prefix": "7b5c5d143c",
+          "md5": "7b5c5d143c3efa9bdda27207d1b06a9b",
+          "sha256": null,
+          "size_bytes": 7304363431,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS1.0.4.0.UNEIDXM/degas_id_global_images_OS1.0.4.0.UNEIDXM_20240920.0000.00_14.0_id_7b5c5d143c.tgz",
+            "https://bn.d.miui.com/OS1.0.4.0.UNEIDXM/degas_id_global_images_OS1.0.4.0.UNEIDXM_20240920.0000.00_14.0_id_7b5c5d143c.tgz"
+          ]
+        },
+        {
+          "version": "OS1.0.3.0.UNEIDXM",
+          "build_date": "2024-08-01",
+          "android": "14.0",
+          "hyperos": "1.0",
+          "filename": "degas_id_global_images_OS1.0.3.0.UNEIDXM_20240801.0000.00_14.0_id_95466f1030.tgz",
+          "md5_prefix": "95466f1030",
+          "md5": null,
+          "sha256": null,
+          "size_bytes": 7050791120,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS1.0.3.0.UNEIDXM/degas_id_global_images_OS1.0.3.0.UNEIDXM_20240801.0000.00_14.0_id_95466f1030.tgz",
+            "https://bn.d.miui.com/OS1.0.3.0.UNEIDXM/degas_id_global_images_OS1.0.3.0.UNEIDXM_20240801.0000.00_14.0_id_95466f1030.tgz"
+          ]
+        }
+      ]
+    },
+    "ru": {
+      "name": "Russia",
+      "code": "RUXM",
+      "build_count": 18,
+      "released_count": 0,
+      "latest_version": "OS3.0.304.0.WNERUXM",
+      "latest_released_version": null,
+      "builds": [
+        {
+          "version": "OS3.0.304.0.WNERUXM",
+          "build_date": "2026-10-20",
+          "android": "16.0",
+          "hyperos": "3.1",
+          "filename": "degas_ru_global_images_OS3.0.304.0.WNERUXM_20261020.0000.00_16.0_ru_d088d5ae5f.tgz",
+          "md5_prefix": "d088d5ae5f",
+          "md5": "d088d5ae5f0a15346763725f0cb358c7",
+          "sha256": null,
+          "size_bytes": 8871059827,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS3.0.304.0.WNERUXM/degas_ru_global_images_OS3.0.304.0.WNERUXM_20261020.0000.00_16.0_ru_d088d5ae5f.tgz",
+            "https://bn.d.miui.com/OS3.0.304.0.WNERUXM/degas_ru_global_images_OS3.0.304.0.WNERUXM_20261020.0000.00_16.0_ru_d088d5ae5f.tgz"
+          ]
+        },
+        {
+          "version": "OS3.0.303.0.WNERUXM",
+          "build_date": "2026-08-11",
+          "android": "16.0",
+          "hyperos": "3.1",
+          "filename": "degas_ru_global_images_OS3.0.303.0.WNERUXM_20260811.0000.00_16.0_ru_ccf2257d38.tgz",
+          "md5_prefix": "ccf2257d38",
+          "md5": "ccf2257d386c380b6fddcf31c864465c",
+          "sha256": null,
+          "size_bytes": 8853678823,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS3.0.303.0.WNERUXM/degas_ru_global_images_OS3.0.303.0.WNERUXM_20260811.0000.00_16.0_ru_ccf2257d38.tgz",
+            "https://bn.d.miui.com/OS3.0.303.0.WNERUXM/degas_ru_global_images_OS3.0.303.0.WNERUXM_20260811.0000.00_16.0_ru_ccf2257d38.tgz"
+          ]
+        },
+        {
+          "version": "OS3.0.302.0.WNERUXM",
+          "build_date": "2026-06-12",
+          "android": "16.0",
+          "hyperos": "3.1",
+          "filename": "degas_ru_global_images_OS3.0.302.0.WNERUXM_20260612.0000.00_16.0_ru_790a031709.tgz",
+          "md5_prefix": "790a031709",
+          "md5": "790a03170932dc7cabed037f1baf6911",
+          "sha256": null,
+          "size_bytes": 8853616882,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS3.0.302.0.WNERUXM/degas_ru_global_images_OS3.0.302.0.WNERUXM_20260612.0000.00_16.0_ru_790a031709.tgz",
+            "https://bn.d.miui.com/OS3.0.302.0.WNERUXM/degas_ru_global_images_OS3.0.302.0.WNERUXM_20260612.0000.00_16.0_ru_790a031709.tgz"
+          ]
+        },
+        {
+          "version": "OS3.0.301.0.WNERUXM",
+          "build_date": "2026-05-06",
+          "android": "16.0",
+          "hyperos": "3.1",
+          "filename": "degas_ru_global_images_OS3.0.301.0.WNERUXM_20260506.0000.00_16.0_ru_ee4b39e3b9.tgz",
+          "md5_prefix": "ee4b39e3b9",
+          "md5": "ee4b39e3b953314f649843c1f59b1e39",
+          "sha256": null,
+          "size_bytes": 8823802281,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS3.0.301.0.WNERUXM/degas_ru_global_images_OS3.0.301.0.WNERUXM_20260506.0000.00_16.0_ru_ee4b39e3b9.tgz",
+            "https://bn.d.miui.com/OS3.0.301.0.WNERUXM/degas_ru_global_images_OS3.0.301.0.WNERUXM_20260506.0000.00_16.0_ru_ee4b39e3b9.tgz"
+          ]
+        },
+        {
+          "version": "OS3.0.2.0.WNERUXM",
+          "build_date": "2026-02-01",
+          "android": "16.0",
+          "hyperos": "3.0",
+          "filename": "degas_ru_global_images_OS3.0.2.0.WNERUXM_20260201.0000.00_16.0_ru_64b87fa731.tgz",
+          "md5_prefix": "64b87fa731",
+          "md5": "64b87fa731bbbeb03db9d9c11f2f55bc",
+          "sha256": null,
+          "size_bytes": 8792471148,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS3.0.2.0.WNERUXM/degas_ru_global_images_OS3.0.2.0.WNERUXM_20260201.0000.00_16.0_ru_64b87fa731.tgz",
+            "https://bn.d.miui.com/OS3.0.2.0.WNERUXM/degas_ru_global_images_OS3.0.2.0.WNERUXM_20260201.0000.00_16.0_ru_64b87fa731.tgz"
+          ]
+        },
+        {
+          "version": "OS2.0.207.0.VNERUXM",
+          "build_date": "2025-12-18",
+          "android": "15.0",
+          "hyperos": "2.2",
+          "filename": "degas_ru_global_images_OS2.0.207.0.VNERUXM_20251218.0000.00_15.0_ru_dbd07e29ef.tgz",
+          "md5_prefix": "dbd07e29ef",
+          "md5": "dbd07e29effaaf38ccbc960c7d676b92",
+          "sha256": null,
+          "size_bytes": 8430226646,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS2.0.207.0.VNERUXM/degas_ru_global_images_OS2.0.207.0.VNERUXM_20251218.0000.00_15.0_ru_dbd07e29ef.tgz",
+            "https://bn.d.miui.com/OS2.0.207.0.VNERUXM/degas_ru_global_images_OS2.0.207.0.VNERUXM_20251218.0000.00_15.0_ru_dbd07e29ef.tgz"
+          ]
+        },
+        {
+          "version": "OS2.0.206.0.VNERUXM",
+          "build_date": "2025-11-17",
+          "android": "15.0",
+          "hyperos": "2.2",
+          "filename": "degas_ru_global_images_OS2.0.206.0.VNERUXM_20251117.0000.00_15.0_ru_5f794ad5de.tgz",
+          "md5_prefix": "5f794ad5de",
+          "md5": "5f794ad5de002726b240f85bd99f6d8d",
+          "sha256": null,
+          "size_bytes": 8429317543,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS2.0.206.0.VNERUXM/degas_ru_global_images_OS2.0.206.0.VNERUXM_20251117.0000.00_15.0_ru_5f794ad5de.tgz",
+            "https://bn.d.miui.com/OS2.0.206.0.VNERUXM/degas_ru_global_images_OS2.0.206.0.VNERUXM_20251117.0000.00_15.0_ru_5f794ad5de.tgz"
+          ]
+        },
+        {
+          "version": "OS2.0.205.0.VNERUXM",
+          "build_date": "2025-10-15",
+          "android": "15.0",
+          "hyperos": "2.2",
+          "filename": "degas_ru_global_images_OS2.0.205.0.VNERUXM_20251015.0000.00_15.0_ru_2b5839ee42.tgz",
+          "md5_prefix": "2b5839ee42",
+          "md5": "2b5839ee421eab5df5b6148c073fbeb7",
+          "sha256": null,
+          "size_bytes": 8431185114,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS2.0.205.0.VNERUXM/degas_ru_global_images_OS2.0.205.0.VNERUXM_20251015.0000.00_15.0_ru_2b5839ee42.tgz",
+            "https://bn.d.miui.com/OS2.0.205.0.VNERUXM/degas_ru_global_images_OS2.0.205.0.VNERUXM_20251015.0000.00_15.0_ru_2b5839ee42.tgz"
+          ]
+        },
+        {
+          "version": "OS2.0.204.0.VNERUXM",
+          "build_date": "2025-09-18",
+          "android": "15.0",
+          "hyperos": "2.2",
+          "filename": "degas_ru_global_images_OS2.0.204.0.VNERUXM_20250918.0000.00_15.0_ru_681db208a7.tgz",
+          "md5_prefix": "681db208a7",
+          "md5": "681db208a78cb4524b9c40294784641b",
+          "sha256": null,
+          "size_bytes": 8430338013,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS2.0.204.0.VNERUXM/degas_ru_global_images_OS2.0.204.0.VNERUXM_20250918.0000.00_15.0_ru_681db208a7.tgz",
+            "https://bn.d.miui.com/OS2.0.204.0.VNERUXM/degas_ru_global_images_OS2.0.204.0.VNERUXM_20250918.0000.00_15.0_ru_681db208a7.tgz"
+          ]
+        },
+        {
+          "version": "OS2.0.203.0.VNERUXM",
+          "build_date": "2025-08-14",
+          "android": "15.0",
+          "hyperos": "2.2",
+          "filename": "degas_ru_global_images_OS2.0.203.0.VNERUXM_20250814.0000.00_15.0_ru_ffb0730f38.tgz",
+          "md5_prefix": "ffb0730f38",
+          "md5": "ffb0730f38e55591392156668b190e57",
+          "sha256": null,
+          "size_bytes": 8428401384,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS2.0.203.0.VNERUXM/degas_ru_global_images_OS2.0.203.0.VNERUXM_20250814.0000.00_15.0_ru_ffb0730f38.tgz",
+            "https://bn.d.miui.com/OS2.0.203.0.VNERUXM/degas_ru_global_images_OS2.0.203.0.VNERUXM_20250814.0000.00_15.0_ru_ffb0730f38.tgz"
+          ]
+        },
+        {
+          "version": "OS2.0.202.0.VNERUXM",
+          "build_date": "2025-06-26",
+          "android": "15.0",
+          "hyperos": "2.2",
+          "filename": "degas_ru_global_images_OS2.0.202.0.VNERUXM_20250626.0000.00_15.0_ru_ceb92eb6d9.tgz",
+          "md5_prefix": "ceb92eb6d9",
+          "md5": "ceb92eb6d9bcf2a57e861b667fcc42a6",
+          "sha256": null,
+          "size_bytes": 8427869562,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS2.0.202.0.VNERUXM/degas_ru_global_images_OS2.0.202.0.VNERUXM_20250626.0000.00_15.0_ru_ceb92eb6d9.tgz",
+            "https://bn.d.miui.com/OS2.0.202.0.VNERUXM/degas_ru_global_images_OS2.0.202.0.VNERUXM_20250626.0000.00_15.0_ru_ceb92eb6d9.tgz"
+          ]
+        },
+        {
+          "version": "OS2.0.102.0.VNERUXM",
+          "build_date": "2025-05-06",
+          "android": "15.0",
+          "hyperos": "2.1",
+          "filename": "degas_ru_global_images_OS2.0.102.0.VNERUXM_20250506.0000.00_15.0_ru_7917ed60d0.tgz",
+          "md5_prefix": "7917ed60d0",
+          "md5": "7917ed60d011999b8a339d09279b299a",
+          "sha256": null,
+          "size_bytes": 8472875176,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS2.0.102.0.VNERUXM/degas_ru_global_images_OS2.0.102.0.VNERUXM_20250506.0000.00_15.0_ru_7917ed60d0.tgz",
+            "https://bn.d.miui.com/OS2.0.102.0.VNERUXM/degas_ru_global_images_OS2.0.102.0.VNERUXM_20250506.0000.00_15.0_ru_7917ed60d0.tgz"
+          ]
+        },
+        {
+          "version": "OS2.0.101.0.VNERUXM",
+          "build_date": "2025-03-26",
+          "android": "15.0",
+          "hyperos": "2.1",
+          "filename": "degas_ru_global_images_OS2.0.101.0.VNERUXM_20250326.0000.00_15.0_ru_fc19b64b6a.tgz",
+          "md5_prefix": "fc19b64b6a",
+          "md5": "fc19b64b6a6856e5e99b8c8185b5f4b7",
+          "sha256": null,
+          "size_bytes": 8455788676,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS2.0.101.0.VNERUXM/degas_ru_global_images_OS2.0.101.0.VNERUXM_20250326.0000.00_15.0_ru_fc19b64b6a.tgz",
+            "https://bn.d.miui.com/OS2.0.101.0.VNERUXM/degas_ru_global_images_OS2.0.101.0.VNERUXM_20250326.0000.00_15.0_ru_fc19b64b6a.tgz"
+          ]
+        },
+        {
+          "version": "OS2.0.4.0.VNERUXM",
+          "build_date": "2025-02-10",
+          "android": "15.0",
+          "hyperos": "2.0",
+          "filename": "degas_ru_global_images_OS2.0.4.0.VNERUXM_20250210.0000.00_15.0_ru_29e2738713.tgz",
+          "md5_prefix": "29e2738713",
+          "md5": "29e27387134cfca99c8687f73309f30b",
+          "sha256": null,
+          "size_bytes": 8455229423,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS2.0.4.0.VNERUXM/degas_ru_global_images_OS2.0.4.0.VNERUXM_20250210.0000.00_15.0_ru_29e2738713.tgz",
+            "https://bn.d.miui.com/OS2.0.4.0.VNERUXM/degas_ru_global_images_OS2.0.4.0.VNERUXM_20250210.0000.00_15.0_ru_29e2738713.tgz"
+          ]
+        },
+        {
+          "version": "OS2.0.2.0.VNERUXM",
+          "build_date": "2025-01-13",
+          "android": "15.0",
+          "hyperos": "2.0",
+          "filename": "degas_ru_global_images_OS2.0.2.0.VNERUXM_20250113.0000.00_15.0_ru_85bba2fda1.tgz",
+          "md5_prefix": "85bba2fda1",
+          "md5": "85bba2fda195371bd084d148e922ef15",
+          "sha256": null,
+          "size_bytes": 8454476253,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS2.0.2.0.VNERUXM/degas_ru_global_images_OS2.0.2.0.VNERUXM_20250113.0000.00_15.0_ru_85bba2fda1.tgz",
+            "https://bn.d.miui.com/OS2.0.2.0.VNERUXM/degas_ru_global_images_OS2.0.2.0.VNERUXM_20250113.0000.00_15.0_ru_85bba2fda1.tgz"
+          ]
+        },
+        {
+          "version": "OS1.0.6.0.UNERUXM",
+          "build_date": "2024-11-25",
+          "android": "14.0",
+          "hyperos": "1.0",
+          "filename": "degas_ru_global_images_OS1.0.6.0.UNERUXM_20241125.0000.00_14.0_ru_90086d6b72.tgz",
+          "md5_prefix": "90086d6b72",
+          "md5": "90086d6b72cabe77ad6e21e72f6005ee",
+          "sha256": null,
+          "size_bytes": 7531988397,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS1.0.6.0.UNERUXM/degas_ru_global_images_OS1.0.6.0.UNERUXM_20241125.0000.00_14.0_ru_90086d6b72.tgz",
+            "https://bn.d.miui.com/OS1.0.6.0.UNERUXM/degas_ru_global_images_OS1.0.6.0.UNERUXM_20241125.0000.00_14.0_ru_90086d6b72.tgz"
+          ]
+        },
+        {
+          "version": "OS1.0.3.0.UNERUXM",
+          "build_date": "2024-09-20",
+          "android": "14.0",
+          "hyperos": "1.0",
+          "filename": "degas_ru_global_images_OS1.0.3.0.UNERUXM_20240920.0000.00_14.0_ru_1a14474f25.tgz",
+          "md5_prefix": "1a14474f25",
+          "md5": "1a14474f2597f6856c97e4c77ead8ae1",
+          "sha256": null,
+          "size_bytes": 7658033524,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS1.0.3.0.UNERUXM/degas_ru_global_images_OS1.0.3.0.UNERUXM_20240920.0000.00_14.0_ru_1a14474f25.tgz",
+            "https://bn.d.miui.com/OS1.0.3.0.UNERUXM/degas_ru_global_images_OS1.0.3.0.UNERUXM_20240920.0000.00_14.0_ru_1a14474f25.tgz"
+          ]
+        },
+        {
+          "version": "OS1.0.2.0.UNERUXM",
+          "build_date": "2024-08-14",
+          "android": "14.0",
+          "hyperos": "1.0",
+          "filename": "degas_ru_global_images_OS1.0.2.0.UNERUXM_20240814.0000.00_14.0_ru_657fd939e9.tgz",
+          "md5_prefix": "657fd939e9",
+          "md5": "657fd939e9d1871353320c74c1e8c099",
+          "sha256": null,
+          "size_bytes": 7608057191,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS1.0.2.0.UNERUXM/degas_ru_global_images_OS1.0.2.0.UNERUXM_20240814.0000.00_14.0_ru_657fd939e9.tgz",
+            "https://bn.d.miui.com/OS1.0.2.0.UNERUXM/degas_ru_global_images_OS1.0.2.0.UNERUXM_20240814.0000.00_14.0_ru_657fd939e9.tgz"
+          ]
+        }
+      ]
+    },
+    "tw": {
+      "name": "Taiwan",
+      "code": "TWXM",
+      "build_count": 20,
+      "released_count": 0,
+      "latest_version": "OS3.0.304.0.WNETWXM",
+      "latest_released_version": null,
+      "builds": [
+        {
+          "version": "OS3.0.304.0.WNETWXM",
+          "build_date": "2026-10-20",
+          "android": "16.0",
+          "hyperos": "3.1",
+          "filename": "degas_tw_global_images_OS3.0.304.0.WNETWXM_20261020.0000.00_16.0_tw_107c1654e9.tgz",
+          "md5_prefix": "107c1654e9",
+          "md5": "107c1654e929371079d271738ec3a1b9",
+          "sha256": null,
+          "size_bytes": 7679636852,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS3.0.304.0.WNETWXM/degas_tw_global_images_OS3.0.304.0.WNETWXM_20261020.0000.00_16.0_tw_107c1654e9.tgz",
+            "https://bn.d.miui.com/OS3.0.304.0.WNETWXM/degas_tw_global_images_OS3.0.304.0.WNETWXM_20261020.0000.00_16.0_tw_107c1654e9.tgz"
+          ]
+        },
+        {
+          "version": "OS3.0.303.0.WNETWXM",
+          "build_date": "2026-08-11",
+          "android": "16.0",
+          "hyperos": "3.1",
+          "filename": "degas_tw_global_images_OS3.0.303.0.WNETWXM_20260811.0000.00_16.0_tw_18398d0930.tgz",
+          "md5_prefix": "18398d0930",
+          "md5": "18398d0930a879d25014b7114021ab08",
+          "sha256": null,
+          "size_bytes": 7662265631,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS3.0.303.0.WNETWXM/degas_tw_global_images_OS3.0.303.0.WNETWXM_20260811.0000.00_16.0_tw_18398d0930.tgz",
+            "https://bn.d.miui.com/OS3.0.303.0.WNETWXM/degas_tw_global_images_OS3.0.303.0.WNETWXM_20260811.0000.00_16.0_tw_18398d0930.tgz"
+          ]
+        },
+        {
+          "version": "OS3.0.302.0.WNETWXM",
+          "build_date": "2026-06-11",
+          "android": "16.0",
+          "hyperos": "3.1",
+          "filename": "degas_tw_global_images_OS3.0.302.0.WNETWXM_20260611.0000.00_16.0_tw_c1263ac0f6.tgz",
+          "md5_prefix": "c1263ac0f6",
+          "md5": "c1263ac0f631067d4954638befd29b83",
+          "sha256": null,
+          "size_bytes": 7662322413,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS3.0.302.0.WNETWXM/degas_tw_global_images_OS3.0.302.0.WNETWXM_20260611.0000.00_16.0_tw_c1263ac0f6.tgz",
+            "https://bn.d.miui.com/OS3.0.302.0.WNETWXM/degas_tw_global_images_OS3.0.302.0.WNETWXM_20260611.0000.00_16.0_tw_c1263ac0f6.tgz"
+          ]
+        },
+        {
+          "version": "OS3.0.301.0.WNETWXM",
+          "build_date": "2026-05-06",
+          "android": "16.0",
+          "hyperos": "3.1",
+          "filename": "degas_tw_global_images_OS3.0.301.0.WNETWXM_20260506.0000.00_16.0_tw_892b2685db.tgz",
+          "md5_prefix": "892b2685db",
+          "md5": "892b2685db2a16bbbe82dad80cf145e1",
+          "sha256": null,
+          "size_bytes": 7626552144,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS3.0.301.0.WNETWXM/degas_tw_global_images_OS3.0.301.0.WNETWXM_20260506.0000.00_16.0_tw_892b2685db.tgz",
+            "https://bn.d.miui.com/OS3.0.301.0.WNETWXM/degas_tw_global_images_OS3.0.301.0.WNETWXM_20260506.0000.00_16.0_tw_892b2685db.tgz"
+          ]
+        },
+        {
+          "version": "OS3.0.4.0.WNETWXM",
+          "build_date": "2026-03-21",
+          "android": "16.0",
+          "hyperos": "3.0",
+          "filename": "degas_tw_global_images_OS3.0.4.0.WNETWXM_20260321.0000.00_16.0_tw_1e81f583ed.tgz",
+          "md5_prefix": "1e81f583ed",
+          "md5": "1e81f583edf962bbf1817ddaa9a506ae",
+          "sha256": null,
+          "size_bytes": 7585343257,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS3.0.4.0.WNETWXM/degas_tw_global_images_OS3.0.4.0.WNETWXM_20260321.0000.00_16.0_tw_1e81f583ed.tgz",
+            "https://bn.d.miui.com/OS3.0.4.0.WNETWXM/degas_tw_global_images_OS3.0.4.0.WNETWXM_20260321.0000.00_16.0_tw_1e81f583ed.tgz"
+          ]
+        },
+        {
+          "version": "OS3.0.1.0.WNETWXM",
+          "build_date": "2026-01-07",
+          "android": "16.0",
+          "hyperos": "3.0",
+          "filename": "degas_tw_global_images_OS3.0.1.0.WNETWXM_20260107.0000.00_16.0_tw_a6bd46f9d2.tgz",
+          "md5_prefix": "a6bd46f9d2",
+          "md5": "a6bd46f9d253b66db2d7f7b176355573",
+          "sha256": null,
+          "size_bytes": 7596182879,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS3.0.1.0.WNETWXM/degas_tw_global_images_OS3.0.1.0.WNETWXM_20260107.0000.00_16.0_tw_a6bd46f9d2.tgz",
+            "https://bn.d.miui.com/OS3.0.1.0.WNETWXM/degas_tw_global_images_OS3.0.1.0.WNETWXM_20260107.0000.00_16.0_tw_a6bd46f9d2.tgz"
+          ]
+        },
+        {
+          "version": "OS2.0.207.0.VNETWXM",
+          "build_date": "2025-12-18",
+          "android": "15.0",
+          "hyperos": "2.2",
+          "filename": "degas_tw_global_images_OS2.0.207.0.VNETWXM_20251218.0000.00_15.0_tw_83f43836be.tgz",
+          "md5_prefix": "83f43836be",
+          "md5": "83f43836be4a0eeeb4fbd6f8e377840e",
+          "sha256": null,
+          "size_bytes": 7211834357,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS2.0.207.0.VNETWXM/degas_tw_global_images_OS2.0.207.0.VNETWXM_20251218.0000.00_15.0_tw_83f43836be.tgz",
+            "https://bn.d.miui.com/OS2.0.207.0.VNETWXM/degas_tw_global_images_OS2.0.207.0.VNETWXM_20251218.0000.00_15.0_tw_83f43836be.tgz"
+          ]
+        },
+        {
+          "version": "OS2.0.206.0.VNETWXM",
+          "build_date": "2025-11-17",
+          "android": "15.0",
+          "hyperos": "2.2",
+          "filename": "degas_tw_global_images_OS2.0.206.0.VNETWXM_20251117.0000.00_15.0_tw_8f7203a607.tgz",
+          "md5_prefix": "8f7203a607",
+          "md5": "8f7203a60749ac18d3be359db51393bf",
+          "sha256": null,
+          "size_bytes": 7210937269,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS2.0.206.0.VNETWXM/degas_tw_global_images_OS2.0.206.0.VNETWXM_20251117.0000.00_15.0_tw_8f7203a607.tgz",
+            "https://bn.d.miui.com/OS2.0.206.0.VNETWXM/degas_tw_global_images_OS2.0.206.0.VNETWXM_20251117.0000.00_15.0_tw_8f7203a607.tgz"
+          ]
+        },
+        {
+          "version": "OS2.0.205.0.VNETWXM",
+          "build_date": "2025-10-15",
+          "android": "15.0",
+          "hyperos": "2.2",
+          "filename": "degas_tw_global_images_OS2.0.205.0.VNETWXM_20251015.0000.00_15.0_tw_60fcc32e5e.tgz",
+          "md5_prefix": "60fcc32e5e",
+          "md5": "60fcc32e5ee2b1f16c83afcc37547f69",
+          "sha256": null,
+          "size_bytes": 7212430762,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS2.0.205.0.VNETWXM/degas_tw_global_images_OS2.0.205.0.VNETWXM_20251015.0000.00_15.0_tw_60fcc32e5e.tgz",
+            "https://bn.d.miui.com/OS2.0.205.0.VNETWXM/degas_tw_global_images_OS2.0.205.0.VNETWXM_20251015.0000.00_15.0_tw_60fcc32e5e.tgz"
+          ]
+        },
+        {
+          "version": "OS2.0.204.0.VNETWXM",
+          "build_date": "2025-09-18",
+          "android": "15.0",
+          "hyperos": "2.2",
+          "filename": "degas_tw_global_images_OS2.0.204.0.VNETWXM_20250918.0000.00_15.0_tw_2faa5f4111.tgz",
+          "md5_prefix": "2faa5f4111",
+          "md5": "2faa5f4111ad35f4b44922fc0a13d476",
+          "sha256": null,
+          "size_bytes": 7211396966,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS2.0.204.0.VNETWXM/degas_tw_global_images_OS2.0.204.0.VNETWXM_20250918.0000.00_15.0_tw_2faa5f4111.tgz",
+            "https://bn.d.miui.com/OS2.0.204.0.VNETWXM/degas_tw_global_images_OS2.0.204.0.VNETWXM_20250918.0000.00_15.0_tw_2faa5f4111.tgz"
+          ]
+        },
+        {
+          "version": "OS2.0.203.0.VNETWXM",
+          "build_date": "2025-08-14",
+          "android": "15.0",
+          "hyperos": "2.2",
+          "filename": "degas_tw_global_images_OS2.0.203.0.VNETWXM_20250814.0000.00_15.0_tw_9e0b8ab070.tgz",
+          "md5_prefix": "9e0b8ab070",
+          "md5": "9e0b8ab0702f508007225c12d7e61b1d",
+          "sha256": null,
+          "size_bytes": 7208332640,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS2.0.203.0.VNETWXM/degas_tw_global_images_OS2.0.203.0.VNETWXM_20250814.0000.00_15.0_tw_9e0b8ab070.tgz",
+            "https://bn.d.miui.com/OS2.0.203.0.VNETWXM/degas_tw_global_images_OS2.0.203.0.VNETWXM_20250814.0000.00_15.0_tw_9e0b8ab070.tgz"
+          ]
+        },
+        {
+          "version": "OS2.0.202.0.VNETWXM",
+          "build_date": "2025-06-26",
+          "android": "15.0",
+          "hyperos": "2.2",
+          "filename": "degas_tw_global_images_OS2.0.202.0.VNETWXM_20250626.0000.00_15.0_tw_b8b65e41fd.tgz",
+          "md5_prefix": "b8b65e41fd",
+          "md5": "b8b65e41fd1d5b76e1c484bdc7fbc49b",
+          "sha256": null,
+          "size_bytes": 7200384714,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS2.0.202.0.VNETWXM/degas_tw_global_images_OS2.0.202.0.VNETWXM_20250626.0000.00_15.0_tw_b8b65e41fd.tgz",
+            "https://bn.d.miui.com/OS2.0.202.0.VNETWXM/degas_tw_global_images_OS2.0.202.0.VNETWXM_20250626.0000.00_15.0_tw_b8b65e41fd.tgz"
+          ]
+        },
+        {
+          "version": "OS2.0.102.0.VNETWXM",
+          "build_date": "2025-05-06",
+          "android": "15.0",
+          "hyperos": "2.1",
+          "filename": "degas_tw_global_images_OS2.0.102.0.VNETWXM_20250506.0000.00_15.0_tw_180577c179.tgz",
+          "md5_prefix": "180577c179",
+          "md5": "180577c17982fb815a00fa4936db3755",
+          "sha256": null,
+          "size_bytes": 7355505036,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS2.0.102.0.VNETWXM/degas_tw_global_images_OS2.0.102.0.VNETWXM_20250506.0000.00_15.0_tw_180577c179.tgz",
+            "https://bn.d.miui.com/OS2.0.102.0.VNETWXM/degas_tw_global_images_OS2.0.102.0.VNETWXM_20250506.0000.00_15.0_tw_180577c179.tgz"
+          ]
+        },
+        {
+          "version": "OS2.0.101.0.VNETWXM",
+          "build_date": "2025-03-26",
+          "android": "15.0",
+          "hyperos": "2.1",
+          "filename": "degas_tw_global_images_OS2.0.101.0.VNETWXM_20250326.0000.00_15.0_tw_4062ce280b.tgz",
+          "md5_prefix": "4062ce280b",
+          "md5": "4062ce280b8150bdf2d988de720b8d0f",
+          "sha256": null,
+          "size_bytes": 7338486144,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS2.0.101.0.VNETWXM/degas_tw_global_images_OS2.0.101.0.VNETWXM_20250326.0000.00_15.0_tw_4062ce280b.tgz",
+            "https://bn.d.miui.com/OS2.0.101.0.VNETWXM/degas_tw_global_images_OS2.0.101.0.VNETWXM_20250326.0000.00_15.0_tw_4062ce280b.tgz"
+          ]
+        },
+        {
+          "version": "OS2.0.2.0.VNETWXM",
+          "build_date": "2025-01-23",
+          "android": "15.0",
+          "hyperos": "2.0",
+          "filename": "degas_tw_global_images_OS2.0.2.0.VNETWXM_20250123.0000.00_15.0_tw_f7baca8673.tgz",
+          "md5_prefix": "f7baca8673",
+          "md5": "f7baca86739b4d9450e5f46e53bf312c",
+          "sha256": null,
+          "size_bytes": 7343820727,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS2.0.2.0.VNETWXM/degas_tw_global_images_OS2.0.2.0.VNETWXM_20250123.0000.00_15.0_tw_f7baca8673.tgz",
+            "https://bn.d.miui.com/OS2.0.2.0.VNETWXM/degas_tw_global_images_OS2.0.2.0.VNETWXM_20250123.0000.00_15.0_tw_f7baca8673.tgz"
+          ]
+        },
+        {
+          "version": "OS2.0.1.0.VNETWXM",
+          "build_date": "2025-01-02",
+          "android": "15.0",
+          "hyperos": "2.0",
+          "filename": "degas_tw_global_images_OS2.0.1.0.VNETWXM_20250102.0000.00_15.0_tw_0997fbb1c1.tgz",
+          "md5_prefix": "0997fbb1c1",
+          "md5": "0997fbb1c154bdd62dc458d7503a12a7",
+          "sha256": null,
+          "size_bytes": 7143995327,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS2.0.1.0.VNETWXM/degas_tw_global_images_OS2.0.1.0.VNETWXM_20250102.0000.00_15.0_tw_0997fbb1c1.tgz",
+            "https://bn.d.miui.com/OS2.0.1.0.VNETWXM/degas_tw_global_images_OS2.0.1.0.VNETWXM_20250102.0000.00_15.0_tw_0997fbb1c1.tgz"
+          ]
+        },
+        {
+          "version": "OS1.0.6.0.UNETWXM",
+          "build_date": "2024-11-25",
+          "android": "14.0",
+          "hyperos": "1.0",
+          "filename": "degas_tw_global_images_OS1.0.6.0.UNETWXM_20241125.0000.00_14.0_tw_308bc18ccf.tgz",
+          "md5_prefix": "308bc18ccf",
+          "md5": "308bc18ccf8357581f1027c79242c22a",
+          "sha256": null,
+          "size_bytes": 6781512729,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS1.0.6.0.UNETWXM/degas_tw_global_images_OS1.0.6.0.UNETWXM_20241125.0000.00_14.0_tw_308bc18ccf.tgz",
+            "https://bn.d.miui.com/OS1.0.6.0.UNETWXM/degas_tw_global_images_OS1.0.6.0.UNETWXM_20241125.0000.00_14.0_tw_308bc18ccf.tgz"
+          ]
+        },
+        {
+          "version": "OS1.0.5.0.UNETWXM",
+          "build_date": "2024-10-31",
+          "android": "14.0",
+          "hyperos": "1.0",
+          "filename": "degas_tw_global_images_OS1.0.5.0.UNETWXM_20241031.0000.00_14.0_tw_65491dbc55.tgz",
+          "md5_prefix": "65491dbc55",
+          "md5": null,
+          "sha256": null,
+          "size_bytes": 6922945334,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS1.0.5.0.UNETWXM/degas_tw_global_images_OS1.0.5.0.UNETWXM_20241031.0000.00_14.0_tw_65491dbc55.tgz",
+            "https://bn.d.miui.com/OS1.0.5.0.UNETWXM/degas_tw_global_images_OS1.0.5.0.UNETWXM_20241031.0000.00_14.0_tw_65491dbc55.tgz"
+          ]
+        },
+        {
+          "version": "OS1.0.3.0.UNETWXM",
+          "build_date": "2024-09-20",
+          "android": "14.0",
+          "hyperos": "1.0",
+          "filename": "degas_tw_global_images_OS1.0.3.0.UNETWXM_20240920.0000.00_14.0_tw_c86e7cce74.tgz",
+          "md5_prefix": "c86e7cce74",
+          "md5": "c86e7cce7482fbc3d6be749758d7eee2",
+          "sha256": null,
+          "size_bytes": 6909052994,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS1.0.3.0.UNETWXM/degas_tw_global_images_OS1.0.3.0.UNETWXM_20240920.0000.00_14.0_tw_c86e7cce74.tgz",
+            "https://bn.d.miui.com/OS1.0.3.0.UNETWXM/degas_tw_global_images_OS1.0.3.0.UNETWXM_20240920.0000.00_14.0_tw_c86e7cce74.tgz"
+          ]
+        },
+        {
+          "version": "OS1.0.2.0.UNETWXM",
+          "build_date": "2024-07-31",
+          "android": "14.0",
+          "hyperos": "1.0",
+          "filename": "degas_tw_global_images_OS1.0.2.0.UNETWXM_20240731.0000.00_14.0_tw_97b4cfcd79.tgz",
+          "md5_prefix": "97b4cfcd79",
+          "md5": "97b4cfcd7930dda9a51c57340d10b379",
+          "sha256": null,
+          "size_bytes": 6742241534,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS1.0.2.0.UNETWXM/degas_tw_global_images_OS1.0.2.0.UNETWXM_20240731.0000.00_14.0_tw_97b4cfcd79.tgz",
+            "https://bn.d.miui.com/OS1.0.2.0.UNETWXM/degas_tw_global_images_OS1.0.2.0.UNETWXM_20240731.0000.00_14.0_tw_97b4cfcd79.tgz"
+          ]
+        }
+      ]
+    },
+    "tr": {
+      "name": "Turkey",
+      "code": "TRXM",
+      "build_count": 20,
+      "released_count": 0,
+      "latest_version": "OS3.0.304.0.WNETRXM",
+      "latest_released_version": null,
+      "builds": [
+        {
+          "version": "OS3.0.304.0.WNETRXM",
+          "build_date": "2026-10-20",
+          "android": "16.0",
+          "hyperos": "3.1",
+          "filename": "degas_tr_global_images_OS3.0.304.0.WNETRXM_20261020.0000.00_16.0_tr_66236300f5.tgz",
+          "md5_prefix": "66236300f5",
+          "md5": null,
+          "sha256": null,
+          "size_bytes": 8212710475,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS3.0.304.0.WNETRXM/degas_tr_global_images_OS3.0.304.0.WNETRXM_20261020.0000.00_16.0_tr_66236300f5.tgz",
+            "https://bn.d.miui.com/OS3.0.304.0.WNETRXM/degas_tr_global_images_OS3.0.304.0.WNETRXM_20261020.0000.00_16.0_tr_66236300f5.tgz"
+          ]
+        },
+        {
+          "version": "OS3.0.303.0.WNETRXM",
+          "build_date": "2026-08-11",
+          "android": "16.0",
+          "hyperos": "3.1",
+          "filename": "degas_tr_global_images_OS3.0.303.0.WNETRXM_20260811.0000.00_16.0_tr_1cb433d316.tgz",
+          "md5_prefix": "1cb433d316",
+          "md5": null,
+          "sha256": null,
+          "size_bytes": 8194594227,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS3.0.303.0.WNETRXM/degas_tr_global_images_OS3.0.303.0.WNETRXM_20260811.0000.00_16.0_tr_1cb433d316.tgz",
+            "https://bn.d.miui.com/OS3.0.303.0.WNETRXM/degas_tr_global_images_OS3.0.303.0.WNETRXM_20260811.0000.00_16.0_tr_1cb433d316.tgz"
+          ]
+        },
+        {
+          "version": "OS3.0.302.0.WNETRXM",
+          "build_date": "2026-06-12",
+          "android": "16.0",
+          "hyperos": "3.1",
+          "filename": "degas_tr_global_images_OS3.0.302.0.WNETRXM_20260612.0000.00_16.0_tr_14620eac5c.tgz",
+          "md5_prefix": "14620eac5c",
+          "md5": null,
+          "sha256": null,
+          "size_bytes": 8194867653,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS3.0.302.0.WNETRXM/degas_tr_global_images_OS3.0.302.0.WNETRXM_20260612.0000.00_16.0_tr_14620eac5c.tgz",
+            "https://bn.d.miui.com/OS3.0.302.0.WNETRXM/degas_tr_global_images_OS3.0.302.0.WNETRXM_20260612.0000.00_16.0_tr_14620eac5c.tgz"
+          ]
+        },
+        {
+          "version": "OS3.0.301.0.WNETRXM",
+          "build_date": "2026-05-06",
+          "android": "16.0",
+          "hyperos": "3.1",
+          "filename": "degas_tr_global_images_OS3.0.301.0.WNETRXM_20260506.0000.00_16.0_tr_a45b82ac38.tgz",
+          "md5_prefix": "a45b82ac38",
+          "md5": null,
+          "sha256": null,
+          "size_bytes": 8165373649,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS3.0.301.0.WNETRXM/degas_tr_global_images_OS3.0.301.0.WNETRXM_20260506.0000.00_16.0_tr_a45b82ac38.tgz",
+            "https://bn.d.miui.com/OS3.0.301.0.WNETRXM/degas_tr_global_images_OS3.0.301.0.WNETRXM_20260506.0000.00_16.0_tr_a45b82ac38.tgz"
+          ]
+        },
+        {
+          "version": "OS3.0.4.0.WNETRXM",
+          "build_date": "2026-03-21",
+          "android": "16.0",
+          "hyperos": "3.0",
+          "filename": "degas_tr_global_images_OS3.0.4.0.WNETRXM_20260321.0000.00_16.0_tr_ae39b2fd33.tgz",
+          "md5_prefix": "ae39b2fd33",
+          "md5": null,
+          "sha256": null,
+          "size_bytes": 8124006980,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS3.0.4.0.WNETRXM/degas_tr_global_images_OS3.0.4.0.WNETRXM_20260321.0000.00_16.0_tr_ae39b2fd33.tgz",
+            "https://bn.d.miui.com/OS3.0.4.0.WNETRXM/degas_tr_global_images_OS3.0.4.0.WNETRXM_20260321.0000.00_16.0_tr_ae39b2fd33.tgz"
+          ]
+        },
+        {
+          "version": "OS3.0.1.0.WNETRXM",
+          "build_date": "2026-01-08",
+          "android": "16.0",
+          "hyperos": "3.0",
+          "filename": "degas_tr_global_images_OS3.0.1.0.WNETRXM_20260108.0000.00_16.0_tr_7914f9cf6e.tgz",
+          "md5_prefix": "7914f9cf6e",
+          "md5": null,
+          "sha256": null,
+          "size_bytes": 8132267163,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS3.0.1.0.WNETRXM/degas_tr_global_images_OS3.0.1.0.WNETRXM_20260108.0000.00_16.0_tr_7914f9cf6e.tgz",
+            "https://bn.d.miui.com/OS3.0.1.0.WNETRXM/degas_tr_global_images_OS3.0.1.0.WNETRXM_20260108.0000.00_16.0_tr_7914f9cf6e.tgz"
+          ]
+        },
+        {
+          "version": "OS2.0.207.0.VNETRXM",
+          "build_date": "2025-12-18",
+          "android": "15.0",
+          "hyperos": "2.2",
+          "filename": "degas_tr_global_images_OS2.0.207.0.VNETRXM_20251218.0000.00_15.0_tr_30f6ea1300.tgz",
+          "md5_prefix": "30f6ea1300",
+          "md5": null,
+          "sha256": null,
+          "size_bytes": 7755727562,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS2.0.207.0.VNETRXM/degas_tr_global_images_OS2.0.207.0.VNETRXM_20251218.0000.00_15.0_tr_30f6ea1300.tgz",
+            "https://bn.d.miui.com/OS2.0.207.0.VNETRXM/degas_tr_global_images_OS2.0.207.0.VNETRXM_20251218.0000.00_15.0_tr_30f6ea1300.tgz"
+          ]
+        },
+        {
+          "version": "OS2.0.206.0.VNETRXM",
+          "build_date": "2025-11-17",
+          "android": "15.0",
+          "hyperos": "2.2",
+          "filename": "degas_tr_global_images_OS2.0.206.0.VNETRXM_20251117.0000.00_15.0_tr_b15b1b1899.tgz",
+          "md5_prefix": "b15b1b1899",
+          "md5": null,
+          "sha256": null,
+          "size_bytes": 7755041040,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS2.0.206.0.VNETRXM/degas_tr_global_images_OS2.0.206.0.VNETRXM_20251117.0000.00_15.0_tr_b15b1b1899.tgz",
+            "https://bn.d.miui.com/OS2.0.206.0.VNETRXM/degas_tr_global_images_OS2.0.206.0.VNETRXM_20251117.0000.00_15.0_tr_b15b1b1899.tgz"
+          ]
+        },
+        {
+          "version": "OS2.0.205.0.VNETRXM",
+          "build_date": "2025-10-15",
+          "android": "15.0",
+          "hyperos": "2.2",
+          "filename": "degas_tr_global_images_OS2.0.205.0.VNETRXM_20251015.0000.00_15.0_tr_5fcbe11944.tgz",
+          "md5_prefix": "5fcbe11944",
+          "md5": "5fcbe1194492d2d09988631546e96f81",
+          "sha256": null,
+          "size_bytes": 7784025120,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS2.0.205.0.VNETRXM/degas_tr_global_images_OS2.0.205.0.VNETRXM_20251015.0000.00_15.0_tr_5fcbe11944.tgz",
+            "https://bn.d.miui.com/OS2.0.205.0.VNETRXM/degas_tr_global_images_OS2.0.205.0.VNETRXM_20251015.0000.00_15.0_tr_5fcbe11944.tgz"
+          ]
+        },
+        {
+          "version": "OS2.0.204.0.VNETRXM",
+          "build_date": "2025-09-18",
+          "android": "15.0",
+          "hyperos": "2.2",
+          "filename": "degas_tr_global_images_OS2.0.204.0.VNETRXM_20250918.0000.00_15.0_tr_c6b8ad955e.tgz",
+          "md5_prefix": "c6b8ad955e",
+          "md5": "c6b8ad955ee3fc10a9e42eaa1bcd6ec1",
+          "sha256": null,
+          "size_bytes": 7783760185,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS2.0.204.0.VNETRXM/degas_tr_global_images_OS2.0.204.0.VNETRXM_20250918.0000.00_15.0_tr_c6b8ad955e.tgz",
+            "https://bn.d.miui.com/OS2.0.204.0.VNETRXM/degas_tr_global_images_OS2.0.204.0.VNETRXM_20250918.0000.00_15.0_tr_c6b8ad955e.tgz"
+          ]
+        },
+        {
+          "version": "OS2.0.203.0.VNETRXM",
+          "build_date": "2025-08-14",
+          "android": "15.0",
+          "hyperos": "2.2",
+          "filename": "degas_tr_global_images_OS2.0.203.0.VNETRXM_20250814.0000.00_15.0_tr_0f79264eeb.tgz",
+          "md5_prefix": "0f79264eeb",
+          "md5": "0f79264eebc6ede802b1ed7cb1088316",
+          "sha256": null,
+          "size_bytes": 7775515152,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS2.0.203.0.VNETRXM/degas_tr_global_images_OS2.0.203.0.VNETRXM_20250814.0000.00_15.0_tr_0f79264eeb.tgz",
+            "https://bn.d.miui.com/OS2.0.203.0.VNETRXM/degas_tr_global_images_OS2.0.203.0.VNETRXM_20250814.0000.00_15.0_tr_0f79264eeb.tgz"
+          ]
+        },
+        {
+          "version": "OS2.0.202.0.VNETRXM",
+          "build_date": "2025-06-26",
+          "android": "15.0",
+          "hyperos": "2.2",
+          "filename": "degas_tr_global_images_OS2.0.202.0.VNETRXM_20250626.0000.00_15.0_tr_73f683d703.tgz",
+          "md5_prefix": "73f683d703",
+          "md5": "73f683d703d1d7ae14b5d6b0c39447db",
+          "sha256": null,
+          "size_bytes": 7763068895,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS2.0.202.0.VNETRXM/degas_tr_global_images_OS2.0.202.0.VNETRXM_20250626.0000.00_15.0_tr_73f683d703.tgz",
+            "https://bn.d.miui.com/OS2.0.202.0.VNETRXM/degas_tr_global_images_OS2.0.202.0.VNETRXM_20250626.0000.00_15.0_tr_73f683d703.tgz"
+          ]
+        },
+        {
+          "version": "OS2.0.102.0.VNETRXM",
+          "build_date": "2025-05-06",
+          "android": "15.0",
+          "hyperos": "2.1",
+          "filename": "degas_tr_global_images_OS2.0.102.0.VNETRXM_20250506.0000.00_15.0_tr_2422b274f8.tgz",
+          "md5_prefix": "2422b274f8",
+          "md5": "2422b274f8e3edd4e549eb4966f4ce23",
+          "sha256": null,
+          "size_bytes": 7724775385,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS2.0.102.0.VNETRXM/degas_tr_global_images_OS2.0.102.0.VNETRXM_20250506.0000.00_15.0_tr_2422b274f8.tgz",
+            "https://bn.d.miui.com/OS2.0.102.0.VNETRXM/degas_tr_global_images_OS2.0.102.0.VNETRXM_20250506.0000.00_15.0_tr_2422b274f8.tgz"
+          ]
+        },
+        {
+          "version": "OS2.0.101.0.VNETRXM",
+          "build_date": "2025-03-26",
+          "android": "15.0",
+          "hyperos": "2.1",
+          "filename": "degas_tr_global_images_OS2.0.101.0.VNETRXM_20250326.0000.00_15.0_tr_a43e442450.tgz",
+          "md5_prefix": "a43e442450",
+          "md5": "a43e442450a3cc4083958dad4022e6a1",
+          "sha256": null,
+          "size_bytes": 7785402288,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS2.0.101.0.VNETRXM/degas_tr_global_images_OS2.0.101.0.VNETRXM_20250326.0000.00_15.0_tr_a43e442450.tgz",
+            "https://bn.d.miui.com/OS2.0.101.0.VNETRXM/degas_tr_global_images_OS2.0.101.0.VNETRXM_20250326.0000.00_15.0_tr_a43e442450.tgz"
+          ]
+        },
+        {
+          "version": "OS2.0.3.0.VNETRXM",
+          "build_date": "2025-01-23",
+          "android": "15.0",
+          "hyperos": "2.0",
+          "filename": "degas_tr_global_images_OS2.0.3.0.VNETRXM_20250123.0000.00_15.0_tr_e258ad7a0e.tgz",
+          "md5_prefix": "e258ad7a0e",
+          "md5": "e258ad7a0eab72c7ac28f2aedef756ce",
+          "sha256": null,
+          "size_bytes": 7789958293,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS2.0.3.0.VNETRXM/degas_tr_global_images_OS2.0.3.0.VNETRXM_20250123.0000.00_15.0_tr_e258ad7a0e.tgz",
+            "https://bn.d.miui.com/OS2.0.3.0.VNETRXM/degas_tr_global_images_OS2.0.3.0.VNETRXM_20250123.0000.00_15.0_tr_e258ad7a0e.tgz"
+          ]
+        },
+        {
+          "version": "OS2.0.2.0.VNETRXM",
+          "build_date": "2025-01-09",
+          "android": "15.0",
+          "hyperos": "2.0",
+          "filename": "degas_tr_global_images_OS2.0.2.0.VNETRXM_20250109.0000.00_15.0_tr_52e2ef0f63.tgz",
+          "md5_prefix": "52e2ef0f63",
+          "md5": "52e2ef0f6351f530fb9abdaf1e709b9a",
+          "sha256": null,
+          "size_bytes": 7761541283,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS2.0.2.0.VNETRXM/degas_tr_global_images_OS2.0.2.0.VNETRXM_20250109.0000.00_15.0_tr_52e2ef0f63.tgz",
+            "https://bn.d.miui.com/OS2.0.2.0.VNETRXM/degas_tr_global_images_OS2.0.2.0.VNETRXM_20250109.0000.00_15.0_tr_52e2ef0f63.tgz"
+          ]
+        },
+        {
+          "version": "OS1.0.6.0.UNETRXM",
+          "build_date": "2024-11-25",
+          "android": "14.0",
+          "hyperos": "1.0",
+          "filename": "degas_tr_global_images_OS1.0.6.0.UNETRXM_20241125.0000.00_14.0_tr_f4b7dd390c.tgz",
+          "md5_prefix": "f4b7dd390c",
+          "md5": "f4b7dd390c4daabd4fae61c4c2a7a98a",
+          "sha256": null,
+          "size_bytes": 7025838625,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS1.0.6.0.UNETRXM/degas_tr_global_images_OS1.0.6.0.UNETRXM_20241125.0000.00_14.0_tr_f4b7dd390c.tgz",
+            "https://bn.d.miui.com/OS1.0.6.0.UNETRXM/degas_tr_global_images_OS1.0.6.0.UNETRXM_20241125.0000.00_14.0_tr_f4b7dd390c.tgz"
+          ]
+        },
+        {
+          "version": "OS1.0.5.0.UNETRXM",
+          "build_date": "2024-10-31",
+          "android": "14.0",
+          "hyperos": "1.0",
+          "filename": "degas_tr_global_images_OS1.0.5.0.UNETRXM_20241031.0000.00_14.0_tr_3631e50a35.tgz",
+          "md5_prefix": "3631e50a35",
+          "md5": null,
+          "sha256": null,
+          "size_bytes": 7167093602,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS1.0.5.0.UNETRXM/degas_tr_global_images_OS1.0.5.0.UNETRXM_20241031.0000.00_14.0_tr_3631e50a35.tgz",
+            "https://bn.d.miui.com/OS1.0.5.0.UNETRXM/degas_tr_global_images_OS1.0.5.0.UNETRXM_20241031.0000.00_14.0_tr_3631e50a35.tgz"
+          ]
+        },
+        {
+          "version": "OS1.0.3.0.UNETRXM",
+          "build_date": "2024-09-20",
+          "android": "14.0",
+          "hyperos": "1.0",
+          "filename": "degas_tr_global_images_OS1.0.3.0.UNETRXM_20240920.0000.00_14.0_tr_e12e87c505.tgz",
+          "md5_prefix": "e12e87c505",
+          "md5": "e12e87c505162641811f40e975822da0",
+          "sha256": null,
+          "size_bytes": 7143195926,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS1.0.3.0.UNETRXM/degas_tr_global_images_OS1.0.3.0.UNETRXM_20240920.0000.00_14.0_tr_e12e87c505.tgz",
+            "https://bn.d.miui.com/OS1.0.3.0.UNETRXM/degas_tr_global_images_OS1.0.3.0.UNETRXM_20240920.0000.00_14.0_tr_e12e87c505.tgz"
+          ]
+        },
+        {
+          "version": "OS1.0.2.0.UNETRXM",
+          "build_date": "2024-08-20",
+          "android": "14.0",
+          "hyperos": "1.0",
+          "filename": "degas_tr_global_images_OS1.0.2.0.UNETRXM_20240820.0000.00_14.0_tr_2d18b7bfd3.tgz",
+          "md5_prefix": "2d18b7bfd3",
+          "md5": "2d18b7bfd3a4005cd2a4ae1319822d2b",
+          "sha256": null,
+          "size_bytes": 6971018413,
+          "status": "pending",
+          "release_tag": null,
+          "released_at": null,
+          "release_url": null,
+          "direct_urls": {},
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS1.0.2.0.UNETRXM/degas_tr_global_images_OS1.0.2.0.UNETRXM_20240820.0000.00_14.0_tr_2d18b7bfd3.tgz",
+            "https://bn.d.miui.com/OS1.0.2.0.UNETRXM/degas_tr_global_images_OS1.0.2.0.UNETRXM_20240820.0000.00_14.0_tr_2d18b7bfd3.tgz"
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,261 @@
+name: Firmware Dumper
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+
+  workflow_dispatch:
+    inputs:
+      region:
+        description: Region to process (leave empty for all)
+        required: false
+        type: choice
+        options:
+          - ''
+          - global
+          - eea
+          - global_dc
+          - id
+          - ru
+          - tw
+          - tr
+      version:
+        description: Specific firmware version to dump (optional)
+        required: false
+        type: string
+        default: ''
+      max_jobs:
+        description: Maximum builds to dump in this run (0 for unlimited)
+        required: false
+        type: string
+        default: '6'
+      reindex_only:
+        description: Regenerate README.md and index.json without dumping
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: firmware-dumper
+  cancel-in-progress: false
+
+jobs:
+  prepare:
+    name: Prepare and Plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
+      has_jobs: ${{ steps.plan.outputs.has_jobs }}
+      job_count: ${{ steps.plan.outputs.count }}
+      updates_added: ${{ steps.check.outputs.updates_added || '0' }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Check upstream firmware sources
+        id: check
+        if: ${{ !inputs.reindex_only && !inputs.version }}
+        env:
+          INPUT_REGION: ${{ inputs.region }}
+        run: |
+          if [ -n "$INPUT_REGION" ]; then
+            ./fwdump check --region "$INPUT_REGION"
+          else
+            ./fwdump check
+          fi
+
+      - name: Plan prioritized dump queue
+        id: plan
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          INPUT_REGION: ${{ inputs.region }}
+          INPUT_VERSION: ${{ inputs.version }}
+          INPUT_MAX_JOBS: ${{ inputs.max_jobs }}
+          INPUT_REINDEX: ${{ inputs.reindex_only }}
+        run: |
+          if [ "$INPUT_REINDEX" = "true" ]; then
+            echo 'matrix={"include":[]}' >> "$GITHUB_OUTPUT"
+            echo 'has_jobs=false' >> "$GITHUB_OUTPUT"
+            echo 'count=0' >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          args=(plan --max "${INPUT_MAX_JOBS:-6}")
+          if [ -n "$INPUT_REGION" ]; then
+            args+=(--region "$INPUT_REGION")
+          fi
+          if [ -n "$INPUT_VERSION" ]; then
+            args+=(--version "$INPUT_VERSION")
+          fi
+          ./fwdump "${args[@]}"
+
+      - name: Upload prepared manifests
+        uses: actions/upload-artifact@v4
+        with:
+          name: prepared-manifests
+          path: manifests/*.json
+          retention-days: 5
+          if-no-files-found: error
+
+  dump:
+    name: Dump (${{ matrix.version }})
+    needs: prepare
+    if: ${{ needs.prepare.outputs.has_jobs == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix: ${{ fromJson(needs.prepare.outputs.matrix) }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Restore prepared manifests
+        uses: actions/download-artifact@v4
+        with:
+          name: prepared-manifests
+          path: manifests
+
+      - name: Free runner disk space
+        run: |
+          df -h
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL \
+                      /opt/hostedtoolcache/go /opt/hostedtoolcache/Ruby /opt/hostedtoolcache/Java \
+                      "$AGENT_TOOLSDIRECTORY" 2>/dev/null || true
+          docker system prune -af 2>/dev/null || true
+          df -h
+
+      - name: Install download and extraction accelerators
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y aria2 pigz
+
+      - name: Download, extract, and publish release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          ./fwdump dump "${{ matrix.version }}" \
+            --work-dir "${{ runner.temp }}/fwdump-${{ matrix.version }}" \
+            --result-out "result-${{ matrix.version }}.json"
+
+      - name: Upload dump result metadata
+        uses: actions/upload-artifact@v4
+        with:
+          name: dump-result-${{ matrix.version }}
+          path: result-${{ matrix.version }}.json
+          retention-days: 5
+          if-no-files-found: error
+
+  finalize:
+    name: Finalize Manifests and Index
+    needs: [prepare, dump]
+    if: ${{ always() && needs.prepare.result == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Restore prepared manifests
+        uses: actions/download-artifact@v4
+        with:
+          name: prepared-manifests
+          path: prepared_manifests
+
+      - name: Download dump result artifacts
+        uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          pattern: dump-result-*
+          path: results
+          merge-multiple: true
+
+      - name: Apply results, validate manifests, and update index
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          shopt -s nullglob
+          result_files=(results/*.json)
+          ./fwdump apply-results --merge-manifests prepared_manifests --sync-github "${result_files[@]}"
+          ./fwdump validate
+          ./fwdump index
+
+      - name: Write workflow summary
+        env:
+          UPDATES_ADDED: ${{ needs.prepare.outputs.updates_added }}
+          PLANNED_COUNT: ${{ needs.prepare.outputs.job_count }}
+          DUMP_RESULT: ${{ needs.dump.result }}
+        run: |
+          {
+            echo "## Firmware Dumper Run Summary"
+            echo ""
+            echo "- Upstream builds added: ${UPDATES_ADDED:-0}"
+            echo "- Planned dump jobs: ${PLANNED_COUNT:-0}"
+            echo "- Matrix dump status: ${DUMP_RESULT}"
+            echo ""
+            echo "### Manifest Status"
+            ./fwdump doctor
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Commit and push manifest and index updates
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ -z "$(git status --porcelain manifests/ README.md index.json)" ]; then
+            echo "No changes to manifests, README.md, or index.json."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+
+          git add manifests/ README.md index.json
+          git commit -m "chore(manifests): sync firmware releases and README index [skip ci]"
+
+          for attempt in 1 2 3; do
+            if git push origin HEAD:main; then
+              echo "Pushed manifest and index updates."
+              exit 0
+            fi
+            echo "Push attempt ${attempt}/3 failed; resetting to origin/main and regenerating..."
+            sleep $((attempt * 5))
+            git fetch origin main
+            git reset --hard origin/main
+            shopt -s nullglob
+            result_files=(results/*.json)
+            ./fwdump apply-results --merge-manifests prepared_manifests --sync-github "${result_files[@]}"
+            ./fwdump validate
+            ./fwdump index
+            git add manifests/ README.md index.json
+            git commit -m "chore(manifests): sync firmware releases and README index [skip ci]" || exit 0
+          done
+
+          echo "Failed to push changes after 3 attempts."
+          exit 1

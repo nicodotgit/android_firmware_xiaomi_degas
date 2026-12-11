@@ -1,0 +1,100 @@
+{
+  "codename": "degas",
+  "name": "Xiaomi 14T",
+  "soc": "MediaTek Dimensity 8300 Ultra (MT6897)",
+  "repository": "nicodotgit/android_firmware_xiaomi_degas",
+  "legacy_repository": "nicodotgit/degas-fw-dump",
+  "split_threshold_bytes": 2097152000,
+  "direct_assets": [
+    "boot.img",
+    "init_boot.img",
+    "SHA256SUMS"
+  ],
+  "mirrors": [
+    "https://cdnorg.d.miui.com/{version}/{filename}",
+    "https://bn.d.miui.com/{version}/{filename}"
+  ],
+  "sources": {
+    "mi_community_url": "https://sgp-api.buy.mi.com/bbs/api/global/phone/getlinepackagelist",
+    "tracker_latest_url": "https://raw.githubusercontent.com/XiaomiFirmwareUpdater/miui-updates-tracker/master/data/latest.yml",
+    "tracker_rss_url": "https://raw.githubusercontent.com/XiaomiFirmwareUpdater/miui-updates-tracker/master/rss/degas.xml"
+  },
+  "regions": {
+    "global": {
+      "name": "Global",
+      "code": "MIXM",
+      "branch_codename": "degas_global",
+      "mi_community_key": "degas_global_global_F"
+    },
+    "eea": {
+      "name": "Europe (EEA)",
+      "code": "EUXM",
+      "branch_codename": "degas_eea_global",
+      "mi_community_key": "degas_eea_global_eea_F"
+    },
+    "global_dc": {
+      "name": "Global DC",
+      "code": "MIDC",
+      "branch_codename": "degas_dc_global",
+      "mi_community_key": "degas_dc_global_global_F"
+    },
+    "id": {
+      "name": "Indonesia",
+      "code": "IDXM",
+      "branch_codename": "degas_id_global",
+      "mi_community_key": "degas_id_global_id_F"
+    },
+    "ru": {
+      "name": "Russia",
+      "code": "RUXM",
+      "branch_codename": "degas_ru_global",
+      "mi_community_key": "degas_ru_global_ru_F"
+    },
+    "tw": {
+      "name": "Taiwan",
+      "code": "TWXM",
+      "branch_codename": "degas_tw_global",
+      "mi_community_key": "degas_tw_global_tw_F"
+    },
+    "tr": {
+      "name": "Turkey",
+      "code": "TRXM",
+      "branch_codename": "degas_tr_global",
+      "mi_community_key": "degas_tr_global_tr_F"
+    }
+  },
+  "hyperos_rules": [
+    {
+      "pattern": "^OS4\\.0\\.4\\d\\d\\.",
+      "hyperos": "4.1"
+    },
+    {
+      "pattern": "^OS4\\.",
+      "hyperos": "4.0"
+    },
+    {
+      "pattern": "^OS3\\.0\\.3\\d\\d\\.",
+      "hyperos": "3.1"
+    },
+    {
+      "pattern": "^OS3\\.",
+      "hyperos": "3.0"
+    },
+    {
+      "pattern": "^OS2\\.0\\.2\\d\\d\\.",
+      "hyperos": "2.2"
+    },
+    {
+      "pattern": "^OS2\\.0\\.1\\d\\d\\.",
+      "hyperos": "2.1"
+    },
+    {
+      "pattern": "^OS2\\.",
+      "hyperos": "2.0"
+    },
+    {
+      "pattern": "^OS1\\.",
+      "hyperos": "1.0"
+    }
+  ]
+}

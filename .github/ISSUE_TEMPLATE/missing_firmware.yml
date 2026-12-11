@@ -1,0 +1,49 @@
+name: Missing Firmware Report
+description: Report an official Xiaomi 14T (degas) fastboot ROM missing from the manifests.
+title: "[Missing Firmware]: "
+labels: ["firmware-request"]
+body:
+  - type: markdown
+    attributes:
+      value: >
+        Use this form to report an official Xiaomi 14T (degas) fastboot `.tgz` package
+        that has not yet been indexed automatically. Recovery `.zip` OTAs are not supported.
+
+  - type: dropdown
+    id: region
+    attributes:
+      label: Region
+      options:
+        - Global (MIXM)
+        - Europe / EEA (EUXM)
+        - Global DC (MIDC)
+        - Indonesia (IDXM)
+        - Russia (RUXM)
+        - Taiwan (TWXM)
+        - Turkey (TRXM)
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Firmware Version
+      placeholder: OS3.0.306.0.WNEEUXM
+    validations:
+      required: true
+
+  - type: input
+    id: source_url
+    attributes:
+      label: Official Fastboot Package URL or Filename
+      placeholder: https://cdnorg.d.miui.com/OS3.0.306.0.WNEEUXM/degas_eea_global_images_OS3.0.306.0.WNEEUXM_20260916.0000.00_16.0_eea_be2619498d.tgz
+    validations:
+      required: true
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Additional Context
+      placeholder: Where was this build announced or observed?
+    validations:
+      required: false

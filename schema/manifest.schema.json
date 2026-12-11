@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/schema/manifest.schema.json",
+  "title": "Xiaomi 14T (degas) Regional Firmware Manifest v2",
+  "type": "object",
+  "required": ["schema_version", "region", "builds"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "type": "integer",
+      "const": 2
+    },
+    "region": {
+      "type": "string",
+      "enum": ["global", "eea", "global_dc", "id", "ru", "tw", "tr"]
+    },
+    "builds": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "version",
+          "build_date",
+          "android",
+          "hyperos",
+          "filename",
+          "md5_prefix",
+          "md5",
+          "sha256",
+          "size_bytes",
+          "status",
+          "release_tag",
+          "released_at"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "version": {
+            "type": "string",
+            "pattern": "^(?:OS|V)\\d+(?:\\.\\d+)+\\.[A-Z]{6,8}$"
+          },
+          "build_date": {
+            "type": "string",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          },
+          "android": {
+            "type": "string",
+            "pattern": "^\\d+(?:\\.\\d+)?$"
+          },
+          "hyperos": {
+            "type": "string",
+            "minLength": 1
+          },
+          "filename": {
+            "type": "string",
+            "pattern": "^degas_[a-z0-9_]+_images_.+_[0-9a-f]{10}\\.tgz$"
+          },
+          "md5_prefix": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{10}$"
+          },
+          "md5": {
+            "type": ["string", "null"],
+            "pattern": "^[0-9a-f]{32}$"
+          },
+          "sha256": {
+            "type": ["string", "null"],
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "size_bytes": {
+            "type": ["integer", "null"],
+            "minimum": 1
+          },
+          "status": {
+            "type": "string",
+            "enum": ["pending", "released", "unavailable"]
+          },
+          "release_tag": {
+            "type": ["string", "null"],
+            "minLength": 1
+          },
+          "released_at": {
+            "type": ["string", "null"],
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$"
+          }
+        }
+      }
+    }
+  }
+}
