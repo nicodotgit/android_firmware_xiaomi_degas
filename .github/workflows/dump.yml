@@ -129,7 +129,7 @@ jobs:
           python-version: '3.12'
 
       - name: Restore prepared manifests
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: prepared-manifests
           path: manifests
@@ -184,13 +184,13 @@ jobs:
           python-version: '3.12'
 
       - name: Restore prepared manifests
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: prepared-manifests
           path: prepared_manifests
 
       - name: Download dump result artifacts
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         continue-on-error: true
         with:
           pattern: dump-result-*
