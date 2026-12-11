@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/schema/manifest.schema.json",
+  "$id": "https://github.com/degas-developers/android_firmware_xiaomi_degas/schema/manifest.schema.json",
   "title": "Xiaomi 14T (degas) Regional Firmware Manifest v2",
   "type": "object",
   "required": ["schema_version", "region", "builds"],

@@ -47,7 +47,7 @@ def test_github_client_upload_asset_streams_exact_bytes(tmp_path: Path) -> None:
         asset_path = tmp_path / "payload.bin"
         asset_path.write_bytes(payload)
 
-        client = GitHubClient("nicodotgit/android_firmware_xiaomi_degas", token="test-token")
+        client = GitHubClient("degas-developers/android_firmware_xiaomi_degas", token="test-token")
         release = {
             "id": 99,
             "upload_url": f"http://127.0.0.1:{port}/uploads/99/assets{{?name,label}}",

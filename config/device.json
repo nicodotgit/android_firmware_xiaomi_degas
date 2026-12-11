@@ -2,8 +2,7 @@
   "codename": "degas",
   "name": "Xiaomi 14T",
   "soc": "MediaTek Dimensity 8300 Ultra (MT6897)",
-  "repository": "nicodotgit/android_firmware_xiaomi_degas",
-  "legacy_repository": "nicodotgit/degas-fw-dump",
+  "repository": "degas-developers/android_firmware_xiaomi_degas",
   "split_threshold_bytes": 2097152000,
   "direct_assets": [
     "boot.img",

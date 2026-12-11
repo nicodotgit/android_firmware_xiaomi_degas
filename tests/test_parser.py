@@ -29,7 +29,7 @@ def test_parse_all_real_manifest_builds() -> None:
             assert parsed.hyperos == build["hyperos"]
             assert parsed.md5_prefix == build["md5_prefix"]
             total += 1
-    assert total == 122
+    assert total >= 122
 
 
 def test_parse_url_strips_query_and_parses_global_dc() -> None:

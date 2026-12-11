@@ -38,7 +38,6 @@ class DeviceConfig:
     name: str
     soc: str
     default_repository: str
-    legacy_repository: str
     split_threshold_bytes: int
     direct_assets: tuple[str, ...]
     mirrors: tuple[str, ...]
@@ -102,7 +101,6 @@ def load_config(path: str | Path | None = None) -> DeviceConfig:
         name=raw["name"],
         soc=raw["soc"],
         default_repository=raw["repository"],
-        legacy_repository=raw["legacy_repository"],
         split_threshold_bytes=int(raw["split_threshold_bytes"]),
         direct_assets=tuple(raw.get("direct_assets", [])),
         mirrors=tuple(raw["mirrors"]),
