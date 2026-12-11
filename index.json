@@ -8,16 +8,16 @@
   },
   "summary": {
     "total_builds": 122,
-    "released_builds": 0
+    "released_builds": 6
   },
   "regions": {
     "global": {
       "name": "Global",
       "code": "MIXM",
       "build_count": 19,
-      "released_count": 0,
+      "released_count": 1,
       "latest_version": "OS3.0.305.0.WNEMIXM",
-      "latest_released_version": null,
+      "latest_released_version": "OS3.0.305.0.WNEMIXM",
       "builds": [
         {
           "version": "OS3.0.305.0.WNEMIXM",
@@ -26,14 +26,18 @@
           "hyperos": "3.1",
           "filename": "degas_global_images_OS3.0.305.0.WNEMIXM_20260916.0000.00_16.0_global_dfdcd114cb.tgz",
           "md5_prefix": "dfdcd114cb",
-          "md5": null,
-          "sha256": null,
+          "md5": "dfdcd114cb6c198666f301207d01a474",
+          "sha256": "a4eff86f5c5c74c45e3a2ac8e478b84a3556dc40d7d6d6b95b1c534670a6dfe6",
           "size_bytes": 8966479998,
-          "status": "pending",
-          "release_tag": null,
-          "released_at": null,
-          "release_url": null,
-          "direct_urls": {},
+          "status": "released",
+          "release_tag": "OS3.0.305.0.WNEMIXM",
+          "released_at": "2026-12-11T03:27:00Z",
+          "release_url": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/tag/OS3.0.305.0.WNEMIXM",
+          "direct_urls": {
+            "boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS3.0.305.0.WNEMIXM/boot.img",
+            "init_boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS3.0.305.0.WNEMIXM/init_boot.img",
+            "SHA256SUMS": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS3.0.305.0.WNEMIXM/SHA256SUMS"
+          },
           "mirror_urls": [
             "https://cdnorg.d.miui.com/OS3.0.305.0.WNEMIXM/degas_global_images_OS3.0.305.0.WNEMIXM_20260916.0000.00_16.0_global_dfdcd114cb.tgz",
             "https://bn.d.miui.com/OS3.0.305.0.WNEMIXM/degas_global_images_OS3.0.305.0.WNEMIXM_20260916.0000.00_16.0_global_dfdcd114cb.tgz"
@@ -405,9 +409,9 @@
       "name": "Europe (EEA)",
       "code": "EUXM",
       "build_count": 21,
-      "released_count": 0,
+      "released_count": 1,
       "latest_version": "OS3.0.306.0.WNEEUXM",
-      "latest_released_version": null,
+      "latest_released_version": "OS3.0.306.0.WNEEUXM",
       "builds": [
         {
           "version": "OS3.0.306.0.WNEEUXM",
@@ -417,13 +421,17 @@
           "filename": "degas_eea_global_images_OS3.0.306.0.WNEEUXM_20260916.0000.00_16.0_eea_be2619498d.tgz",
           "md5_prefix": "be2619498d",
           "md5": "be2619498d5ab3e8420aeb9d8d2f55ee",
-          "sha256": null,
+          "sha256": "58065e0cc3d6de8f616885a7bfa27f5063e7a4f1be2f449e1fc439fda54b41ba",
           "size_bytes": 8379050383,
-          "status": "pending",
-          "release_tag": null,
-          "released_at": null,
-          "release_url": null,
-          "direct_urls": {},
+          "status": "released",
+          "release_tag": "OS3.0.306.0.WNEEUXM",
+          "released_at": "2026-12-11T03:32:45Z",
+          "release_url": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/tag/OS3.0.306.0.WNEEUXM",
+          "direct_urls": {
+            "boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS3.0.306.0.WNEEUXM/boot.img",
+            "init_boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS3.0.306.0.WNEEUXM/init_boot.img",
+            "SHA256SUMS": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS3.0.306.0.WNEEUXM/SHA256SUMS"
+          },
           "mirror_urls": [
             "https://cdnorg.d.miui.com/OS3.0.306.0.WNEEUXM/degas_eea_global_images_OS3.0.306.0.WNEEUXM_20260916.0000.00_16.0_eea_be2619498d.tgz",
             "https://bn.d.miui.com/OS3.0.306.0.WNEEUXM/degas_eea_global_images_OS3.0.306.0.WNEEUXM_20260916.0000.00_16.0_eea_be2619498d.tgz"
@@ -965,9 +973,9 @@
       "name": "Indonesia",
       "code": "IDXM",
       "build_count": 18,
-      "released_count": 0,
+      "released_count": 1,
       "latest_version": "OS3.0.305.0.WNEIDXM",
-      "latest_released_version": null,
+      "latest_released_version": "OS3.0.305.0.WNEIDXM",
       "builds": [
         {
           "version": "OS3.0.305.0.WNEIDXM",
@@ -976,14 +984,18 @@
           "hyperos": "3.1",
           "filename": "degas_id_global_images_OS3.0.305.0.WNEIDXM_20260928.0000.00_16.0_id_d11ac9d4cc.tgz",
           "md5_prefix": "d11ac9d4cc",
-          "md5": null,
-          "sha256": null,
+          "md5": "d11ac9d4cc6ed9c2e074221d4d68f9b1",
+          "sha256": "50c6018b397f2ec1bc2ca07bca976d588bba4df030d9038477a5195df8b4984e",
           "size_bytes": 8262238767,
-          "status": "pending",
-          "release_tag": null,
-          "released_at": null,
-          "release_url": null,
-          "direct_urls": {},
+          "status": "released",
+          "release_tag": "OS3.0.305.0.WNEIDXM",
+          "released_at": "2026-12-11T03:28:53Z",
+          "release_url": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/tag/OS3.0.305.0.WNEIDXM",
+          "direct_urls": {
+            "boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS3.0.305.0.WNEIDXM/boot.img",
+            "init_boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS3.0.305.0.WNEIDXM/init_boot.img",
+            "SHA256SUMS": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS3.0.305.0.WNEIDXM/SHA256SUMS"
+          },
           "mirror_urls": [
             "https://cdnorg.d.miui.com/OS3.0.305.0.WNEIDXM/degas_id_global_images_OS3.0.305.0.WNEIDXM_20260928.0000.00_16.0_id_d11ac9d4cc.tgz",
             "https://bn.d.miui.com/OS3.0.305.0.WNEIDXM/degas_id_global_images_OS3.0.305.0.WNEIDXM_20260928.0000.00_16.0_id_d11ac9d4cc.tgz"
@@ -1335,9 +1347,9 @@
       "name": "Russia",
       "code": "RUXM",
       "build_count": 18,
-      "released_count": 0,
+      "released_count": 1,
       "latest_version": "OS3.0.304.0.WNERUXM",
-      "latest_released_version": null,
+      "latest_released_version": "OS3.0.304.0.WNERUXM",
       "builds": [
         {
           "version": "OS3.0.304.0.WNERUXM",
@@ -1347,13 +1359,17 @@
           "filename": "degas_ru_global_images_OS3.0.304.0.WNERUXM_20261020.0000.00_16.0_ru_d088d5ae5f.tgz",
           "md5_prefix": "d088d5ae5f",
           "md5": "d088d5ae5f0a15346763725f0cb358c7",
-          "sha256": null,
+          "sha256": "8b08bc81415abe30c126571d0d416e14a2fb2aeded684a3c0075c6d008b11d2a",
           "size_bytes": 8871059827,
-          "status": "pending",
-          "release_tag": null,
-          "released_at": null,
-          "release_url": null,
-          "direct_urls": {},
+          "status": "released",
+          "release_tag": "OS3.0.304.0.WNERUXM",
+          "released_at": "2026-12-11T03:46:03Z",
+          "release_url": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/tag/OS3.0.304.0.WNERUXM",
+          "direct_urls": {
+            "boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS3.0.304.0.WNERUXM/boot.img",
+            "init_boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS3.0.304.0.WNERUXM/init_boot.img",
+            "SHA256SUMS": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS3.0.304.0.WNERUXM/SHA256SUMS"
+          },
           "mirror_urls": [
             "https://cdnorg.d.miui.com/OS3.0.304.0.WNERUXM/degas_ru_global_images_OS3.0.304.0.WNERUXM_20261020.0000.00_16.0_ru_d088d5ae5f.tgz",
             "https://bn.d.miui.com/OS3.0.304.0.WNERUXM/degas_ru_global_images_OS3.0.304.0.WNERUXM_20261020.0000.00_16.0_ru_d088d5ae5f.tgz"
@@ -1705,9 +1721,9 @@
       "name": "Taiwan",
       "code": "TWXM",
       "build_count": 20,
-      "released_count": 0,
+      "released_count": 1,
       "latest_version": "OS3.0.304.0.WNETWXM",
-      "latest_released_version": null,
+      "latest_released_version": "OS3.0.304.0.WNETWXM",
       "builds": [
         {
           "version": "OS3.0.304.0.WNETWXM",
@@ -1717,13 +1733,17 @@
           "filename": "degas_tw_global_images_OS3.0.304.0.WNETWXM_20261020.0000.00_16.0_tw_107c1654e9.tgz",
           "md5_prefix": "107c1654e9",
           "md5": "107c1654e929371079d271738ec3a1b9",
-          "sha256": null,
+          "sha256": "d2ffc06dcbf65b29b2a284196bea4fc13088f882cea76507eaa6fb50ca2396fb",
           "size_bytes": 7679636852,
-          "status": "pending",
-          "release_tag": null,
-          "released_at": null,
-          "release_url": null,
-          "direct_urls": {},
+          "status": "released",
+          "release_tag": "OS3.0.304.0.WNETWXM",
+          "released_at": "2026-12-11T03:27:16Z",
+          "release_url": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/tag/OS3.0.304.0.WNETWXM",
+          "direct_urls": {
+            "boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS3.0.304.0.WNETWXM/boot.img",
+            "init_boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS3.0.304.0.WNETWXM/init_boot.img",
+            "SHA256SUMS": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS3.0.304.0.WNETWXM/SHA256SUMS"
+          },
           "mirror_urls": [
             "https://cdnorg.d.miui.com/OS3.0.304.0.WNETWXM/degas_tw_global_images_OS3.0.304.0.WNETWXM_20261020.0000.00_16.0_tw_107c1654e9.tgz",
             "https://bn.d.miui.com/OS3.0.304.0.WNETWXM/degas_tw_global_images_OS3.0.304.0.WNETWXM_20261020.0000.00_16.0_tw_107c1654e9.tgz"
@@ -2115,9 +2135,9 @@
       "name": "Turkey",
       "code": "TRXM",
       "build_count": 20,
-      "released_count": 0,
+      "released_count": 1,
       "latest_version": "OS3.0.304.0.WNETRXM",
-      "latest_released_version": null,
+      "latest_released_version": "OS3.0.304.0.WNETRXM",
       "builds": [
         {
           "version": "OS3.0.304.0.WNETRXM",
@@ -2126,14 +2146,18 @@
           "hyperos": "3.1",
           "filename": "degas_tr_global_images_OS3.0.304.0.WNETRXM_20261020.0000.00_16.0_tr_66236300f5.tgz",
           "md5_prefix": "66236300f5",
-          "md5": null,
-          "sha256": null,
+          "md5": "66236300f5e8fc9dd86b597123764627",
+          "sha256": "16cf159b2f71ada42fc7fce73faae3dc9e4b15a1c06aecdb043708f10426f70b",
           "size_bytes": 8212710475,
-          "status": "pending",
-          "release_tag": null,
-          "released_at": null,
-          "release_url": null,
-          "direct_urls": {},
+          "status": "released",
+          "release_tag": "OS3.0.304.0.WNETRXM",
+          "released_at": "2026-12-11T03:43:51Z",
+          "release_url": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/tag/OS3.0.304.0.WNETRXM",
+          "direct_urls": {
+            "boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS3.0.304.0.WNETRXM/boot.img",
+            "init_boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS3.0.304.0.WNETRXM/init_boot.img",
+            "SHA256SUMS": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS3.0.304.0.WNETRXM/SHA256SUMS"
+          },
           "mirror_urls": [
             "https://cdnorg.d.miui.com/OS3.0.304.0.WNETRXM/degas_tr_global_images_OS3.0.304.0.WNETRXM_20261020.0000.00_16.0_tr_66236300f5.tgz",
             "https://bn.d.miui.com/OS3.0.304.0.WNETRXM/degas_tr_global_images_OS3.0.304.0.WNETRXM_20261020.0000.00_16.0_tr_66236300f5.tgz"

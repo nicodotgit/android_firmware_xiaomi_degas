@@ -9,12 +9,12 @@
       "hyperos": "3.1",
       "filename": "degas_global_images_OS3.0.305.0.WNEMIXM_20260916.0000.00_16.0_global_dfdcd114cb.tgz",
       "md5_prefix": "dfdcd114cb",
-      "md5": null,
-      "sha256": null,
+      "md5": "dfdcd114cb6c198666f301207d01a474",
+      "sha256": "a4eff86f5c5c74c45e3a2ac8e478b84a3556dc40d7d6d6b95b1c534670a6dfe6",
       "size_bytes": 8966479998,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS3.0.305.0.WNEMIXM",
+      "released_at": "2026-12-11T03:27:00Z"
     },
     {
       "version": "OS3.0.303.0.WNEMIXM",

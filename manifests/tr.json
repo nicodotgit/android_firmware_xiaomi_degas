@@ -9,12 +9,12 @@
       "hyperos": "3.1",
       "filename": "degas_tr_global_images_OS3.0.304.0.WNETRXM_20261020.0000.00_16.0_tr_66236300f5.tgz",
       "md5_prefix": "66236300f5",
-      "md5": null,
-      "sha256": null,
+      "md5": "66236300f5e8fc9dd86b597123764627",
+      "sha256": "16cf159b2f71ada42fc7fce73faae3dc9e4b15a1c06aecdb043708f10426f70b",
       "size_bytes": 8212710475,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS3.0.304.0.WNETRXM",
+      "released_at": "2026-12-11T03:43:51Z"
     },
     {
       "version": "OS3.0.303.0.WNETRXM",

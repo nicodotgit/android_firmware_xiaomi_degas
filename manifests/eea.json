@@ -10,11 +10,11 @@
       "filename": "degas_eea_global_images_OS3.0.306.0.WNEEUXM_20260916.0000.00_16.0_eea_be2619498d.tgz",
       "md5_prefix": "be2619498d",
       "md5": "be2619498d5ab3e8420aeb9d8d2f55ee",
-      "sha256": null,
+      "sha256": "58065e0cc3d6de8f616885a7bfa27f5063e7a4f1be2f449e1fc439fda54b41ba",
       "size_bytes": 8379050383,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS3.0.306.0.WNEEUXM",
+      "released_at": "2026-12-11T03:32:45Z"
     },
     {
       "version": "OS3.0.305.0.WNEEUXM",

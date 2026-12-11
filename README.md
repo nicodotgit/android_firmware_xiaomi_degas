@@ -15,13 +15,13 @@ Every release is mirrored as individual partition images and flashing scripts (w
 <!-- BEGIN GENERATED: latest -->
 | Region | Latest Version | HyperOS | Android | Build Date | Size | Direct Access |
 |---|---|---:|---:|:---:|---:|---|
-| Global | `OS3.0.305.0.WNEMIXM` | 3.1 | 16.0 | 2026-09-16 | 8.35 GiB | Queued · [Official .tgz](https://cdnorg.d.miui.com/OS3.0.305.0.WNEMIXM/degas_global_images_OS3.0.305.0.WNEMIXM_20260916.0000.00_16.0_global_dfdcd114cb.tgz) |
-| Europe (EEA) | `OS3.0.306.0.WNEEUXM` | 3.1 | 16.0 | 2026-09-16 | 7.80 GiB | Queued · [Official .tgz](https://cdnorg.d.miui.com/OS3.0.306.0.WNEEUXM/degas_eea_global_images_OS3.0.306.0.WNEEUXM_20260916.0000.00_16.0_eea_be2619498d.tgz) |
+| Global | `OS3.0.305.0.WNEMIXM` | 3.1 | 16.0 | 2026-09-16 | 8.35 GiB | [Release](https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/tag/OS3.0.305.0.WNEMIXM) · [boot.img](https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS3.0.305.0.WNEMIXM/boot.img) · [init_boot.img](https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS3.0.305.0.WNEMIXM/init_boot.img) · [SHA256SUMS](https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS3.0.305.0.WNEMIXM/SHA256SUMS) |
+| Europe (EEA) | `OS3.0.306.0.WNEEUXM` | 3.1 | 16.0 | 2026-09-16 | 7.80 GiB | [Release](https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/tag/OS3.0.306.0.WNEEUXM) · [boot.img](https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS3.0.306.0.WNEEUXM/boot.img) · [init_boot.img](https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS3.0.306.0.WNEEUXM/init_boot.img) · [SHA256SUMS](https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS3.0.306.0.WNEEUXM/SHA256SUMS) |
 | Global DC | `OS3.0.304.0.WNEMIDC` | 3.1 | 16.0 | 2026-10-20 | 6.81 GiB | Queued · [Official .tgz](https://cdnorg.d.miui.com/OS3.0.304.0.WNEMIDC/degas_dc_global_images_OS3.0.304.0.WNEMIDC_20261020.0000.00_16.0_global_dc_339bf3af5f.tgz) |
-| Indonesia | `OS3.0.305.0.WNEIDXM` | 3.1 | 16.0 | 2026-09-28 | 7.69 GiB | Queued · [Official .tgz](https://cdnorg.d.miui.com/OS3.0.305.0.WNEIDXM/degas_id_global_images_OS3.0.305.0.WNEIDXM_20260928.0000.00_16.0_id_d11ac9d4cc.tgz) |
-| Russia | `OS3.0.304.0.WNERUXM` | 3.1 | 16.0 | 2026-10-20 | 8.26 GiB | Queued · [Official .tgz](https://cdnorg.d.miui.com/OS3.0.304.0.WNERUXM/degas_ru_global_images_OS3.0.304.0.WNERUXM_20261020.0000.00_16.0_ru_d088d5ae5f.tgz) |
-| Taiwan | `OS3.0.304.0.WNETWXM` | 3.1 | 16.0 | 2026-10-20 | 7.15 GiB | Queued · [Official .tgz](https://cdnorg.d.miui.com/OS3.0.304.0.WNETWXM/degas_tw_global_images_OS3.0.304.0.WNETWXM_20261020.0000.00_16.0_tw_107c1654e9.tgz) |
-| Turkey | `OS3.0.304.0.WNETRXM` | 3.1 | 16.0 | 2026-10-20 | 7.65 GiB | Queued · [Official .tgz](https://cdnorg.d.miui.com/OS3.0.304.0.WNETRXM/degas_tr_global_images_OS3.0.304.0.WNETRXM_20261020.0000.00_16.0_tr_66236300f5.tgz) |
+| Indonesia | `OS3.0.305.0.WNEIDXM` | 3.1 | 16.0 | 2026-09-28 | 7.69 GiB | [Release](https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/tag/OS3.0.305.0.WNEIDXM) · [boot.img](https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS3.0.305.0.WNEIDXM/boot.img) · [init_boot.img](https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS3.0.305.0.WNEIDXM/init_boot.img) · [SHA256SUMS](https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS3.0.305.0.WNEIDXM/SHA256SUMS) |
+| Russia | `OS3.0.304.0.WNERUXM` | 3.1 | 16.0 | 2026-10-20 | 8.26 GiB | [Release](https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/tag/OS3.0.304.0.WNERUXM) · [boot.img](https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS3.0.304.0.WNERUXM/boot.img) · [init_boot.img](https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS3.0.304.0.WNERUXM/init_boot.img) · [SHA256SUMS](https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS3.0.304.0.WNERUXM/SHA256SUMS) |
+| Taiwan | `OS3.0.304.0.WNETWXM` | 3.1 | 16.0 | 2026-10-20 | 7.15 GiB | [Release](https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/tag/OS3.0.304.0.WNETWXM) · [boot.img](https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS3.0.304.0.WNETWXM/boot.img) · [init_boot.img](https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS3.0.304.0.WNETWXM/init_boot.img) · [SHA256SUMS](https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS3.0.304.0.WNETWXM/SHA256SUMS) |
+| Turkey | `OS3.0.304.0.WNETRXM` | 3.1 | 16.0 | 2026-10-20 | 7.65 GiB | [Release](https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/tag/OS3.0.304.0.WNETRXM) · [boot.img](https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS3.0.304.0.WNETRXM/boot.img) · [init_boot.img](https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS3.0.304.0.WNETRXM/init_boot.img) · [SHA256SUMS](https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS3.0.304.0.WNETRXM/SHA256SUMS) |
 <!-- END GENERATED: latest -->
 
 ---
@@ -32,11 +32,11 @@ Each regional section below lists every tracked official fastboot build ordered 
 
 <!-- BEGIN GENERATED: archive -->
 <details>
-<summary><strong>Global</strong> (MIXM) - 19 builds, latest: <code>OS3.0.305.0.WNEMIXM</code> (2026-09-16)</summary>
+<summary><strong>Global</strong> (MIXM) - 1/19 dumped, latest: <code>OS3.0.305.0.WNEMIXM</code> (2026-09-16)</summary>
 
 | Version | HyperOS | Android | Build Date | Size | MD5 | Downloads |
 |---|---:|---:|:---:|---:|---|---|
-| `OS3.0.305.0.WNEMIXM` | 3.1 | 16.0 | 2026-09-16 | 8.35 GiB | `dfdcd114cb...` | Queued · [Official .tgz](https://cdnorg.d.miui.com/OS3.0.305.0.WNEMIXM/degas_global_images_OS3.0.305.0.WNEMIXM_20260916.0000.00_16.0_global_dfdcd114cb.tgz) |
+| `OS3.0.305.0.WNEMIXM` | 3.1 | 16.0 | 2026-09-16 | 8.35 GiB | `dfdcd114cb6c198666f301207d01a474` | [Release](https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/tag/OS3.0.305.0.WNEMIXM) · [boot.img](https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS3.0.305.0.WNEMIXM/boot.img) · [init_boot.img](https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS3.0.305.0.WNEMIXM/init_boot.img) · [SHA256SUMS](https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS3.0.305.0.WNEMIXM/SHA256SUMS) |
 | `OS3.0.303.0.WNEMIXM` | 3.1 | 16.0 | 2026-08-06 | 8.35 GiB | `f26ce211e9975f91f9d2843f895514c2` | Queued · [Official .tgz](https://cdnorg.d.miui.com/OS3.0.303.0.WNEMIXM/degas_global_images_OS3.0.303.0.WNEMIXM_20260806.0000.00_16.0_global_f26ce211e9.tgz) |
 | `OS3.0.302.0.WNEMIXM` | 3.1 | 16.0 | 2026-06-08 | 8.37 GiB | `2c86759df3b23755ecf2f61db5e2be2f` | Queued · [Official .tgz](https://cdnorg.d.miui.com/OS3.0.302.0.WNEMIXM/degas_global_images_OS3.0.302.0.WNEMIXM_20260608.0000.00_16.0_global_2c86759df3.tgz) |
 | `OS3.0.301.0.WNEMIXM` | 3.1 | 16.0 | 2026-04-22 | 8.34 GiB | `4b6e5bb286d63805227d125f6b0ff4af` | Queued · [Official .tgz](https://cdnorg.d.miui.com/OS3.0.301.0.WNEMIXM/degas_global_images_OS3.0.301.0.WNEMIXM_20260422.0000.00_16.0_global_4b6e5bb286.tgz) |
@@ -59,11 +59,11 @@ Each regional section below lists every tracked official fastboot build ordered 
 </details>
 
 <details>
-<summary><strong>Europe (EEA)</strong> (EUXM) - 21 builds, latest: <code>OS3.0.306.0.WNEEUXM</code> (2026-09-16)</summary>
+<summary><strong>Europe (EEA)</strong> (EUXM) - 1/21 dumped, latest: <code>OS3.0.306.0.WNEEUXM</code> (2026-09-16)</summary>
 
 | Version | HyperOS | Android | Build Date | Size | MD5 | Downloads |
 |---|---:|---:|:---:|---:|---|---|
-| `OS3.0.306.0.WNEEUXM` | 3.1 | 16.0 | 2026-09-16 | 7.80 GiB | `be2619498d5ab3e8420aeb9d8d2f55ee` | Queued · [Official .tgz](https://cdnorg.d.miui.com/OS3.0.306.0.WNEEUXM/degas_eea_global_images_OS3.0.306.0.WNEEUXM_20260916.0000.00_16.0_eea_be2619498d.tgz) |
+| `OS3.0.306.0.WNEEUXM` | 3.1 | 16.0 | 2026-09-16 | 7.80 GiB | `be2619498d5ab3e8420aeb9d8d2f55ee` | [Release](https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/tag/OS3.0.306.0.WNEEUXM) · [boot.img](https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS3.0.306.0.WNEEUXM/boot.img) · [init_boot.img](https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS3.0.306.0.WNEEUXM/init_boot.img) · [SHA256SUMS](https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS3.0.306.0.WNEEUXM/SHA256SUMS) |
 | `OS3.0.305.0.WNEEUXM` | 3.1 | 16.0 | 2026-07-28 | 7.80 GiB | `1914a77a6d58060a2931662c2bae486a` | Queued · [Official .tgz](https://cdnorg.d.miui.com/OS3.0.305.0.WNEEUXM/degas_eea_global_images_OS3.0.305.0.WNEEUXM_20260728.0000.00_16.0_eea_1914a77a6d.tgz) |
 | `OS3.0.304.0.WNEEUXM` | 3.1 | 16.0 | 2026-07-10 | 7.80 GiB | `d47994093d...` | Queued · [Official .tgz](https://cdnorg.d.miui.com/OS3.0.304.0.WNEEUXM/degas_eea_global_images_OS3.0.304.0.WNEEUXM_20260710.0000.00_16.0_eea_d47994093d.tgz) |
 | `OS3.0.303.0.WNEEUXM` | 3.1 | 16.0 | 2026-05-20 | 7.77 GiB | `99e5b08e917e40daf63e5e6e81641984` | Queued · [Official .tgz](https://cdnorg.d.miui.com/OS3.0.303.0.WNEEUXM/degas_eea_global_images_OS3.0.303.0.WNEEUXM_20260520.0000.00_16.0_eea_99e5b08e91.tgz) |
@@ -102,11 +102,11 @@ Each regional section below lists every tracked official fastboot build ordered 
 </details>
 
 <details>
-<summary><strong>Indonesia</strong> (IDXM) - 18 builds, latest: <code>OS3.0.305.0.WNEIDXM</code> (2026-09-28)</summary>
+<summary><strong>Indonesia</strong> (IDXM) - 1/18 dumped, latest: <code>OS3.0.305.0.WNEIDXM</code> (2026-09-28)</summary>
 
 | Version | HyperOS | Android | Build Date | Size | MD5 | Downloads |
 |---|---:|---:|:---:|---:|---|---|
-| `OS3.0.305.0.WNEIDXM` | 3.1 | 16.0 | 2026-09-28 | 7.69 GiB | `d11ac9d4cc...` | Queued · [Official .tgz](https://cdnorg.d.miui.com/OS3.0.305.0.WNEIDXM/degas_id_global_images_OS3.0.305.0.WNEIDXM_20260928.0000.00_16.0_id_d11ac9d4cc.tgz) |
+| `OS3.0.305.0.WNEIDXM` | 3.1 | 16.0 | 2026-09-28 | 7.69 GiB | `d11ac9d4cc6ed9c2e074221d4d68f9b1` | [Release](https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/tag/OS3.0.305.0.WNEIDXM) · [boot.img](https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS3.0.305.0.WNEIDXM/boot.img) · [init_boot.img](https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS3.0.305.0.WNEIDXM/init_boot.img) · [SHA256SUMS](https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS3.0.305.0.WNEIDXM/SHA256SUMS) |
 | `OS3.0.304.0.WNEIDXM` | 3.1 | 16.0 | 2026-07-10 | 7.69 GiB | `08ef6decc6...` | Queued · [Official .tgz](https://cdnorg.d.miui.com/OS3.0.304.0.WNEIDXM/degas_id_global_images_OS3.0.304.0.WNEIDXM_20260710.0000.00_16.0_id_08ef6decc6.tgz) |
 | `OS3.0.303.0.WNEIDXM` | 3.1 | 16.0 | 2026-05-20 | 7.67 GiB | `53621cf098...` | Queued · [Official .tgz](https://cdnorg.d.miui.com/OS3.0.303.0.WNEIDXM/degas_id_global_images_OS3.0.303.0.WNEIDXM_20260520.0000.00_16.0_id_53621cf098.tgz) |
 | `OS3.0.301.0.WNEIDXM` | 3.1 | 16.0 | 2026-04-22 | 7.67 GiB | `58518e613e...` | Queued · [Official .tgz](https://cdnorg.d.miui.com/OS3.0.301.0.WNEIDXM/degas_id_global_images_OS3.0.301.0.WNEIDXM_20260422.0000.00_16.0_id_58518e613e.tgz) |
@@ -128,11 +128,11 @@ Each regional section below lists every tracked official fastboot build ordered 
 </details>
 
 <details>
-<summary><strong>Russia</strong> (RUXM) - 18 builds, latest: <code>OS3.0.304.0.WNERUXM</code> (2026-10-20)</summary>
+<summary><strong>Russia</strong> (RUXM) - 1/18 dumped, latest: <code>OS3.0.304.0.WNERUXM</code> (2026-10-20)</summary>
 
 | Version | HyperOS | Android | Build Date | Size | MD5 | Downloads |
 |---|---:|---:|:---:|---:|---|---|
-| `OS3.0.304.0.WNERUXM` | 3.1 | 16.0 | 2026-10-20 | 8.26 GiB | `d088d5ae5f0a15346763725f0cb358c7` | Queued · [Official .tgz](https://cdnorg.d.miui.com/OS3.0.304.0.WNERUXM/degas_ru_global_images_OS3.0.304.0.WNERUXM_20261020.0000.00_16.0_ru_d088d5ae5f.tgz) |
+| `OS3.0.304.0.WNERUXM` | 3.1 | 16.0 | 2026-10-20 | 8.26 GiB | `d088d5ae5f0a15346763725f0cb358c7` | [Release](https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/tag/OS3.0.304.0.WNERUXM) · [boot.img](https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS3.0.304.0.WNERUXM/boot.img) · [init_boot.img](https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS3.0.304.0.WNERUXM/init_boot.img) · [SHA256SUMS](https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS3.0.304.0.WNERUXM/SHA256SUMS) |
 | `OS3.0.303.0.WNERUXM` | 3.1 | 16.0 | 2026-08-11 | 8.25 GiB | `ccf2257d386c380b6fddcf31c864465c` | Queued · [Official .tgz](https://cdnorg.d.miui.com/OS3.0.303.0.WNERUXM/degas_ru_global_images_OS3.0.303.0.WNERUXM_20260811.0000.00_16.0_ru_ccf2257d38.tgz) |
 | `OS3.0.302.0.WNERUXM` | 3.1 | 16.0 | 2026-06-12 | 8.25 GiB | `790a03170932dc7cabed037f1baf6911` | Queued · [Official .tgz](https://cdnorg.d.miui.com/OS3.0.302.0.WNERUXM/degas_ru_global_images_OS3.0.302.0.WNERUXM_20260612.0000.00_16.0_ru_790a031709.tgz) |
 | `OS3.0.301.0.WNERUXM` | 3.1 | 16.0 | 2026-05-06 | 8.22 GiB | `ee4b39e3b953314f649843c1f59b1e39` | Queued · [Official .tgz](https://cdnorg.d.miui.com/OS3.0.301.0.WNERUXM/degas_ru_global_images_OS3.0.301.0.WNERUXM_20260506.0000.00_16.0_ru_ee4b39e3b9.tgz) |
@@ -154,11 +154,11 @@ Each regional section below lists every tracked official fastboot build ordered 
 </details>
 
 <details>
-<summary><strong>Taiwan</strong> (TWXM) - 20 builds, latest: <code>OS3.0.304.0.WNETWXM</code> (2026-10-20)</summary>
+<summary><strong>Taiwan</strong> (TWXM) - 1/20 dumped, latest: <code>OS3.0.304.0.WNETWXM</code> (2026-10-20)</summary>
 
 | Version | HyperOS | Android | Build Date | Size | MD5 | Downloads |
 |---|---:|---:|:---:|---:|---|---|
-| `OS3.0.304.0.WNETWXM` | 3.1 | 16.0 | 2026-10-20 | 7.15 GiB | `107c1654e929371079d271738ec3a1b9` | Queued · [Official .tgz](https://cdnorg.d.miui.com/OS3.0.304.0.WNETWXM/degas_tw_global_images_OS3.0.304.0.WNETWXM_20261020.0000.00_16.0_tw_107c1654e9.tgz) |
+| `OS3.0.304.0.WNETWXM` | 3.1 | 16.0 | 2026-10-20 | 7.15 GiB | `107c1654e929371079d271738ec3a1b9` | [Release](https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/tag/OS3.0.304.0.WNETWXM) · [boot.img](https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS3.0.304.0.WNETWXM/boot.img) · [init_boot.img](https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS3.0.304.0.WNETWXM/init_boot.img) · [SHA256SUMS](https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS3.0.304.0.WNETWXM/SHA256SUMS) |
 | `OS3.0.303.0.WNETWXM` | 3.1 | 16.0 | 2026-08-11 | 7.14 GiB | `18398d0930a879d25014b7114021ab08` | Queued · [Official .tgz](https://cdnorg.d.miui.com/OS3.0.303.0.WNETWXM/degas_tw_global_images_OS3.0.303.0.WNETWXM_20260811.0000.00_16.0_tw_18398d0930.tgz) |
 | `OS3.0.302.0.WNETWXM` | 3.1 | 16.0 | 2026-06-11 | 7.14 GiB | `c1263ac0f631067d4954638befd29b83` | Queued · [Official .tgz](https://cdnorg.d.miui.com/OS3.0.302.0.WNETWXM/degas_tw_global_images_OS3.0.302.0.WNETWXM_20260611.0000.00_16.0_tw_c1263ac0f6.tgz) |
 | `OS3.0.301.0.WNETWXM` | 3.1 | 16.0 | 2026-05-06 | 7.10 GiB | `892b2685db2a16bbbe82dad80cf145e1` | Queued · [Official .tgz](https://cdnorg.d.miui.com/OS3.0.301.0.WNETWXM/degas_tw_global_images_OS3.0.301.0.WNETWXM_20260506.0000.00_16.0_tw_892b2685db.tgz) |
@@ -182,11 +182,11 @@ Each regional section below lists every tracked official fastboot build ordered 
 </details>
 
 <details>
-<summary><strong>Turkey</strong> (TRXM) - 20 builds, latest: <code>OS3.0.304.0.WNETRXM</code> (2026-10-20)</summary>
+<summary><strong>Turkey</strong> (TRXM) - 1/20 dumped, latest: <code>OS3.0.304.0.WNETRXM</code> (2026-10-20)</summary>
 
 | Version | HyperOS | Android | Build Date | Size | MD5 | Downloads |
 |---|---:|---:|:---:|---:|---|---|
-| `OS3.0.304.0.WNETRXM` | 3.1 | 16.0 | 2026-10-20 | 7.65 GiB | `66236300f5...` | Queued · [Official .tgz](https://cdnorg.d.miui.com/OS3.0.304.0.WNETRXM/degas_tr_global_images_OS3.0.304.0.WNETRXM_20261020.0000.00_16.0_tr_66236300f5.tgz) |
+| `OS3.0.304.0.WNETRXM` | 3.1 | 16.0 | 2026-10-20 | 7.65 GiB | `66236300f5e8fc9dd86b597123764627` | [Release](https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/tag/OS3.0.304.0.WNETRXM) · [boot.img](https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS3.0.304.0.WNETRXM/boot.img) · [init_boot.img](https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS3.0.304.0.WNETRXM/init_boot.img) · [SHA256SUMS](https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS3.0.304.0.WNETRXM/SHA256SUMS) |
 | `OS3.0.303.0.WNETRXM` | 3.1 | 16.0 | 2026-08-11 | 7.63 GiB | `1cb433d316...` | Queued · [Official .tgz](https://cdnorg.d.miui.com/OS3.0.303.0.WNETRXM/degas_tr_global_images_OS3.0.303.0.WNETRXM_20260811.0000.00_16.0_tr_1cb433d316.tgz) |
 | `OS3.0.302.0.WNETRXM` | 3.1 | 16.0 | 2026-06-12 | 7.63 GiB | `14620eac5c...` | Queued · [Official .tgz](https://cdnorg.d.miui.com/OS3.0.302.0.WNETRXM/degas_tr_global_images_OS3.0.302.0.WNETRXM_20260612.0000.00_16.0_tr_14620eac5c.tgz) |
 | `OS3.0.301.0.WNETRXM` | 3.1 | 16.0 | 2026-05-06 | 7.60 GiB | `a45b82ac38...` | Queued · [Official .tgz](https://cdnorg.d.miui.com/OS3.0.301.0.WNETRXM/degas_tr_global_images_OS3.0.301.0.WNETRXM_20260506.0000.00_16.0_tr_a45b82ac38.tgz) |

@@ -10,11 +10,11 @@
       "filename": "degas_tw_global_images_OS3.0.304.0.WNETWXM_20261020.0000.00_16.0_tw_107c1654e9.tgz",
       "md5_prefix": "107c1654e9",
       "md5": "107c1654e929371079d271738ec3a1b9",
-      "sha256": null,
+      "sha256": "d2ffc06dcbf65b29b2a284196bea4fc13088f882cea76507eaa6fb50ca2396fb",
       "size_bytes": 7679636852,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS3.0.304.0.WNETWXM",
+      "released_at": "2026-12-11T03:27:16Z"
     },
     {
       "version": "OS3.0.303.0.WNETWXM",

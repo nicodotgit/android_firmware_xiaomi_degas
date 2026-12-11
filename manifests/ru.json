@@ -10,11 +10,11 @@
       "filename": "degas_ru_global_images_OS3.0.304.0.WNERUXM_20261020.0000.00_16.0_ru_d088d5ae5f.tgz",
       "md5_prefix": "d088d5ae5f",
       "md5": "d088d5ae5f0a15346763725f0cb358c7",
-      "sha256": null,
+      "sha256": "8b08bc81415abe30c126571d0d416e14a2fb2aeded684a3c0075c6d008b11d2a",
       "size_bytes": 8871059827,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS3.0.304.0.WNERUXM",
+      "released_at": "2026-12-11T03:46:03Z"
     },
     {
       "version": "OS3.0.303.0.WNERUXM",
