@@ -23,12 +23,12 @@
       "hyperos": "3.1",
       "filename": "degas_tr_global_images_OS3.0.303.0.WNETRXM_20260811.0000.00_16.0_tr_1cb433d316.tgz",
       "md5_prefix": "1cb433d316",
-      "md5": null,
-      "sha256": null,
+      "md5": "1cb433d316429fab4e799a2ba188ee33",
+      "sha256": "9b98420b1a6abec2ab9d2bcc6314a91476ab02f2adac439fc1a92ad4b3cfda2f",
       "size_bytes": 8194594227,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS3.0.303.0.WNETRXM",
+      "released_at": "2026-12-11T04:27:35Z"
     },
     {
       "version": "OS3.0.302.0.WNETRXM",
@@ -37,12 +37,12 @@
       "hyperos": "3.1",
       "filename": "degas_tr_global_images_OS3.0.302.0.WNETRXM_20260612.0000.00_16.0_tr_14620eac5c.tgz",
       "md5_prefix": "14620eac5c",
-      "md5": null,
-      "sha256": null,
+      "md5": "14620eac5cc0cfd0074b58e85e04c7e6",
+      "sha256": "c5646fd38ffef680a65452e9cbecdbf98581172f7ededb99c07495fb577b4875",
       "size_bytes": 8194867653,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS3.0.302.0.WNETRXM",
+      "released_at": "2026-12-11T04:47:59Z"
     },
     {
       "version": "OS3.0.301.0.WNETRXM",
@@ -51,12 +51,12 @@
       "hyperos": "3.1",
       "filename": "degas_tr_global_images_OS3.0.301.0.WNETRXM_20260506.0000.00_16.0_tr_a45b82ac38.tgz",
       "md5_prefix": "a45b82ac38",
-      "md5": null,
-      "sha256": null,
+      "md5": "a45b82ac387249b3705b387fca60745d",
+      "sha256": "8557cd8920f89ad0345da74dfd075d4ce065acf2de095ecc49bd187eefe6fc75",
       "size_bytes": 8165373649,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS3.0.301.0.WNETRXM",
+      "released_at": "2026-12-11T05:10:08Z"
     },
     {
       "version": "OS3.0.4.0.WNETRXM",
@@ -65,12 +65,12 @@
       "hyperos": "3.0",
       "filename": "degas_tr_global_images_OS3.0.4.0.WNETRXM_20260321.0000.00_16.0_tr_ae39b2fd33.tgz",
       "md5_prefix": "ae39b2fd33",
-      "md5": null,
-      "sha256": null,
+      "md5": "ae39b2fd33d75ae3b6767f6ab7762851",
+      "sha256": "11f5108b89bb6c8cc6ede6c87d363758fb2b9e3062fb4077df6435b5d5d2a782",
       "size_bytes": 8124006980,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS3.0.4.0.WNETRXM",
+      "released_at": "2026-12-11T05:56:52Z"
     },
     {
       "version": "OS3.0.1.0.WNETRXM",

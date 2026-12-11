@@ -24,11 +24,11 @@
       "filename": "degas_global_images_OS3.0.303.0.WNEMIXM_20260806.0000.00_16.0_global_f26ce211e9.tgz",
       "md5_prefix": "f26ce211e9",
       "md5": "f26ce211e9975f91f9d2843f895514c2",
-      "sha256": null,
+      "sha256": "e7228e50acbd5f395a2f11ed58d1f48d1b7f9409eb4cfa6e15fa0868b52a44c4",
       "size_bytes": 8962134415,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS3.0.303.0.WNEMIXM",
+      "released_at": "2026-12-11T04:36:28Z"
     },
     {
       "version": "OS3.0.302.0.WNEMIXM",
@@ -38,11 +38,11 @@
       "filename": "degas_global_images_OS3.0.302.0.WNEMIXM_20260608.0000.00_16.0_global_2c86759df3.tgz",
       "md5_prefix": "2c86759df3",
       "md5": "2c86759df3b23755ecf2f61db5e2be2f",
-      "sha256": null,
+      "sha256": "76115a219ab4199928b1afad8c573b137b09f9a4df4d59ce59d2603d5756c9f8",
       "size_bytes": 8985936673,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS3.0.302.0.WNEMIXM",
+      "released_at": "2026-12-11T05:02:55Z"
     },
     {
       "version": "OS3.0.301.0.WNEMIXM",
@@ -52,11 +52,11 @@
       "filename": "degas_global_images_OS3.0.301.0.WNEMIXM_20260422.0000.00_16.0_global_4b6e5bb286.tgz",
       "md5_prefix": "4b6e5bb286",
       "md5": "4b6e5bb286d63805227d125f6b0ff4af",
-      "sha256": null,
+      "sha256": "bc3a169c7d79cd3cc2643bb1bfd850b63a76ab942d129424ce758adb2c192f58",
       "size_bytes": 8954442852,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS3.0.301.0.WNEMIXM",
+      "released_at": "2026-12-11T05:22:03Z"
     },
     {
       "version": "OS3.0.4.0.WNEMIXM",
@@ -66,11 +66,11 @@
       "filename": "degas_global_images_OS3.0.4.0.WNEMIXM_20260311.0000.00_16.0_global_c590f859b6.tgz",
       "md5_prefix": "c590f859b6",
       "md5": "c590f859b64db52d182a20985ef0022c",
-      "sha256": null,
+      "sha256": "b805e4553b02312f5b6c091c7bc90a47cedc56a35be3ada242a895b0d2a5f8ef",
       "size_bytes": 8893872002,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS3.0.4.0.WNEMIXM",
+      "released_at": "2026-12-11T05:57:51Z"
     },
     {
       "version": "OS3.0.3.0.WNEMIXM",
@@ -80,11 +80,11 @@
       "filename": "degas_global_images_OS3.0.3.0.WNEMIXM_20260107.0000.00_16.0_global_fe0a65fc97.tgz",
       "md5_prefix": "fe0a65fc97",
       "md5": "fe0a65fc978d93bd735d35fcff13be17",
-      "sha256": null,
+      "sha256": "27b75b30ae63f59660d1a3ad7d79b82ba77131fcc52a8e6af5f42d2870666114",
       "size_bytes": 8922468637,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS3.0.3.0.WNEMIXM",
+      "released_at": "2026-12-11T05:59:48Z"
     },
     {
       "version": "OS2.0.208.0.VNEMIXM",

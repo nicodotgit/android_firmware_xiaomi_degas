@@ -24,11 +24,11 @@
       "filename": "degas_tw_global_images_OS3.0.303.0.WNETWXM_20260811.0000.00_16.0_tw_18398d0930.tgz",
       "md5_prefix": "18398d0930",
       "md5": "18398d0930a879d25014b7114021ab08",
-      "sha256": null,
+      "sha256": "8259af916edf7ac4a1bb2f162f853f2cfff484cd2b2c9c6446973d2823e044f9",
       "size_bytes": 7662265631,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS3.0.303.0.WNETWXM",
+      "released_at": "2026-12-11T04:23:07Z"
     },
     {
       "version": "OS3.0.302.0.WNETWXM",
@@ -38,11 +38,11 @@
       "filename": "degas_tw_global_images_OS3.0.302.0.WNETWXM_20260611.0000.00_16.0_tw_c1263ac0f6.tgz",
       "md5_prefix": "c1263ac0f6",
       "md5": "c1263ac0f631067d4954638befd29b83",
-      "sha256": null,
+      "sha256": "9e7f6972a060da8962d0603ad90ef7fe76d888ae5f79b4f88048d48454f6b780",
       "size_bytes": 7662322413,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS3.0.302.0.WNETWXM",
+      "released_at": "2026-12-11T04:53:19Z"
     },
     {
       "version": "OS3.0.301.0.WNETWXM",
@@ -52,11 +52,11 @@
       "filename": "degas_tw_global_images_OS3.0.301.0.WNETWXM_20260506.0000.00_16.0_tw_892b2685db.tgz",
       "md5_prefix": "892b2685db",
       "md5": "892b2685db2a16bbbe82dad80cf145e1",
-      "sha256": null,
+      "sha256": "1cd00f5774ebc5b62884d2240a747f0ca0595090736798d998d436f7f92a0f6d",
       "size_bytes": 7626552144,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS3.0.301.0.WNETWXM",
+      "released_at": "2026-12-11T05:11:08Z"
     },
     {
       "version": "OS3.0.4.0.WNETWXM",
@@ -66,11 +66,11 @@
       "filename": "degas_tw_global_images_OS3.0.4.0.WNETWXM_20260321.0000.00_16.0_tw_1e81f583ed.tgz",
       "md5_prefix": "1e81f583ed",
       "md5": "1e81f583edf962bbf1817ddaa9a506ae",
-      "sha256": null,
+      "sha256": "816ad16d1d28ad9bc80acaeccd7cd99ca2b759054756a7b574097184e3752f8f",
       "size_bytes": 7585343257,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS3.0.4.0.WNETWXM",
+      "released_at": "2026-12-11T05:43:04Z"
     },
     {
       "version": "OS3.0.1.0.WNETWXM",

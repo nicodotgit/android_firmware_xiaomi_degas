@@ -9,12 +9,12 @@
       "hyperos": "3.1",
       "filename": "degas_dc_global_images_OS3.0.304.0.WNEMIDC_20261020.0000.00_16.0_global_dc_339bf3af5f.tgz",
       "md5_prefix": "339bf3af5f",
-      "md5": null,
-      "sha256": null,
+      "md5": "339bf3af5f55440cfa9d9e08260395e9",
+      "sha256": "88cd8a56a8814fdd82ead45668c73989a9f767b0553c920ee3fd5a927c225b40",
       "size_bytes": 7311615780,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS3.0.304.0.WNEMIDC",
+      "released_at": "2026-12-11T04:08:48Z"
     },
     {
       "version": "OS3.0.6.0.WNEMIDC",
@@ -24,11 +24,11 @@
       "filename": "degas_dc_global_images_OS3.0.6.0.WNEMIDC_20260321.0000.00_16.0_global_dc_6141a76109.tgz",
       "md5_prefix": "6141a76109",
       "md5": "6141a76109d491c4aa3e38f75223f04b",
-      "sha256": null,
+      "sha256": "95e05b8d5d68d53afc8749a603eb1235562da5a22a46e57536f3536b8d70a9a2",
       "size_bytes": 7234884382,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS3.0.6.0.WNEMIDC",
+      "released_at": "2026-12-11T05:38:55Z"
     },
     {
       "version": "OS3.0.3.0.WNEMIDC",
@@ -38,11 +38,11 @@
       "filename": "degas_dc_global_images_OS3.0.3.0.WNEMIDC_20260107.0000.00_16.0_global_dc_21e245542e.tgz",
       "md5_prefix": "21e245542e",
       "md5": "21e245542e4ad6dc562eb2d05eeace2a",
-      "sha256": null,
+      "sha256": "10c40e492a5f5c6487957e10e55ce1019a721a14039721e251c3dd00a9f7cc25",
       "size_bytes": 7238927944,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS3.0.3.0.WNEMIDC",
+      "released_at": "2026-12-11T06:11:20Z"
     },
     {
       "version": "OS2.0.8.0.VNEMIDC",

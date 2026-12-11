@@ -24,11 +24,11 @@
       "filename": "degas_ru_global_images_OS3.0.303.0.WNERUXM_20260811.0000.00_16.0_ru_ccf2257d38.tgz",
       "md5_prefix": "ccf2257d38",
       "md5": "ccf2257d386c380b6fddcf31c864465c",
-      "sha256": null,
+      "sha256": "32c118c60f2923a4a7fbd118bd8cd40771c63613295b13a9c07e2bdf78a6c723",
       "size_bytes": 8853678823,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS3.0.303.0.WNERUXM",
+      "released_at": "2026-12-11T04:33:06Z"
     },
     {
       "version": "OS3.0.302.0.WNERUXM",
@@ -38,11 +38,11 @@
       "filename": "degas_ru_global_images_OS3.0.302.0.WNERUXM_20260612.0000.00_16.0_ru_790a031709.tgz",
       "md5_prefix": "790a031709",
       "md5": "790a03170932dc7cabed037f1baf6911",
-      "sha256": null,
+      "sha256": "bc57b2e0648adfe62892e005c28c1ec594199d3260caf3e13e5213bdcbb8a1c4",
       "size_bytes": 8853616882,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS3.0.302.0.WNERUXM",
+      "released_at": "2026-12-11T04:54:42Z"
     },
     {
       "version": "OS3.0.301.0.WNERUXM",
@@ -52,11 +52,11 @@
       "filename": "degas_ru_global_images_OS3.0.301.0.WNERUXM_20260506.0000.00_16.0_ru_ee4b39e3b9.tgz",
       "md5_prefix": "ee4b39e3b9",
       "md5": "ee4b39e3b953314f649843c1f59b1e39",
-      "sha256": null,
+      "sha256": "926bc7eb38b7406f06e7a2b1c08ccbc5483f71435e5374d56eb7796cb8f2ebe2",
       "size_bytes": 8823802281,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS3.0.301.0.WNERUXM",
+      "released_at": "2026-12-11T05:18:40Z"
     },
     {
       "version": "OS3.0.2.0.WNERUXM",
@@ -66,11 +66,11 @@
       "filename": "degas_ru_global_images_OS3.0.2.0.WNERUXM_20260201.0000.00_16.0_ru_64b87fa731.tgz",
       "md5_prefix": "64b87fa731",
       "md5": "64b87fa731bbbeb03db9d9c11f2f55bc",
-      "sha256": null,
+      "sha256": "d02b3ac986b74c12cfc8c979b0cfb6eb6d17a03edf0e78ecb12f23c184ece57e",
       "size_bytes": 8792471148,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS3.0.2.0.WNERUXM",
+      "released_at": "2026-12-11T06:15:25Z"
     },
     {
       "version": "OS2.0.207.0.VNERUXM",

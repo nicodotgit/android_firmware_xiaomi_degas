@@ -23,12 +23,12 @@
       "hyperos": "3.1",
       "filename": "degas_id_global_images_OS3.0.304.0.WNEIDXM_20260710.0000.00_16.0_id_08ef6decc6.tgz",
       "md5_prefix": "08ef6decc6",
-      "md5": null,
-      "sha256": null,
+      "md5": "08ef6decc6d7e0ecba2ab30a14749280",
+      "sha256": "e7a4394c4eb1a64ecdbb95755e1b9f266e6f71fd7857e70d29f5fda16198a0a4",
       "size_bytes": 8257958541,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS3.0.304.0.WNEIDXM",
+      "released_at": "2026-12-11T04:16:29Z"
     },
     {
       "version": "OS3.0.303.0.WNEIDXM",
@@ -37,12 +37,12 @@
       "hyperos": "3.1",
       "filename": "degas_id_global_images_OS3.0.303.0.WNEIDXM_20260520.0000.00_16.0_id_53621cf098.tgz",
       "md5_prefix": "53621cf098",
-      "md5": null,
-      "sha256": null,
+      "md5": "53621cf098fe59fbd8186c97c1c8822a",
+      "sha256": "0fb7fe5ba5b4b66ee3b1ab64ce282e5e177e2017039b297db4ed3c0a6bbaf53b",
       "size_bytes": 8234064262,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS3.0.303.0.WNEIDXM",
+      "released_at": "2026-12-11T04:37:02Z"
     },
     {
       "version": "OS3.0.301.0.WNEIDXM",
@@ -51,12 +51,12 @@
       "hyperos": "3.1",
       "filename": "degas_id_global_images_OS3.0.301.0.WNEIDXM_20260422.0000.00_16.0_id_58518e613e.tgz",
       "md5_prefix": "58518e613e",
-      "md5": null,
-      "sha256": null,
+      "md5": "58518e613e44b2618a29fbf1056ffe53",
+      "sha256": "5d71b6e7d382c635855b22c66d758b91973f78be8bc510704880791928c83858",
       "size_bytes": 8233966559,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS3.0.301.0.WNEIDXM",
+      "released_at": "2026-12-11T05:24:39Z"
     },
     {
       "version": "OS3.0.2.0.WNEIDXM",
@@ -65,12 +65,12 @@
       "hyperos": "3.0",
       "filename": "degas_id_global_images_OS3.0.2.0.WNEIDXM_20260201.0000.00_16.0_id_a66493edf0.tgz",
       "md5_prefix": "a66493edf0",
-      "md5": null,
-      "sha256": null,
+      "md5": "a66493edf0627ec70da03ec7119067c2",
+      "sha256": "ca991d0fb29654a9f743f69d007587787d8119eee0b6bfe7538bb182e6168037",
       "size_bytes": 8193969684,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS3.0.2.0.WNEIDXM",
+      "released_at": "2026-12-11T06:16:46Z"
     },
     {
       "version": "OS2.0.206.0.VNEIDXM",

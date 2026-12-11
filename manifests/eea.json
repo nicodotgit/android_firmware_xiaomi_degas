@@ -24,11 +24,11 @@
       "filename": "degas_eea_global_images_OS3.0.305.0.WNEEUXM_20260728.0000.00_16.0_eea_1914a77a6d.tgz",
       "md5_prefix": "1914a77a6d",
       "md5": "1914a77a6d58060a2931662c2bae486a",
-      "sha256": null,
+      "sha256": "0aeb07367566427c010aea84e993d4592b84ac1f37ef9b2bd1d594d24e85aff7",
       "size_bytes": 8374662432,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS3.0.305.0.WNEEUXM",
+      "released_at": "2026-12-11T04:14:57Z"
     },
     {
       "version": "OS3.0.304.0.WNEEUXM",
@@ -37,12 +37,12 @@
       "hyperos": "3.1",
       "filename": "degas_eea_global_images_OS3.0.304.0.WNEEUXM_20260710.0000.00_16.0_eea_d47994093d.tgz",
       "md5_prefix": "d47994093d",
-      "md5": null,
-      "sha256": null,
+      "md5": "d47994093d99c4eac16d84475a513354",
+      "sha256": "17e6a85cfa9df2e57a78d5f1c50ee5b40ad79dc6f41b6e1ba2d604b85e820b4b",
       "size_bytes": 8374671836,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS3.0.304.0.WNEEUXM",
+      "released_at": "2026-12-11T04:12:38Z"
     },
     {
       "version": "OS3.0.303.0.WNEEUXM",
@@ -52,11 +52,11 @@
       "filename": "degas_eea_global_images_OS3.0.303.0.WNEEUXM_20260520.0000.00_16.0_eea_99e5b08e91.tgz",
       "md5_prefix": "99e5b08e91",
       "md5": "99e5b08e917e40daf63e5e6e81641984",
-      "sha256": null,
+      "sha256": "03be1f4fc11b4a935ce21948e48e8e7c188866fa06e62b6e54d93439e6e29348",
       "size_bytes": 8340016181,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS3.0.303.0.WNEEUXM",
+      "released_at": "2026-12-11T04:45:12Z"
     },
     {
       "version": "OS3.0.302.0.WNEEUXM",
@@ -66,11 +66,11 @@
       "filename": "degas_eea_global_images_OS3.0.302.0.WNEEUXM_20260416.0000.00_16.0_eea_bfbaffc36a.tgz",
       "md5_prefix": "bfbaffc36a",
       "md5": "bfbaffc36ab1fc813a4a88f6b8629018",
-      "sha256": null,
+      "sha256": "09ba41eea3678b23ce457b778714e28542d1b9d02272992f57c1c7c5ab6e94ee",
       "size_bytes": 8339645449,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS3.0.302.0.WNEEUXM",
+      "released_at": "2026-12-11T05:03:36Z"
     },
     {
       "version": "OS3.0.9.0.WNEEUXM",
@@ -80,11 +80,11 @@
       "filename": "degas_eea_global_images_OS3.0.9.0.WNEEUXM_20260204.0000.00_16.0_eea_3a20a1a685.tgz",
       "md5_prefix": "3a20a1a685",
       "md5": "3a20a1a6853040a82311c7a6477c590f",
-      "sha256": null,
+      "sha256": "26c1077915cf47c94d2a70d7415c8daf20296d808bc3c5915f7bd42a5d2f29e6",
       "size_bytes": 8306033691,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS3.0.9.0.WNEEUXM",
+      "released_at": "2026-12-11T05:27:23Z"
     },
     {
       "version": "OS3.0.8.0.WNEEUXM",
@@ -93,12 +93,12 @@
       "hyperos": "3.0",
       "filename": "degas_eea_global_images_OS3.0.8.0.WNEEUXM_20260127.0000.00_16.0_eea_be487b9a39.tgz",
       "md5_prefix": "be487b9a39",
-      "md5": null,
-      "sha256": null,
+      "md5": "be487b9a399b7c26039f34eb8d7a4ba3",
+      "sha256": "617f63012f3aa21dd812622e2af3121954ff0f81a752462210e380b69b626f0b",
       "size_bytes": 8306067085,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS3.0.8.0.WNEEUXM",
+      "released_at": "2026-12-11T05:35:17Z"
     },
     {
       "version": "OS3.0.6.0.WNEEUXM",
@@ -107,12 +107,12 @@
       "hyperos": "3.0",
       "filename": "degas_eea_global_images_OS3.0.6.0.WNEEUXM_20260104.0000.00_16.0_eea_ffda60ba70.tgz",
       "md5_prefix": "ffda60ba70",
-      "md5": null,
-      "sha256": null,
+      "md5": "ffda60ba70bcd75a786a996f79c870ec",
+      "sha256": "7d0c1a21fde8860fbf7ead4f97f7f5d893985a627a4e77747069764361ed800c",
       "size_bytes": 8305591876,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS3.0.6.0.WNEEUXM",
+      "released_at": "2026-12-11T05:44:14Z"
     },
     {
       "version": "OS3.0.4.0.WNEEUXM",
@@ -122,11 +122,11 @@
       "filename": "degas_eea_global_images_OS3.0.4.0.WNEEUXM_20251126.0000.00_16.0_eea_ea39769fd6.tgz",
       "md5_prefix": "ea39769fd6",
       "md5": "ea39769fd6d498a041c316fec49db5df",
-      "sha256": null,
+      "sha256": "176e800753e5411497de7d263e245b5b4c3df50800a21478ea356d76603ffe96",
       "size_bytes": 8233507518,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS3.0.4.0.WNEEUXM",
+      "released_at": "2026-12-11T06:03:26Z"
     },
     {
       "version": "OS2.0.207.0.VNEEUXM",
