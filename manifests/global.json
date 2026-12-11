@@ -262,11 +262,11 @@
       "filename": "degas_global_images_OS1.0.6.0.UNEMIXM_20240912.0000.00_14.0_global_6bd26d7ea8.tgz",
       "md5_prefix": "6bd26d7ea8",
       "md5": "6bd26d7ea8bd9cd1ac9081d9bad5ebc5",
-      "sha256": null,
+      "sha256": "ca3682e54fc6fb016fcbe36a0426788305bce2ae5130dbe8f3ad9dcdca71a436",
       "size_bytes": 8178719385,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS1.0.6.0.UNEMIXM",
+      "released_at": "2026-12-11T20:47:12Z"
     }
   ]
 }

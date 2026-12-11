@@ -219,12 +219,12 @@
       "hyperos": "1.0",
       "filename": "degas_id_global_images_OS1.0.5.0.UNEIDXM_20241025.0000.00_14.0_id_1b7368ac46.tgz",
       "md5_prefix": "1b7368ac46",
-      "md5": null,
-      "sha256": null,
+      "md5": "1b7368ac467e5911e52f8f1e11be1706",
+      "sha256": "89cabca6abae40feb0d516eaf15b6f9aba31543c91a6d3e044983e0a19635025",
       "size_bytes": 7318753244,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS1.0.5.0.UNEIDXM",
+      "released_at": "2026-12-11T20:59:51Z"
     },
     {
       "version": "OS1.0.4.0.UNEIDXM",
@@ -234,11 +234,11 @@
       "filename": "degas_id_global_images_OS1.0.4.0.UNEIDXM_20240920.0000.00_14.0_id_7b5c5d143c.tgz",
       "md5_prefix": "7b5c5d143c",
       "md5": "7b5c5d143c3efa9bdda27207d1b06a9b",
-      "sha256": null,
+      "sha256": "940323588c89e29beffaf78ca03f77fa33188367b7fbbffc69c349d3be8660d9",
       "size_bytes": 7304363431,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS1.0.4.0.UNEIDXM",
+      "released_at": "2026-12-11T21:01:29Z"
     },
     {
       "version": "OS1.0.3.0.UNEIDXM",
@@ -247,12 +247,12 @@
       "hyperos": "1.0",
       "filename": "degas_id_global_images_OS1.0.3.0.UNEIDXM_20240801.0000.00_14.0_id_95466f1030.tgz",
       "md5_prefix": "95466f1030",
-      "md5": null,
-      "sha256": null,
+      "md5": "95466f103003aa020ce6fb85c1fe4780",
+      "sha256": "dd392faf19ede7f4ff716c41c5e67814b02777bf27d7785280481662597c223c",
       "size_bytes": 7050791120,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS1.0.3.0.UNEIDXM",
+      "released_at": "2026-12-11T21:14:16Z"
     }
   ]
 }

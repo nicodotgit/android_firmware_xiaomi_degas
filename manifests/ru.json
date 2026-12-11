@@ -234,11 +234,11 @@
       "filename": "degas_ru_global_images_OS1.0.3.0.UNERUXM_20240920.0000.00_14.0_ru_1a14474f25.tgz",
       "md5_prefix": "1a14474f25",
       "md5": "1a14474f2597f6856c97e4c77ead8ae1",
-      "sha256": null,
+      "sha256": "f7183972943b8d71aaf4b3fd8f669467204074a72c507d176f413b9dbfd97f77",
       "size_bytes": 7658033524,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS1.0.3.0.UNERUXM",
+      "released_at": "2026-12-11T21:16:01Z"
     },
     {
       "version": "OS1.0.2.0.UNERUXM",
@@ -248,11 +248,11 @@
       "filename": "degas_ru_global_images_OS1.0.2.0.UNERUXM_20240814.0000.00_14.0_ru_657fd939e9.tgz",
       "md5_prefix": "657fd939e9",
       "md5": "657fd939e9d1871353320c74c1e8c099",
-      "sha256": null,
+      "sha256": "cd2b63e8a84d836cee7b6178fd5c6a923779e79208ee2e9ab561a7e07c2459fa",
       "size_bytes": 7608057191,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS1.0.2.0.UNERUXM",
+      "released_at": "2026-12-11T21:18:38Z"
     }
   ]
 }

@@ -247,12 +247,12 @@
       "hyperos": "1.0",
       "filename": "degas_tw_global_images_OS1.0.5.0.UNETWXM_20241031.0000.00_14.0_tw_65491dbc55.tgz",
       "md5_prefix": "65491dbc55",
-      "md5": null,
-      "sha256": null,
+      "md5": "65491dbc5528bc4790f9337cd001898e",
+      "sha256": "177d7a23e0ae4bc82f35c6c210408eb23af082927b026113dafcdc7aacd149cd",
       "size_bytes": 6922945334,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS1.0.5.0.UNETWXM",
+      "released_at": "2026-12-11T20:47:03Z"
     },
     {
       "version": "OS1.0.3.0.UNETWXM",
@@ -262,11 +262,11 @@
       "filename": "degas_tw_global_images_OS1.0.3.0.UNETWXM_20240920.0000.00_14.0_tw_c86e7cce74.tgz",
       "md5_prefix": "c86e7cce74",
       "md5": "c86e7cce7482fbc3d6be749758d7eee2",
-      "sha256": null,
+      "sha256": "5168e5347337810bfec658e13db83a7f818ce046bd4a0771565ac8c0fbc678c0",
       "size_bytes": 6909052994,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS1.0.3.0.UNETWXM",
+      "released_at": "2026-12-11T20:59:56Z"
     },
     {
       "version": "OS1.0.2.0.UNETWXM",
@@ -276,11 +276,11 @@
       "filename": "degas_tw_global_images_OS1.0.2.0.UNETWXM_20240731.0000.00_14.0_tw_97b4cfcd79.tgz",
       "md5_prefix": "97b4cfcd79",
       "md5": "97b4cfcd7930dda9a51c57340d10b379",
-      "sha256": null,
+      "sha256": "3ee489141ed34e2f88787ee9c9af43b8da91fb7a269f5b39ffa79454e0c3a964",
       "size_bytes": 6742241534,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS1.0.2.0.UNETWXM",
+      "released_at": "2026-12-11T21:28:25Z"
     }
   ]
 }

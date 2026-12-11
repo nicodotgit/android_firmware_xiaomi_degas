@@ -80,11 +80,11 @@
       "filename": "degas_dc_global_images_OS1.0.6.0.UNEMIDC_20241115.0000.00_14.0_global_dc_77cb79d38d.tgz",
       "md5_prefix": "77cb79d38d",
       "md5": "77cb79d38d62ca124b5252fcac727b90",
-      "sha256": null,
+      "sha256": "04eaaba537f5c5967d92c84c7c096fb36dbae2a4f5c143b8e8869b8784009e00",
       "size_bytes": 6507352931,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS1.0.6.0.UNEMIDC",
+      "released_at": "2026-12-11T20:48:03Z"
     }
   ]
 }

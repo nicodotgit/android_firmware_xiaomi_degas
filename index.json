@@ -8,14 +8,14 @@
   },
   "summary": {
     "total_builds": 123,
-    "released_builds": 110
+    "released_builds": 123
   },
   "regions": {
     "global": {
       "name": "Global",
       "code": "MIXM",
       "build_count": 19,
-      "released_count": 18,
+      "released_count": 19,
       "latest_version": "OS3.0.305.0.WNEMIXM",
       "latest_released_version": "OS3.0.305.0.WNEMIXM",
       "builds": [
@@ -459,13 +459,17 @@
           "filename": "degas_global_images_OS1.0.6.0.UNEMIXM_20240912.0000.00_14.0_global_6bd26d7ea8.tgz",
           "md5_prefix": "6bd26d7ea8",
           "md5": "6bd26d7ea8bd9cd1ac9081d9bad5ebc5",
-          "sha256": null,
+          "sha256": "ca3682e54fc6fb016fcbe36a0426788305bce2ae5130dbe8f3ad9dcdca71a436",
           "size_bytes": 8178719385,
-          "status": "pending",
-          "release_tag": null,
-          "released_at": null,
-          "release_url": null,
-          "direct_urls": {},
+          "status": "released",
+          "release_tag": "OS1.0.6.0.UNEMIXM",
+          "released_at": "2026-12-11T20:47:12Z",
+          "release_url": "https://github.com/degas-developers/android_firmware_xiaomi_degas/releases/tag/OS1.0.6.0.UNEMIXM",
+          "direct_urls": {
+            "boot.img": "https://github.com/degas-developers/android_firmware_xiaomi_degas/releases/download/OS1.0.6.0.UNEMIXM/boot.img",
+            "init_boot.img": "https://github.com/degas-developers/android_firmware_xiaomi_degas/releases/download/OS1.0.6.0.UNEMIXM/init_boot.img",
+            "SHA256SUMS": "https://github.com/degas-developers/android_firmware_xiaomi_degas/releases/download/OS1.0.6.0.UNEMIXM/SHA256SUMS"
+          },
           "mirror_urls": [
             "https://cdnorg.d.miui.com/OS1.0.6.0.UNEMIXM/degas_global_images_OS1.0.6.0.UNEMIXM_20240912.0000.00_14.0_global_6bd26d7ea8.tgz",
             "https://bn.d.miui.com/OS1.0.6.0.UNEMIXM/degas_global_images_OS1.0.6.0.UNEMIXM_20240912.0000.00_14.0_global_6bd26d7ea8.tgz"
@@ -1015,7 +1019,7 @@
       "name": "Global DC",
       "code": "MIDC",
       "build_count": 6,
-      "released_count": 5,
+      "released_count": 6,
       "latest_version": "OS3.0.304.0.WNEMIDC",
       "latest_released_version": "OS3.0.304.0.WNEMIDC",
       "builds": [
@@ -1147,13 +1151,17 @@
           "filename": "degas_dc_global_images_OS1.0.6.0.UNEMIDC_20241115.0000.00_14.0_global_dc_77cb79d38d.tgz",
           "md5_prefix": "77cb79d38d",
           "md5": "77cb79d38d62ca124b5252fcac727b90",
-          "sha256": null,
+          "sha256": "04eaaba537f5c5967d92c84c7c096fb36dbae2a4f5c143b8e8869b8784009e00",
           "size_bytes": 6507352931,
-          "status": "pending",
-          "release_tag": null,
-          "released_at": null,
-          "release_url": null,
-          "direct_urls": {},
+          "status": "released",
+          "release_tag": "OS1.0.6.0.UNEMIDC",
+          "released_at": "2026-12-11T20:48:03Z",
+          "release_url": "https://github.com/degas-developers/android_firmware_xiaomi_degas/releases/tag/OS1.0.6.0.UNEMIDC",
+          "direct_urls": {
+            "boot.img": "https://github.com/degas-developers/android_firmware_xiaomi_degas/releases/download/OS1.0.6.0.UNEMIDC/boot.img",
+            "init_boot.img": "https://github.com/degas-developers/android_firmware_xiaomi_degas/releases/download/OS1.0.6.0.UNEMIDC/init_boot.img",
+            "SHA256SUMS": "https://github.com/degas-developers/android_firmware_xiaomi_degas/releases/download/OS1.0.6.0.UNEMIDC/SHA256SUMS"
+          },
           "mirror_urls": [
             "https://cdnorg.d.miui.com/OS1.0.6.0.UNEMIDC/degas_dc_global_images_OS1.0.6.0.UNEMIDC_20241115.0000.00_14.0_global_dc_77cb79d38d.tgz",
             "https://bn.d.miui.com/OS1.0.6.0.UNEMIDC/degas_dc_global_images_OS1.0.6.0.UNEMIDC_20241115.0000.00_14.0_global_dc_77cb79d38d.tgz"
@@ -1165,7 +1173,7 @@
       "name": "Indonesia",
       "code": "IDXM",
       "build_count": 18,
-      "released_count": 15,
+      "released_count": 18,
       "latest_version": "OS3.0.305.0.WNEIDXM",
       "latest_released_version": "OS3.0.305.0.WNEIDXM",
       "builds": [
@@ -1536,14 +1544,18 @@
           "hyperos": "1.0",
           "filename": "degas_id_global_images_OS1.0.5.0.UNEIDXM_20241025.0000.00_14.0_id_1b7368ac46.tgz",
           "md5_prefix": "1b7368ac46",
-          "md5": null,
-          "sha256": null,
+          "md5": "1b7368ac467e5911e52f8f1e11be1706",
+          "sha256": "89cabca6abae40feb0d516eaf15b6f9aba31543c91a6d3e044983e0a19635025",
           "size_bytes": 7318753244,
-          "status": "pending",
-          "release_tag": null,
-          "released_at": null,
-          "release_url": null,
-          "direct_urls": {},
+          "status": "released",
+          "release_tag": "OS1.0.5.0.UNEIDXM",
+          "released_at": "2026-12-11T20:59:51Z",
+          "release_url": "https://github.com/degas-developers/android_firmware_xiaomi_degas/releases/tag/OS1.0.5.0.UNEIDXM",
+          "direct_urls": {
+            "boot.img": "https://github.com/degas-developers/android_firmware_xiaomi_degas/releases/download/OS1.0.5.0.UNEIDXM/boot.img",
+            "init_boot.img": "https://github.com/degas-developers/android_firmware_xiaomi_degas/releases/download/OS1.0.5.0.UNEIDXM/init_boot.img",
+            "SHA256SUMS": "https://github.com/degas-developers/android_firmware_xiaomi_degas/releases/download/OS1.0.5.0.UNEIDXM/SHA256SUMS"
+          },
           "mirror_urls": [
             "https://cdnorg.d.miui.com/OS1.0.5.0.UNEIDXM/degas_id_global_images_OS1.0.5.0.UNEIDXM_20241025.0000.00_14.0_id_1b7368ac46.tgz",
             "https://bn.d.miui.com/OS1.0.5.0.UNEIDXM/degas_id_global_images_OS1.0.5.0.UNEIDXM_20241025.0000.00_14.0_id_1b7368ac46.tgz"
@@ -1557,13 +1569,17 @@
           "filename": "degas_id_global_images_OS1.0.4.0.UNEIDXM_20240920.0000.00_14.0_id_7b5c5d143c.tgz",
           "md5_prefix": "7b5c5d143c",
           "md5": "7b5c5d143c3efa9bdda27207d1b06a9b",
-          "sha256": null,
+          "sha256": "940323588c89e29beffaf78ca03f77fa33188367b7fbbffc69c349d3be8660d9",
           "size_bytes": 7304363431,
-          "status": "pending",
-          "release_tag": null,
-          "released_at": null,
-          "release_url": null,
-          "direct_urls": {},
+          "status": "released",
+          "release_tag": "OS1.0.4.0.UNEIDXM",
+          "released_at": "2026-12-11T21:01:29Z",
+          "release_url": "https://github.com/degas-developers/android_firmware_xiaomi_degas/releases/tag/OS1.0.4.0.UNEIDXM",
+          "direct_urls": {
+            "boot.img": "https://github.com/degas-developers/android_firmware_xiaomi_degas/releases/download/OS1.0.4.0.UNEIDXM/boot.img",
+            "init_boot.img": "https://github.com/degas-developers/android_firmware_xiaomi_degas/releases/download/OS1.0.4.0.UNEIDXM/init_boot.img",
+            "SHA256SUMS": "https://github.com/degas-developers/android_firmware_xiaomi_degas/releases/download/OS1.0.4.0.UNEIDXM/SHA256SUMS"
+          },
           "mirror_urls": [
             "https://cdnorg.d.miui.com/OS1.0.4.0.UNEIDXM/degas_id_global_images_OS1.0.4.0.UNEIDXM_20240920.0000.00_14.0_id_7b5c5d143c.tgz",
             "https://bn.d.miui.com/OS1.0.4.0.UNEIDXM/degas_id_global_images_OS1.0.4.0.UNEIDXM_20240920.0000.00_14.0_id_7b5c5d143c.tgz"
@@ -1576,14 +1592,18 @@
           "hyperos": "1.0",
           "filename": "degas_id_global_images_OS1.0.3.0.UNEIDXM_20240801.0000.00_14.0_id_95466f1030.tgz",
           "md5_prefix": "95466f1030",
-          "md5": null,
-          "sha256": null,
+          "md5": "95466f103003aa020ce6fb85c1fe4780",
+          "sha256": "dd392faf19ede7f4ff716c41c5e67814b02777bf27d7785280481662597c223c",
           "size_bytes": 7050791120,
-          "status": "pending",
-          "release_tag": null,
-          "released_at": null,
-          "release_url": null,
-          "direct_urls": {},
+          "status": "released",
+          "release_tag": "OS1.0.3.0.UNEIDXM",
+          "released_at": "2026-12-11T21:14:16Z",
+          "release_url": "https://github.com/degas-developers/android_firmware_xiaomi_degas/releases/tag/OS1.0.3.0.UNEIDXM",
+          "direct_urls": {
+            "boot.img": "https://github.com/degas-developers/android_firmware_xiaomi_degas/releases/download/OS1.0.3.0.UNEIDXM/boot.img",
+            "init_boot.img": "https://github.com/degas-developers/android_firmware_xiaomi_degas/releases/download/OS1.0.3.0.UNEIDXM/init_boot.img",
+            "SHA256SUMS": "https://github.com/degas-developers/android_firmware_xiaomi_degas/releases/download/OS1.0.3.0.UNEIDXM/SHA256SUMS"
+          },
           "mirror_urls": [
             "https://cdnorg.d.miui.com/OS1.0.3.0.UNEIDXM/degas_id_global_images_OS1.0.3.0.UNEIDXM_20240801.0000.00_14.0_id_95466f1030.tgz",
             "https://bn.d.miui.com/OS1.0.3.0.UNEIDXM/degas_id_global_images_OS1.0.3.0.UNEIDXM_20240801.0000.00_14.0_id_95466f1030.tgz"
@@ -1595,7 +1615,7 @@
       "name": "Russia",
       "code": "RUXM",
       "build_count": 18,
-      "released_count": 16,
+      "released_count": 18,
       "latest_version": "OS3.0.304.0.WNERUXM",
       "latest_released_version": "OS3.0.304.0.WNERUXM",
       "builds": [
@@ -1991,13 +2011,17 @@
           "filename": "degas_ru_global_images_OS1.0.3.0.UNERUXM_20240920.0000.00_14.0_ru_1a14474f25.tgz",
           "md5_prefix": "1a14474f25",
           "md5": "1a14474f2597f6856c97e4c77ead8ae1",
-          "sha256": null,
+          "sha256": "f7183972943b8d71aaf4b3fd8f669467204074a72c507d176f413b9dbfd97f77",
           "size_bytes": 7658033524,
-          "status": "pending",
-          "release_tag": null,
-          "released_at": null,
-          "release_url": null,
-          "direct_urls": {},
+          "status": "released",
+          "release_tag": "OS1.0.3.0.UNERUXM",
+          "released_at": "2026-12-11T21:16:01Z",
+          "release_url": "https://github.com/degas-developers/android_firmware_xiaomi_degas/releases/tag/OS1.0.3.0.UNERUXM",
+          "direct_urls": {
+            "boot.img": "https://github.com/degas-developers/android_firmware_xiaomi_degas/releases/download/OS1.0.3.0.UNERUXM/boot.img",
+            "init_boot.img": "https://github.com/degas-developers/android_firmware_xiaomi_degas/releases/download/OS1.0.3.0.UNERUXM/init_boot.img",
+            "SHA256SUMS": "https://github.com/degas-developers/android_firmware_xiaomi_degas/releases/download/OS1.0.3.0.UNERUXM/SHA256SUMS"
+          },
           "mirror_urls": [
             "https://cdnorg.d.miui.com/OS1.0.3.0.UNERUXM/degas_ru_global_images_OS1.0.3.0.UNERUXM_20240920.0000.00_14.0_ru_1a14474f25.tgz",
             "https://bn.d.miui.com/OS1.0.3.0.UNERUXM/degas_ru_global_images_OS1.0.3.0.UNERUXM_20240920.0000.00_14.0_ru_1a14474f25.tgz"
@@ -2011,13 +2035,17 @@
           "filename": "degas_ru_global_images_OS1.0.2.0.UNERUXM_20240814.0000.00_14.0_ru_657fd939e9.tgz",
           "md5_prefix": "657fd939e9",
           "md5": "657fd939e9d1871353320c74c1e8c099",
-          "sha256": null,
+          "sha256": "cd2b63e8a84d836cee7b6178fd5c6a923779e79208ee2e9ab561a7e07c2459fa",
           "size_bytes": 7608057191,
-          "status": "pending",
-          "release_tag": null,
-          "released_at": null,
-          "release_url": null,
-          "direct_urls": {},
+          "status": "released",
+          "release_tag": "OS1.0.2.0.UNERUXM",
+          "released_at": "2026-12-11T21:18:38Z",
+          "release_url": "https://github.com/degas-developers/android_firmware_xiaomi_degas/releases/tag/OS1.0.2.0.UNERUXM",
+          "direct_urls": {
+            "boot.img": "https://github.com/degas-developers/android_firmware_xiaomi_degas/releases/download/OS1.0.2.0.UNERUXM/boot.img",
+            "init_boot.img": "https://github.com/degas-developers/android_firmware_xiaomi_degas/releases/download/OS1.0.2.0.UNERUXM/init_boot.img",
+            "SHA256SUMS": "https://github.com/degas-developers/android_firmware_xiaomi_degas/releases/download/OS1.0.2.0.UNERUXM/SHA256SUMS"
+          },
           "mirror_urls": [
             "https://cdnorg.d.miui.com/OS1.0.2.0.UNERUXM/degas_ru_global_images_OS1.0.2.0.UNERUXM_20240814.0000.00_14.0_ru_657fd939e9.tgz",
             "https://bn.d.miui.com/OS1.0.2.0.UNERUXM/degas_ru_global_images_OS1.0.2.0.UNERUXM_20240814.0000.00_14.0_ru_657fd939e9.tgz"
@@ -2029,7 +2057,7 @@
       "name": "Taiwan",
       "code": "TWXM",
       "build_count": 20,
-      "released_count": 17,
+      "released_count": 20,
       "latest_version": "OS3.0.304.0.WNETWXM",
       "latest_released_version": "OS3.0.304.0.WNETWXM",
       "builds": [
@@ -2448,14 +2476,18 @@
           "hyperos": "1.0",
           "filename": "degas_tw_global_images_OS1.0.5.0.UNETWXM_20241031.0000.00_14.0_tw_65491dbc55.tgz",
           "md5_prefix": "65491dbc55",
-          "md5": null,
-          "sha256": null,
+          "md5": "65491dbc5528bc4790f9337cd001898e",
+          "sha256": "177d7a23e0ae4bc82f35c6c210408eb23af082927b026113dafcdc7aacd149cd",
           "size_bytes": 6922945334,
-          "status": "pending",
-          "release_tag": null,
-          "released_at": null,
-          "release_url": null,
-          "direct_urls": {},
+          "status": "released",
+          "release_tag": "OS1.0.5.0.UNETWXM",
+          "released_at": "2026-12-11T20:47:03Z",
+          "release_url": "https://github.com/degas-developers/android_firmware_xiaomi_degas/releases/tag/OS1.0.5.0.UNETWXM",
+          "direct_urls": {
+            "boot.img": "https://github.com/degas-developers/android_firmware_xiaomi_degas/releases/download/OS1.0.5.0.UNETWXM/boot.img",
+            "init_boot.img": "https://github.com/degas-developers/android_firmware_xiaomi_degas/releases/download/OS1.0.5.0.UNETWXM/init_boot.img",
+            "SHA256SUMS": "https://github.com/degas-developers/android_firmware_xiaomi_degas/releases/download/OS1.0.5.0.UNETWXM/SHA256SUMS"
+          },
           "mirror_urls": [
             "https://cdnorg.d.miui.com/OS1.0.5.0.UNETWXM/degas_tw_global_images_OS1.0.5.0.UNETWXM_20241031.0000.00_14.0_tw_65491dbc55.tgz",
             "https://bn.d.miui.com/OS1.0.5.0.UNETWXM/degas_tw_global_images_OS1.0.5.0.UNETWXM_20241031.0000.00_14.0_tw_65491dbc55.tgz"
@@ -2469,13 +2501,17 @@
           "filename": "degas_tw_global_images_OS1.0.3.0.UNETWXM_20240920.0000.00_14.0_tw_c86e7cce74.tgz",
           "md5_prefix": "c86e7cce74",
           "md5": "c86e7cce7482fbc3d6be749758d7eee2",
-          "sha256": null,
+          "sha256": "5168e5347337810bfec658e13db83a7f818ce046bd4a0771565ac8c0fbc678c0",
           "size_bytes": 6909052994,
-          "status": "pending",
-          "release_tag": null,
-          "released_at": null,
-          "release_url": null,
-          "direct_urls": {},
+          "status": "released",
+          "release_tag": "OS1.0.3.0.UNETWXM",
+          "released_at": "2026-12-11T20:59:56Z",
+          "release_url": "https://github.com/degas-developers/android_firmware_xiaomi_degas/releases/tag/OS1.0.3.0.UNETWXM",
+          "direct_urls": {
+            "boot.img": "https://github.com/degas-developers/android_firmware_xiaomi_degas/releases/download/OS1.0.3.0.UNETWXM/boot.img",
+            "init_boot.img": "https://github.com/degas-developers/android_firmware_xiaomi_degas/releases/download/OS1.0.3.0.UNETWXM/init_boot.img",
+            "SHA256SUMS": "https://github.com/degas-developers/android_firmware_xiaomi_degas/releases/download/OS1.0.3.0.UNETWXM/SHA256SUMS"
+          },
           "mirror_urls": [
             "https://cdnorg.d.miui.com/OS1.0.3.0.UNETWXM/degas_tw_global_images_OS1.0.3.0.UNETWXM_20240920.0000.00_14.0_tw_c86e7cce74.tgz",
             "https://bn.d.miui.com/OS1.0.3.0.UNETWXM/degas_tw_global_images_OS1.0.3.0.UNETWXM_20240920.0000.00_14.0_tw_c86e7cce74.tgz"
@@ -2489,13 +2525,17 @@
           "filename": "degas_tw_global_images_OS1.0.2.0.UNETWXM_20240731.0000.00_14.0_tw_97b4cfcd79.tgz",
           "md5_prefix": "97b4cfcd79",
           "md5": "97b4cfcd7930dda9a51c57340d10b379",
-          "sha256": null,
+          "sha256": "3ee489141ed34e2f88787ee9c9af43b8da91fb7a269f5b39ffa79454e0c3a964",
           "size_bytes": 6742241534,
-          "status": "pending",
-          "release_tag": null,
-          "released_at": null,
-          "release_url": null,
-          "direct_urls": {},
+          "status": "released",
+          "release_tag": "OS1.0.2.0.UNETWXM",
+          "released_at": "2026-12-11T21:28:25Z",
+          "release_url": "https://github.com/degas-developers/android_firmware_xiaomi_degas/releases/tag/OS1.0.2.0.UNETWXM",
+          "direct_urls": {
+            "boot.img": "https://github.com/degas-developers/android_firmware_xiaomi_degas/releases/download/OS1.0.2.0.UNETWXM/boot.img",
+            "init_boot.img": "https://github.com/degas-developers/android_firmware_xiaomi_degas/releases/download/OS1.0.2.0.UNETWXM/init_boot.img",
+            "SHA256SUMS": "https://github.com/degas-developers/android_firmware_xiaomi_degas/releases/download/OS1.0.2.0.UNETWXM/SHA256SUMS"
+          },
           "mirror_urls": [
             "https://cdnorg.d.miui.com/OS1.0.2.0.UNETWXM/degas_tw_global_images_OS1.0.2.0.UNETWXM_20240731.0000.00_14.0_tw_97b4cfcd79.tgz",
             "https://bn.d.miui.com/OS1.0.2.0.UNETWXM/degas_tw_global_images_OS1.0.2.0.UNETWXM_20240731.0000.00_14.0_tw_97b4cfcd79.tgz"
@@ -2507,7 +2547,7 @@
       "name": "Turkey",
       "code": "TRXM",
       "build_count": 20,
-      "released_count": 17,
+      "released_count": 20,
       "latest_version": "OS3.0.304.0.WNETRXM",
       "latest_released_version": "OS3.0.304.0.WNETRXM",
       "builds": [
@@ -2926,14 +2966,18 @@
           "hyperos": "1.0",
           "filename": "degas_tr_global_images_OS1.0.5.0.UNETRXM_20241031.0000.00_14.0_tr_3631e50a35.tgz",
           "md5_prefix": "3631e50a35",
-          "md5": null,
-          "sha256": null,
+          "md5": "3631e50a3590e372fb19fad6516b486d",
+          "sha256": "46636a6cf0fe932c87f6cf10cd8044dded7f432bbd900145fb6334d95d52ba09",
           "size_bytes": 7167093602,
-          "status": "pending",
-          "release_tag": null,
-          "released_at": null,
-          "release_url": null,
-          "direct_urls": {},
+          "status": "released",
+          "release_tag": "OS1.0.5.0.UNETRXM",
+          "released_at": "2026-12-11T20:44:34Z",
+          "release_url": "https://github.com/degas-developers/android_firmware_xiaomi_degas/releases/tag/OS1.0.5.0.UNETRXM",
+          "direct_urls": {
+            "boot.img": "https://github.com/degas-developers/android_firmware_xiaomi_degas/releases/download/OS1.0.5.0.UNETRXM/boot.img",
+            "init_boot.img": "https://github.com/degas-developers/android_firmware_xiaomi_degas/releases/download/OS1.0.5.0.UNETRXM/init_boot.img",
+            "SHA256SUMS": "https://github.com/degas-developers/android_firmware_xiaomi_degas/releases/download/OS1.0.5.0.UNETRXM/SHA256SUMS"
+          },
           "mirror_urls": [
             "https://cdnorg.d.miui.com/OS1.0.5.0.UNETRXM/degas_tr_global_images_OS1.0.5.0.UNETRXM_20241031.0000.00_14.0_tr_3631e50a35.tgz",
             "https://bn.d.miui.com/OS1.0.5.0.UNETRXM/degas_tr_global_images_OS1.0.5.0.UNETRXM_20241031.0000.00_14.0_tr_3631e50a35.tgz"
@@ -2947,13 +2991,17 @@
           "filename": "degas_tr_global_images_OS1.0.3.0.UNETRXM_20240920.0000.00_14.0_tr_e12e87c505.tgz",
           "md5_prefix": "e12e87c505",
           "md5": "e12e87c505162641811f40e975822da0",
-          "sha256": null,
+          "sha256": "bf05067cb7174d1a75ff3a9f950d9145991cbf1ac5e5500c8a6b1ac174b096c3",
           "size_bytes": 7143195926,
-          "status": "pending",
-          "release_tag": null,
-          "released_at": null,
-          "release_url": null,
-          "direct_urls": {},
+          "status": "released",
+          "release_tag": "OS1.0.3.0.UNETRXM",
+          "released_at": "2026-12-11T21:02:39Z",
+          "release_url": "https://github.com/degas-developers/android_firmware_xiaomi_degas/releases/tag/OS1.0.3.0.UNETRXM",
+          "direct_urls": {
+            "boot.img": "https://github.com/degas-developers/android_firmware_xiaomi_degas/releases/download/OS1.0.3.0.UNETRXM/boot.img",
+            "init_boot.img": "https://github.com/degas-developers/android_firmware_xiaomi_degas/releases/download/OS1.0.3.0.UNETRXM/init_boot.img",
+            "SHA256SUMS": "https://github.com/degas-developers/android_firmware_xiaomi_degas/releases/download/OS1.0.3.0.UNETRXM/SHA256SUMS"
+          },
           "mirror_urls": [
             "https://cdnorg.d.miui.com/OS1.0.3.0.UNETRXM/degas_tr_global_images_OS1.0.3.0.UNETRXM_20240920.0000.00_14.0_tr_e12e87c505.tgz",
             "https://bn.d.miui.com/OS1.0.3.0.UNETRXM/degas_tr_global_images_OS1.0.3.0.UNETRXM_20240920.0000.00_14.0_tr_e12e87c505.tgz"
@@ -2967,13 +3015,17 @@
           "filename": "degas_tr_global_images_OS1.0.2.0.UNETRXM_20240820.0000.00_14.0_tr_2d18b7bfd3.tgz",
           "md5_prefix": "2d18b7bfd3",
           "md5": "2d18b7bfd3a4005cd2a4ae1319822d2b",
-          "sha256": null,
+          "sha256": "f5334a8b5916b95fe396dad1b6d460f042613a1786cb7e6bf39d4a429984d1f3",
           "size_bytes": 6971018413,
-          "status": "pending",
-          "release_tag": null,
-          "released_at": null,
-          "release_url": null,
-          "direct_urls": {},
+          "status": "released",
+          "release_tag": "OS1.0.2.0.UNETRXM",
+          "released_at": "2026-12-11T21:15:40Z",
+          "release_url": "https://github.com/degas-developers/android_firmware_xiaomi_degas/releases/tag/OS1.0.2.0.UNETRXM",
+          "direct_urls": {
+            "boot.img": "https://github.com/degas-developers/android_firmware_xiaomi_degas/releases/download/OS1.0.2.0.UNETRXM/boot.img",
+            "init_boot.img": "https://github.com/degas-developers/android_firmware_xiaomi_degas/releases/download/OS1.0.2.0.UNETRXM/init_boot.img",
+            "SHA256SUMS": "https://github.com/degas-developers/android_firmware_xiaomi_degas/releases/download/OS1.0.2.0.UNETRXM/SHA256SUMS"
+          },
           "mirror_urls": [
             "https://cdnorg.d.miui.com/OS1.0.2.0.UNETRXM/degas_tr_global_images_OS1.0.2.0.UNETRXM_20240820.0000.00_14.0_tr_2d18b7bfd3.tgz",
             "https://bn.d.miui.com/OS1.0.2.0.UNETRXM/degas_tr_global_images_OS1.0.2.0.UNETRXM_20240820.0000.00_14.0_tr_2d18b7bfd3.tgz"
