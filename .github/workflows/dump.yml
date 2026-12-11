@@ -100,7 +100,7 @@ jobs:
           ./fwdump "${args[@]}"
 
       - name: Upload prepared manifests
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: prepared-manifests
           path: manifests/*.json
@@ -157,7 +157,7 @@ jobs:
             --result-out "result-${{ matrix.version }}.json"
 
       - name: Upload dump result metadata
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: dump-result-${{ matrix.version }}
           path: result-${{ matrix.version }}.json
