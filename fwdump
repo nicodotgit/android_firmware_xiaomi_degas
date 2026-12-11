@@ -78,17 +78,20 @@ def run_dump(argv: list[str]) -> int:
         dl_dir = work_root / "download"
         assets_dir = work_root / "assets"
 
-        mirrors = probe_package_mirrors(build["version"], build["filename"], config, speed_test=True)
-        if not mirrors:
-            logger.error("No reachable CDN mirrors found for %s", build["version"])
-            return 1
-        source_url = mirrors[0]["url"]
-
         if args.dry_run:
+            mirrors = probe_package_mirrors(
+                build["version"],
+                build["filename"],
+                config,
+                speed_test=True,
+            )
+            if not mirrors:
+                logger.error("No reachable CDN mirrors found for %s", build["version"])
+                return 1
             logger.info(
                 "Dry run: would download %s from %s, extract, and publish to %s",
                 build["filename"],
-                source_url,
+                mirrors[0]["url"],
                 config.repository(args.repo),
             )
             return 0
@@ -98,8 +101,6 @@ def run_dump(argv: list[str]) -> int:
             args.version,
             "-o",
             str(dl_dir),
-            "--url",
-            source_url,
             "--meta-out",
             str(dl_meta),
             "--config",
@@ -117,6 +118,7 @@ def run_dump(argv: list[str]) -> int:
         md5_hex = meta["md5"]
         sha256_hex = meta["sha256"]
         size_bytes = meta["size_bytes"]
+        source_url = meta["source_url"]
 
         ext_argv = [
             str(archive_path),

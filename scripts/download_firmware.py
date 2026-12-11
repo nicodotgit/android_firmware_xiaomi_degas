@@ -9,6 +9,7 @@ import json
 import shutil
 import subprocess
 import sys
+import time
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
@@ -40,7 +41,7 @@ def compute_hashes(file_path: Path, chunk_size: int = 8 * 1024 * 1024) -> tuple[
     return md5.hexdigest(), sha256.hexdigest(), total
 
 
-def _download_with_aria2(url: str, dest: Path) -> None:
+def _download_with_aria2(urls: list[str], dest: Path) -> None:
     cmd = [
         "aria2c",
         "-x",
@@ -49,6 +50,11 @@ def _download_with_aria2(url: str, dest: Path) -> None:
         "16",
         "-k",
         "1M",
+        "--max-tries=10",
+        "--retry-wait=5",
+        "--connect-timeout=15",
+        "--timeout=60",
+        "--max-file-not-found=3",
         "--file-allocation=none",
         "--continue=true",
         "--summary-interval=30",
@@ -56,7 +62,7 @@ def _download_with_aria2(url: str, dest: Path) -> None:
         str(dest.parent),
         "-o",
         dest.name,
-        url,
+        *urls,
     ]
     res = subprocess.run(cmd, check=False)
     if res.returncode != 0:
@@ -155,20 +161,34 @@ def main(argv: list[str] | None = None) -> int:
 
     source_url: str | None = None
     last_err: Exception | None = None
-    for mirror in mirrors:
-        url = mirror["url"]
-        size_hint = mirror.get("size_bytes") or expected_size
-        logger.info("Downloading %s from %s", filename, url)
+
+    if use_aria2 and len(mirrors) > 1:
+        mirror_urls = [m["url"] for m in mirrors]
+        logger.info("Downloading %s via aria2c (%d mirrors)", filename, len(mirror_urls))
         try:
-            if use_aria2:
-                _download_with_aria2(url, dest)
-            else:
-                download_file_urllib(url, dest, expected_size=size_hint)
-            source_url = url
-            break
+            _download_with_aria2(mirror_urls, dest)
+            source_url = mirror_urls[0]
         except Exception as exc:
             last_err = exc
-            logger.warning("Download attempt failed from %s: %s", url, exc)
+            logger.warning("Multi-mirror aria2c download failed: %s", exc)
+
+    if source_url is None:
+        for idx, mirror in enumerate(mirrors):
+            url = mirror["url"]
+            size_hint = mirror.get("size_bytes") or expected_size
+            if idx > 0 or (use_aria2 and len(mirrors) > 1):
+                time.sleep(5)
+            logger.info("Downloading %s from %s", filename, url)
+            try:
+                if use_aria2:
+                    _download_with_aria2([url], dest)
+                else:
+                    download_file_urllib(url, dest, expected_size=size_hint)
+                source_url = url
+                break
+            except Exception as exc:
+                last_err = exc
+                logger.warning("Download attempt failed from %s: %s", url, exc)
 
     if source_url is None or not dest.exists():
         logger.error("All download attempts failed: %s", last_err)
