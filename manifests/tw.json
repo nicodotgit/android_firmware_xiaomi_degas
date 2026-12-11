@@ -80,11 +80,11 @@
       "filename": "degas_tw_global_images_OS3.0.1.0.WNETWXM_20260107.0000.00_16.0_tw_a6bd46f9d2.tgz",
       "md5_prefix": "a6bd46f9d2",
       "md5": "a6bd46f9d253b66db2d7f7b176355573",
-      "sha256": null,
+      "sha256": "e23f1155e3f1331fe8bed22c4369b749f9332a19b67231928373d0d86e151f6b",
       "size_bytes": 7596182879,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS3.0.1.0.WNETWXM",
+      "released_at": "2026-12-11T12:35:50Z"
     },
     {
       "version": "OS2.0.207.0.VNETWXM",
@@ -94,11 +94,11 @@
       "filename": "degas_tw_global_images_OS2.0.207.0.VNETWXM_20251218.0000.00_15.0_tw_83f43836be.tgz",
       "md5_prefix": "83f43836be",
       "md5": "83f43836be4a0eeeb4fbd6f8e377840e",
-      "sha256": null,
+      "sha256": "243c8d5d51b562c07a5ab18ee624d13f290b348afc62cbb605db24c6ac891428",
       "size_bytes": 7211834357,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS2.0.207.0.VNETWXM",
+      "released_at": "2026-12-11T12:45:58Z"
     },
     {
       "version": "OS2.0.206.0.VNETWXM",
@@ -108,11 +108,11 @@
       "filename": "degas_tw_global_images_OS2.0.206.0.VNETWXM_20251117.0000.00_15.0_tw_8f7203a607.tgz",
       "md5_prefix": "8f7203a607",
       "md5": "8f7203a60749ac18d3be359db51393bf",
-      "sha256": null,
+      "sha256": "b171cc200232de547ab3b4314a5a206ed188fd58e474e7fb697b27af53e0f5b3",
       "size_bytes": 7210937269,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS2.0.206.0.VNETWXM",
+      "released_at": "2026-12-11T13:02:38Z"
     },
     {
       "version": "OS2.0.205.0.VNETWXM",
@@ -122,11 +122,11 @@
       "filename": "degas_tw_global_images_OS2.0.205.0.VNETWXM_20251015.0000.00_15.0_tw_60fcc32e5e.tgz",
       "md5_prefix": "60fcc32e5e",
       "md5": "60fcc32e5ee2b1f16c83afcc37547f69",
-      "sha256": null,
+      "sha256": "90fd4a53403570d1a466f892263d20d5cd8f013c117732e58c8b74f49a80d5f2",
       "size_bytes": 7212430762,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS2.0.205.0.VNETWXM",
+      "released_at": "2026-12-11T13:24:28Z"
     },
     {
       "version": "OS2.0.204.0.VNETWXM",
@@ -136,11 +136,11 @@
       "filename": "degas_tw_global_images_OS2.0.204.0.VNETWXM_20250918.0000.00_15.0_tw_2faa5f4111.tgz",
       "md5_prefix": "2faa5f4111",
       "md5": "2faa5f4111ad35f4b44922fc0a13d476",
-      "sha256": null,
+      "sha256": "c855637f858277d4f0fb799aafd04d05b75cd78af054ab4a372643e47e762155",
       "size_bytes": 7211396966,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS2.0.204.0.VNETWXM",
+      "released_at": "2026-12-11T13:54:30Z"
     },
     {
       "version": "OS2.0.203.0.VNETWXM",
@@ -150,11 +150,11 @@
       "filename": "degas_tw_global_images_OS2.0.203.0.VNETWXM_20250814.0000.00_15.0_tw_9e0b8ab070.tgz",
       "md5_prefix": "9e0b8ab070",
       "md5": "9e0b8ab0702f508007225c12d7e61b1d",
-      "sha256": null,
+      "sha256": "45ee4b52b9efed56dc35f6348fc7588d0c24f8700a90af4c3633c92b827bb477",
       "size_bytes": 7208332640,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS2.0.203.0.VNETWXM",
+      "released_at": "2026-12-11T14:16:36Z"
     },
     {
       "version": "OS2.0.202.0.VNETWXM",
@@ -164,11 +164,11 @@
       "filename": "degas_tw_global_images_OS2.0.202.0.VNETWXM_20250626.0000.00_15.0_tw_b8b65e41fd.tgz",
       "md5_prefix": "b8b65e41fd",
       "md5": "b8b65e41fd1d5b76e1c484bdc7fbc49b",
-      "sha256": null,
+      "sha256": "a3c7cc8f9b2a3a7c8ed4fc8dc29aa1a384c4df0823020df169adb20c038106d8",
       "size_bytes": 7200384714,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS2.0.202.0.VNETWXM",
+      "released_at": "2026-12-11T14:44:34Z"
     },
     {
       "version": "OS2.0.102.0.VNETWXM",

@@ -7,15 +7,15 @@
     "soc": "MediaTek Dimensity 8300 Ultra (MT6897)"
   },
   "summary": {
-    "total_builds": 122,
-    "released_builds": 38
+    "total_builds": 123,
+    "released_builds": 74
   },
   "regions": {
     "global": {
       "name": "Global",
       "code": "MIXM",
       "build_count": 19,
-      "released_count": 6,
+      "released_count": 11,
       "latest_version": "OS3.0.305.0.WNEMIXM",
       "latest_released_version": "OS3.0.305.0.WNEMIXM",
       "builds": [
@@ -171,13 +171,17 @@
           "filename": "degas_global_images_OS2.0.208.0.VNEMIXM_20251217.0000.00_15.0_global_bf44d9d759.tgz",
           "md5_prefix": "bf44d9d759",
           "md5": "bf44d9d759da69713245e41383177ed0",
-          "sha256": null,
+          "sha256": "c5df3568bf9bcdabefe47a50748e34e7a853c51edce1c3999d71540f19313258",
           "size_bytes": 8516354793,
-          "status": "pending",
-          "release_tag": null,
-          "released_at": null,
-          "release_url": null,
-          "direct_urls": {},
+          "status": "released",
+          "release_tag": "OS2.0.208.0.VNEMIXM",
+          "released_at": "2026-12-11T12:34:52Z",
+          "release_url": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/tag/OS2.0.208.0.VNEMIXM",
+          "direct_urls": {
+            "boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.208.0.VNEMIXM/boot.img",
+            "init_boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.208.0.VNEMIXM/init_boot.img",
+            "SHA256SUMS": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.208.0.VNEMIXM/SHA256SUMS"
+          },
           "mirror_urls": [
             "https://cdnorg.d.miui.com/OS2.0.208.0.VNEMIXM/degas_global_images_OS2.0.208.0.VNEMIXM_20251217.0000.00_15.0_global_bf44d9d759.tgz",
             "https://bn.d.miui.com/OS2.0.208.0.VNEMIXM/degas_global_images_OS2.0.208.0.VNEMIXM_20251217.0000.00_15.0_global_bf44d9d759.tgz"
@@ -191,13 +195,17 @@
           "filename": "degas_global_images_OS2.0.206.0.VNEMIXM_20251113.0000.00_15.0_global_8b00d3e074.tgz",
           "md5_prefix": "8b00d3e074",
           "md5": "8b00d3e07447a3f8f786eece9492775c",
-          "sha256": null,
+          "sha256": "6d6458b730aecc087239faee118068847a996c03cd521774c502a320c89e69a8",
           "size_bytes": 8515299579,
-          "status": "pending",
-          "release_tag": null,
-          "released_at": null,
-          "release_url": null,
-          "direct_urls": {},
+          "status": "released",
+          "release_tag": "OS2.0.206.0.VNEMIXM",
+          "released_at": "2026-12-11T13:19:55Z",
+          "release_url": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/tag/OS2.0.206.0.VNEMIXM",
+          "direct_urls": {
+            "boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.206.0.VNEMIXM/boot.img",
+            "init_boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.206.0.VNEMIXM/init_boot.img",
+            "SHA256SUMS": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.206.0.VNEMIXM/SHA256SUMS"
+          },
           "mirror_urls": [
             "https://cdnorg.d.miui.com/OS2.0.206.0.VNEMIXM/degas_global_images_OS2.0.206.0.VNEMIXM_20251113.0000.00_15.0_global_8b00d3e074.tgz",
             "https://bn.d.miui.com/OS2.0.206.0.VNEMIXM/degas_global_images_OS2.0.206.0.VNEMIXM_20251113.0000.00_15.0_global_8b00d3e074.tgz"
@@ -211,13 +219,17 @@
           "filename": "degas_global_images_OS2.0.205.0.VNEMIXM_20251015.0000.00_15.0_global_9329a66607.tgz",
           "md5_prefix": "9329a66607",
           "md5": "9329a66607fd1060e60be2187ce3af95",
-          "sha256": null,
+          "sha256": "6ed39b46b80b300da2ab12a02f4b963328526abcea883c7a5432a3cea95dcf77",
           "size_bytes": 8516409983,
-          "status": "pending",
-          "release_tag": null,
-          "released_at": null,
-          "release_url": null,
-          "direct_urls": {},
+          "status": "released",
+          "release_tag": "OS2.0.205.0.VNEMIXM",
+          "released_at": "2026-12-11T13:38:57Z",
+          "release_url": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/tag/OS2.0.205.0.VNEMIXM",
+          "direct_urls": {
+            "boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.205.0.VNEMIXM/boot.img",
+            "init_boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.205.0.VNEMIXM/init_boot.img",
+            "SHA256SUMS": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.205.0.VNEMIXM/SHA256SUMS"
+          },
           "mirror_urls": [
             "https://cdnorg.d.miui.com/OS2.0.205.0.VNEMIXM/degas_global_images_OS2.0.205.0.VNEMIXM_20251015.0000.00_15.0_global_9329a66607.tgz",
             "https://bn.d.miui.com/OS2.0.205.0.VNEMIXM/degas_global_images_OS2.0.205.0.VNEMIXM_20251015.0000.00_15.0_global_9329a66607.tgz"
@@ -231,13 +243,17 @@
           "filename": "degas_global_images_OS2.0.204.0.VNEMIXM_20250918.0000.00_15.0_global_69499db77e.tgz",
           "md5_prefix": "69499db77e",
           "md5": "69499db77e448e691787f0b6a0375a7f",
-          "sha256": null,
+          "sha256": "4dd1af9975bcfa6fd9a4862b39b9fa16b599d3ffa5f5504071b5b538313bf501",
           "size_bytes": 8515829239,
-          "status": "pending",
-          "release_tag": null,
-          "released_at": null,
-          "release_url": null,
-          "direct_urls": {},
+          "status": "released",
+          "release_tag": "OS2.0.204.0.VNEMIXM",
+          "released_at": "2026-12-11T14:11:12Z",
+          "release_url": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/tag/OS2.0.204.0.VNEMIXM",
+          "direct_urls": {
+            "boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.204.0.VNEMIXM/boot.img",
+            "init_boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.204.0.VNEMIXM/init_boot.img",
+            "SHA256SUMS": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.204.0.VNEMIXM/SHA256SUMS"
+          },
           "mirror_urls": [
             "https://cdnorg.d.miui.com/OS2.0.204.0.VNEMIXM/degas_global_images_OS2.0.204.0.VNEMIXM_20250918.0000.00_15.0_global_69499db77e.tgz",
             "https://bn.d.miui.com/OS2.0.204.0.VNEMIXM/degas_global_images_OS2.0.204.0.VNEMIXM_20250918.0000.00_15.0_global_69499db77e.tgz"
@@ -251,13 +267,17 @@
           "filename": "degas_global_images_OS2.0.203.0.VNEMIXM_20250813.0000.00_15.0_global_42421d4a10.tgz",
           "md5_prefix": "42421d4a10",
           "md5": "42421d4a106126e1703857e4895349d0",
-          "sha256": null,
+          "sha256": "0fddbfbdea057858ee4faf9bc8c166594ad3f7b31d6239d72488b8c6957ad06f",
           "size_bytes": 8621949199,
-          "status": "pending",
-          "release_tag": null,
-          "released_at": null,
-          "release_url": null,
-          "direct_urls": {},
+          "status": "released",
+          "release_tag": "OS2.0.203.0.VNEMIXM",
+          "released_at": "2026-12-11T14:30:10Z",
+          "release_url": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/tag/OS2.0.203.0.VNEMIXM",
+          "direct_urls": {
+            "boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.203.0.VNEMIXM/boot.img",
+            "init_boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.203.0.VNEMIXM/init_boot.img",
+            "SHA256SUMS": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.203.0.VNEMIXM/SHA256SUMS"
+          },
           "mirror_urls": [
             "https://cdnorg.d.miui.com/OS2.0.203.0.VNEMIXM/degas_global_images_OS2.0.203.0.VNEMIXM_20250813.0000.00_15.0_global_42421d4a10.tgz",
             "https://bn.d.miui.com/OS2.0.203.0.VNEMIXM/degas_global_images_OS2.0.203.0.VNEMIXM_20250813.0000.00_15.0_global_42421d4a10.tgz"
@@ -428,11 +448,35 @@
     "eea": {
       "name": "Europe (EEA)",
       "code": "EUXM",
-      "build_count": 21,
-      "released_count": 9,
-      "latest_version": "OS3.0.306.0.WNEEUXM",
-      "latest_released_version": "OS3.0.306.0.WNEEUXM",
+      "build_count": 22,
+      "released_count": 15,
+      "latest_version": "OS4.0.2.0.XNEEUXM",
+      "latest_released_version": "OS4.0.2.0.XNEEUXM",
       "builds": [
+        {
+          "version": "OS4.0.2.0.XNEEUXM",
+          "build_date": "2026-11-14",
+          "android": "17.0",
+          "hyperos": "4.0",
+          "filename": "degas_eea_global_images_OS4.0.2.0.XNEEUXM_20261114.0000.00_17.0_eea_16b4547076.tgz",
+          "md5_prefix": "16b4547076",
+          "md5": "16b4547076e497617b825c720f31522d",
+          "sha256": "25493493b7012288f2d31f5894e225d52302ee7598b55e04954d7f957a22ee41",
+          "size_bytes": 8571380127,
+          "status": "released",
+          "release_tag": "OS4.0.2.0.XNEEUXM",
+          "released_at": "2026-12-11T12:37:01Z",
+          "release_url": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/tag/OS4.0.2.0.XNEEUXM",
+          "direct_urls": {
+            "boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS4.0.2.0.XNEEUXM/boot.img",
+            "init_boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS4.0.2.0.XNEEUXM/init_boot.img",
+            "SHA256SUMS": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS4.0.2.0.XNEEUXM/SHA256SUMS"
+          },
+          "mirror_urls": [
+            "https://cdnorg.d.miui.com/OS4.0.2.0.XNEEUXM/degas_eea_global_images_OS4.0.2.0.XNEEUXM_20261114.0000.00_17.0_eea_16b4547076.tgz",
+            "https://bn.d.miui.com/OS4.0.2.0.XNEEUXM/degas_eea_global_images_OS4.0.2.0.XNEEUXM_20261114.0000.00_17.0_eea_16b4547076.tgz"
+          ]
+        },
         {
           "version": "OS3.0.306.0.WNEEUXM",
           "build_date": "2026-09-16",
@@ -657,13 +701,17 @@
           "filename": "degas_eea_global_images_OS2.0.207.0.VNEEUXM_20251010.0000.00_15.0_eea_45d24a9714.tgz",
           "md5_prefix": "45d24a9714",
           "md5": "45d24a9714abed9eec0589ba6c008e27",
-          "sha256": null,
+          "sha256": "86873d2eaef8fba27b32d16aaf83c8816b5acfe37e16c07ab661ac5816d65a6e",
           "size_bytes": 7925928513,
-          "status": "pending",
-          "release_tag": null,
-          "released_at": null,
-          "release_url": null,
-          "direct_urls": {},
+          "status": "released",
+          "release_tag": "OS2.0.207.0.VNEEUXM",
+          "released_at": "2026-12-11T12:51:27Z",
+          "release_url": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/tag/OS2.0.207.0.VNEEUXM",
+          "direct_urls": {
+            "boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.207.0.VNEEUXM/boot.img",
+            "init_boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.207.0.VNEEUXM/init_boot.img",
+            "SHA256SUMS": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.207.0.VNEEUXM/SHA256SUMS"
+          },
           "mirror_urls": [
             "https://cdnorg.d.miui.com/OS2.0.207.0.VNEEUXM/degas_eea_global_images_OS2.0.207.0.VNEEUXM_20251010.0000.00_15.0_eea_45d24a9714.tgz",
             "https://bn.d.miui.com/OS2.0.207.0.VNEEUXM/degas_eea_global_images_OS2.0.207.0.VNEEUXM_20251010.0000.00_15.0_eea_45d24a9714.tgz"
@@ -677,13 +725,17 @@
           "filename": "degas_eea_global_images_OS2.0.206.0.VNEEUXM_20250903.0000.00_15.0_eea_bedd50c74e.tgz",
           "md5_prefix": "bedd50c74e",
           "md5": "bedd50c74ee0b59e9942710413507e5f",
-          "sha256": null,
+          "sha256": "7920dc441966f988659b4ae07518f22359fc9370c29dd1a269b55686445e0ca5",
           "size_bytes": 7922496970,
-          "status": "pending",
-          "release_tag": null,
-          "released_at": null,
-          "release_url": null,
-          "direct_urls": {},
+          "status": "released",
+          "release_tag": "OS2.0.206.0.VNEEUXM",
+          "released_at": "2026-12-11T13:15:46Z",
+          "release_url": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/tag/OS2.0.206.0.VNEEUXM",
+          "direct_urls": {
+            "boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.206.0.VNEEUXM/boot.img",
+            "init_boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.206.0.VNEEUXM/init_boot.img",
+            "SHA256SUMS": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.206.0.VNEEUXM/SHA256SUMS"
+          },
           "mirror_urls": [
             "https://cdnorg.d.miui.com/OS2.0.206.0.VNEEUXM/degas_eea_global_images_OS2.0.206.0.VNEEUXM_20250903.0000.00_15.0_eea_bedd50c74e.tgz",
             "https://bn.d.miui.com/OS2.0.206.0.VNEEUXM/degas_eea_global_images_OS2.0.206.0.VNEEUXM_20250903.0000.00_15.0_eea_bedd50c74e.tgz"
@@ -697,13 +749,17 @@
           "filename": "degas_eea_global_images_OS2.0.205.0.VNEEUXM_20250813.0000.00_15.0_eea_f3e2ef6e53.tgz",
           "md5_prefix": "f3e2ef6e53",
           "md5": "f3e2ef6e530550566afbc2b2ef96002a",
-          "sha256": null,
+          "sha256": "8ccf32b747bc98ca8df0128caeb5f94c00a242237b3ad3c5497ffcb59e599e94",
           "size_bytes": 8029413660,
-          "status": "pending",
-          "release_tag": null,
-          "released_at": null,
-          "release_url": null,
-          "direct_urls": {},
+          "status": "released",
+          "release_tag": "OS2.0.205.0.VNEEUXM",
+          "released_at": "2026-12-11T13:41:13Z",
+          "release_url": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/tag/OS2.0.205.0.VNEEUXM",
+          "direct_urls": {
+            "boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.205.0.VNEEUXM/boot.img",
+            "init_boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.205.0.VNEEUXM/init_boot.img",
+            "SHA256SUMS": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.205.0.VNEEUXM/SHA256SUMS"
+          },
           "mirror_urls": [
             "https://cdnorg.d.miui.com/OS2.0.205.0.VNEEUXM/degas_eea_global_images_OS2.0.205.0.VNEEUXM_20250813.0000.00_15.0_eea_f3e2ef6e53.tgz",
             "https://bn.d.miui.com/OS2.0.205.0.VNEEUXM/degas_eea_global_images_OS2.0.205.0.VNEEUXM_20250813.0000.00_15.0_eea_f3e2ef6e53.tgz"
@@ -717,13 +773,17 @@
           "filename": "degas_eea_global_images_OS2.0.204.0.VNEEUXM_20250715.0000.00_15.0_eea_33673809da.tgz",
           "md5_prefix": "33673809da",
           "md5": "33673809daf691eebed0cb63bbb516ab",
-          "sha256": null,
+          "sha256": "8157659eb6736c47b3dba4eb2854335efd5f0c66997cd8b512ad685393dbbe7c",
           "size_bytes": 8023154919,
-          "status": "pending",
-          "release_tag": null,
-          "released_at": null,
-          "release_url": null,
-          "direct_urls": {},
+          "status": "released",
+          "release_tag": "OS2.0.204.0.VNEEUXM",
+          "released_at": "2026-12-11T14:13:57Z",
+          "release_url": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/tag/OS2.0.204.0.VNEEUXM",
+          "direct_urls": {
+            "boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.204.0.VNEEUXM/boot.img",
+            "init_boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.204.0.VNEEUXM/init_boot.img",
+            "SHA256SUMS": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.204.0.VNEEUXM/SHA256SUMS"
+          },
           "mirror_urls": [
             "https://cdnorg.d.miui.com/OS2.0.204.0.VNEEUXM/degas_eea_global_images_OS2.0.204.0.VNEEUXM_20250715.0000.00_15.0_eea_33673809da.tgz",
             "https://bn.d.miui.com/OS2.0.204.0.VNEEUXM/degas_eea_global_images_OS2.0.204.0.VNEEUXM_20250715.0000.00_15.0_eea_33673809da.tgz"
@@ -737,13 +797,17 @@
           "filename": "degas_eea_global_images_OS2.0.203.0.VNEEUXM_20250617.0000.00_15.0_eea_9c9bb0aa8b.tgz",
           "md5_prefix": "9c9bb0aa8b",
           "md5": "9c9bb0aa8b1676ad809e03d4bfb1c512",
-          "sha256": null,
+          "sha256": "e7856b38802851b5279cd61a631e2e4fbb9806d5c3fa812cb67d456ae9b9670e",
           "size_bytes": 8150752773,
-          "status": "pending",
-          "release_tag": null,
-          "released_at": null,
-          "release_url": null,
-          "direct_urls": {},
+          "status": "released",
+          "release_tag": "OS2.0.203.0.VNEEUXM",
+          "released_at": "2026-12-11T14:32:32Z",
+          "release_url": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/tag/OS2.0.203.0.VNEEUXM",
+          "direct_urls": {
+            "boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.203.0.VNEEUXM/boot.img",
+            "init_boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.203.0.VNEEUXM/init_boot.img",
+            "SHA256SUMS": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.203.0.VNEEUXM/SHA256SUMS"
+          },
           "mirror_urls": [
             "https://cdnorg.d.miui.com/OS2.0.203.0.VNEEUXM/degas_eea_global_images_OS2.0.203.0.VNEEUXM_20250617.0000.00_15.0_eea_9c9bb0aa8b.tgz",
             "https://bn.d.miui.com/OS2.0.203.0.VNEEUXM/degas_eea_global_images_OS2.0.203.0.VNEEUXM_20250617.0000.00_15.0_eea_9c9bb0aa8b.tgz"
@@ -1037,7 +1101,7 @@
       "name": "Indonesia",
       "code": "IDXM",
       "build_count": 18,
-      "released_count": 5,
+      "released_count": 10,
       "latest_version": "OS3.0.305.0.WNEIDXM",
       "latest_released_version": "OS3.0.305.0.WNEIDXM",
       "builds": [
@@ -1168,14 +1232,18 @@
           "hyperos": "2.2",
           "filename": "degas_id_global_images_OS2.0.206.0.VNEIDXM_20251218.0000.00_15.0_id_4443fa20a4.tgz",
           "md5_prefix": "4443fa20a4",
-          "md5": null,
-          "sha256": null,
+          "md5": "4443fa20a46e1c962cd7ed811cfb6ff8",
+          "sha256": "875cd18e6ac3630f7b8741c5fccba7b971478764cc779dbfe378e9c9086cae8f",
           "size_bytes": 7810444364,
-          "status": "pending",
-          "release_tag": null,
-          "released_at": null,
-          "release_url": null,
-          "direct_urls": {},
+          "status": "released",
+          "release_tag": "OS2.0.206.0.VNEIDXM",
+          "released_at": "2026-12-11T13:02:01Z",
+          "release_url": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/tag/OS2.0.206.0.VNEIDXM",
+          "direct_urls": {
+            "boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.206.0.VNEIDXM/boot.img",
+            "init_boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.206.0.VNEIDXM/init_boot.img",
+            "SHA256SUMS": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.206.0.VNEIDXM/SHA256SUMS"
+          },
           "mirror_urls": [
             "https://cdnorg.d.miui.com/OS2.0.206.0.VNEIDXM/degas_id_global_images_OS2.0.206.0.VNEIDXM_20251218.0000.00_15.0_id_4443fa20a4.tgz",
             "https://bn.d.miui.com/OS2.0.206.0.VNEIDXM/degas_id_global_images_OS2.0.206.0.VNEIDXM_20251218.0000.00_15.0_id_4443fa20a4.tgz"
@@ -1188,14 +1256,18 @@
           "hyperos": "2.2",
           "filename": "degas_id_global_images_OS2.0.205.0.VNEIDXM_20251117.0000.00_15.0_id_de67914ae4.tgz",
           "md5_prefix": "de67914ae4",
-          "md5": null,
-          "sha256": null,
+          "md5": "de67914ae4630aa43abd4a8a0904ad86",
+          "sha256": "5cc1168bf0bdd780f0c827e69e21d5b199acd771fe7d5ba90795c62487da71fa",
           "size_bytes": 7809565749,
-          "status": "pending",
-          "release_tag": null,
-          "released_at": null,
-          "release_url": null,
-          "direct_urls": {},
+          "status": "released",
+          "release_tag": "OS2.0.205.0.VNEIDXM",
+          "released_at": "2026-12-11T13:20:47Z",
+          "release_url": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/tag/OS2.0.205.0.VNEIDXM",
+          "direct_urls": {
+            "boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.205.0.VNEIDXM/boot.img",
+            "init_boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.205.0.VNEIDXM/init_boot.img",
+            "SHA256SUMS": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.205.0.VNEIDXM/SHA256SUMS"
+          },
           "mirror_urls": [
             "https://cdnorg.d.miui.com/OS2.0.205.0.VNEIDXM/degas_id_global_images_OS2.0.205.0.VNEIDXM_20251117.0000.00_15.0_id_de67914ae4.tgz",
             "https://bn.d.miui.com/OS2.0.205.0.VNEIDXM/degas_id_global_images_OS2.0.205.0.VNEIDXM_20251117.0000.00_15.0_id_de67914ae4.tgz"
@@ -1209,13 +1281,17 @@
           "filename": "degas_id_global_images_OS2.0.204.0.VNEIDXM_20251015.0000.00_15.0_id_8036e1ec36.tgz",
           "md5_prefix": "8036e1ec36",
           "md5": "8036e1ec366f05f38e7f4919d4c108a7",
-          "sha256": null,
+          "sha256": "26b108bc7d03c1308f1de59efb6d4a2dcb7267b860af25d5d042333e748a7bde",
           "size_bytes": 7811110892,
-          "status": "pending",
-          "release_tag": null,
-          "released_at": null,
-          "release_url": null,
-          "direct_urls": {},
+          "status": "released",
+          "release_tag": "OS2.0.204.0.VNEIDXM",
+          "released_at": "2026-12-11T13:55:10Z",
+          "release_url": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/tag/OS2.0.204.0.VNEIDXM",
+          "direct_urls": {
+            "boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.204.0.VNEIDXM/boot.img",
+            "init_boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.204.0.VNEIDXM/init_boot.img",
+            "SHA256SUMS": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.204.0.VNEIDXM/SHA256SUMS"
+          },
           "mirror_urls": [
             "https://cdnorg.d.miui.com/OS2.0.204.0.VNEIDXM/degas_id_global_images_OS2.0.204.0.VNEIDXM_20251015.0000.00_15.0_id_8036e1ec36.tgz",
             "https://bn.d.miui.com/OS2.0.204.0.VNEIDXM/degas_id_global_images_OS2.0.204.0.VNEIDXM_20251015.0000.00_15.0_id_8036e1ec36.tgz"
@@ -1229,13 +1305,17 @@
           "filename": "degas_id_global_images_OS2.0.203.0.VNEIDXM_20250918.0000.00_15.0_id_b95d26f8c5.tgz",
           "md5_prefix": "b95d26f8c5",
           "md5": "b95d26f8c5cb360f2985e2f0169794a5",
-          "sha256": null,
+          "sha256": "c1142684d0aab379049e9afa445486a20b4ca3fb21257f8507f6aad1ddbe4c87",
           "size_bytes": 7810414595,
-          "status": "pending",
-          "release_tag": null,
-          "released_at": null,
-          "release_url": null,
-          "direct_urls": {},
+          "status": "released",
+          "release_tag": "OS2.0.203.0.VNEIDXM",
+          "released_at": "2026-12-11T14:11:01Z",
+          "release_url": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/tag/OS2.0.203.0.VNEIDXM",
+          "direct_urls": {
+            "boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.203.0.VNEIDXM/boot.img",
+            "init_boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.203.0.VNEIDXM/init_boot.img",
+            "SHA256SUMS": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.203.0.VNEIDXM/SHA256SUMS"
+          },
           "mirror_urls": [
             "https://cdnorg.d.miui.com/OS2.0.203.0.VNEIDXM/degas_id_global_images_OS2.0.203.0.VNEIDXM_20250918.0000.00_15.0_id_b95d26f8c5.tgz",
             "https://bn.d.miui.com/OS2.0.203.0.VNEIDXM/degas_id_global_images_OS2.0.203.0.VNEIDXM_20250918.0000.00_15.0_id_b95d26f8c5.tgz"
@@ -1249,13 +1329,17 @@
           "filename": "degas_id_global_images_OS2.0.202.0.VNEIDXM_20250814.0000.00_15.0_id_ecb0461b8c.tgz",
           "md5_prefix": "ecb0461b8c",
           "md5": "ecb0461b8c75178748fe1c54b469ac28",
-          "sha256": null,
+          "sha256": "e90fa171bdd5a55dcfd842dc14a3a37e4c51fe3485bce4c0444ea2654eb5be4c",
           "size_bytes": 7802082633,
-          "status": "pending",
-          "release_tag": null,
-          "released_at": null,
-          "release_url": null,
-          "direct_urls": {},
+          "status": "released",
+          "release_tag": "OS2.0.202.0.VNEIDXM",
+          "released_at": "2026-12-11T14:44:52Z",
+          "release_url": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/tag/OS2.0.202.0.VNEIDXM",
+          "direct_urls": {
+            "boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.202.0.VNEIDXM/boot.img",
+            "init_boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.202.0.VNEIDXM/init_boot.img",
+            "SHA256SUMS": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.202.0.VNEIDXM/SHA256SUMS"
+          },
           "mirror_urls": [
             "https://cdnorg.d.miui.com/OS2.0.202.0.VNEIDXM/degas_id_global_images_OS2.0.202.0.VNEIDXM_20250814.0000.00_15.0_id_ecb0461b8c.tgz",
             "https://bn.d.miui.com/OS2.0.202.0.VNEIDXM/degas_id_global_images_OS2.0.202.0.VNEIDXM_20250814.0000.00_15.0_id_ecb0461b8c.tgz"
@@ -1427,7 +1511,7 @@
       "name": "Russia",
       "code": "RUXM",
       "build_count": 18,
-      "released_count": 5,
+      "released_count": 11,
       "latest_version": "OS3.0.304.0.WNERUXM",
       "latest_released_version": "OS3.0.304.0.WNERUXM",
       "builds": [
@@ -1559,13 +1643,17 @@
           "filename": "degas_ru_global_images_OS2.0.207.0.VNERUXM_20251218.0000.00_15.0_ru_dbd07e29ef.tgz",
           "md5_prefix": "dbd07e29ef",
           "md5": "dbd07e29effaaf38ccbc960c7d676b92",
-          "sha256": null,
+          "sha256": "5ed7c2369cc65a7fa31669750562f6e55f3848371e9bf47ec94db709a37341f4",
           "size_bytes": 8430226646,
-          "status": "pending",
-          "release_tag": null,
-          "released_at": null,
-          "release_url": null,
-          "direct_urls": {},
+          "status": "released",
+          "release_tag": "OS2.0.207.0.VNERUXM",
+          "released_at": "2026-12-11T12:51:59Z",
+          "release_url": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/tag/OS2.0.207.0.VNERUXM",
+          "direct_urls": {
+            "boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.207.0.VNERUXM/boot.img",
+            "init_boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.207.0.VNERUXM/init_boot.img",
+            "SHA256SUMS": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.207.0.VNERUXM/SHA256SUMS"
+          },
           "mirror_urls": [
             "https://cdnorg.d.miui.com/OS2.0.207.0.VNERUXM/degas_ru_global_images_OS2.0.207.0.VNERUXM_20251218.0000.00_15.0_ru_dbd07e29ef.tgz",
             "https://bn.d.miui.com/OS2.0.207.0.VNERUXM/degas_ru_global_images_OS2.0.207.0.VNERUXM_20251218.0000.00_15.0_ru_dbd07e29ef.tgz"
@@ -1579,13 +1667,17 @@
           "filename": "degas_ru_global_images_OS2.0.206.0.VNERUXM_20251117.0000.00_15.0_ru_5f794ad5de.tgz",
           "md5_prefix": "5f794ad5de",
           "md5": "5f794ad5de002726b240f85bd99f6d8d",
-          "sha256": null,
+          "sha256": "1868fd21909eeeb013edec7508bc8959ba757bbd0f3e2d719d8bc84a789c5668",
           "size_bytes": 8429317543,
-          "status": "pending",
-          "release_tag": null,
-          "released_at": null,
-          "release_url": null,
-          "direct_urls": {},
+          "status": "released",
+          "release_tag": "OS2.0.206.0.VNERUXM",
+          "released_at": "2026-12-11T13:10:16Z",
+          "release_url": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/tag/OS2.0.206.0.VNERUXM",
+          "direct_urls": {
+            "boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.206.0.VNERUXM/boot.img",
+            "init_boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.206.0.VNERUXM/init_boot.img",
+            "SHA256SUMS": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.206.0.VNERUXM/SHA256SUMS"
+          },
           "mirror_urls": [
             "https://cdnorg.d.miui.com/OS2.0.206.0.VNERUXM/degas_ru_global_images_OS2.0.206.0.VNERUXM_20251117.0000.00_15.0_ru_5f794ad5de.tgz",
             "https://bn.d.miui.com/OS2.0.206.0.VNERUXM/degas_ru_global_images_OS2.0.206.0.VNERUXM_20251117.0000.00_15.0_ru_5f794ad5de.tgz"
@@ -1599,13 +1691,17 @@
           "filename": "degas_ru_global_images_OS2.0.205.0.VNERUXM_20251015.0000.00_15.0_ru_2b5839ee42.tgz",
           "md5_prefix": "2b5839ee42",
           "md5": "2b5839ee421eab5df5b6148c073fbeb7",
-          "sha256": null,
+          "sha256": "bb6b09b61c3ea37cb246b3efcbd9740530e7aced6ad399f45962d9a6432b2fd0",
           "size_bytes": 8431185114,
-          "status": "pending",
-          "release_tag": null,
-          "released_at": null,
-          "release_url": null,
-          "direct_urls": {},
+          "status": "released",
+          "release_tag": "OS2.0.205.0.VNERUXM",
+          "released_at": "2026-12-11T13:40:11Z",
+          "release_url": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/tag/OS2.0.205.0.VNERUXM",
+          "direct_urls": {
+            "boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.205.0.VNERUXM/boot.img",
+            "init_boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.205.0.VNERUXM/init_boot.img",
+            "SHA256SUMS": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.205.0.VNERUXM/SHA256SUMS"
+          },
           "mirror_urls": [
             "https://cdnorg.d.miui.com/OS2.0.205.0.VNERUXM/degas_ru_global_images_OS2.0.205.0.VNERUXM_20251015.0000.00_15.0_ru_2b5839ee42.tgz",
             "https://bn.d.miui.com/OS2.0.205.0.VNERUXM/degas_ru_global_images_OS2.0.205.0.VNERUXM_20251015.0000.00_15.0_ru_2b5839ee42.tgz"
@@ -1619,13 +1715,17 @@
           "filename": "degas_ru_global_images_OS2.0.204.0.VNERUXM_20250918.0000.00_15.0_ru_681db208a7.tgz",
           "md5_prefix": "681db208a7",
           "md5": "681db208a78cb4524b9c40294784641b",
-          "sha256": null,
+          "sha256": "46d215cab153ea90a0f17edd83eb08b26c21192e74774cbbf950a773fa6e7a9f",
           "size_bytes": 8430338013,
-          "status": "pending",
-          "release_tag": null,
-          "released_at": null,
-          "release_url": null,
-          "direct_urls": {},
+          "status": "released",
+          "release_tag": "OS2.0.204.0.VNERUXM",
+          "released_at": "2026-12-11T14:00:43Z",
+          "release_url": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/tag/OS2.0.204.0.VNERUXM",
+          "direct_urls": {
+            "boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.204.0.VNERUXM/boot.img",
+            "init_boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.204.0.VNERUXM/init_boot.img",
+            "SHA256SUMS": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.204.0.VNERUXM/SHA256SUMS"
+          },
           "mirror_urls": [
             "https://cdnorg.d.miui.com/OS2.0.204.0.VNERUXM/degas_ru_global_images_OS2.0.204.0.VNERUXM_20250918.0000.00_15.0_ru_681db208a7.tgz",
             "https://bn.d.miui.com/OS2.0.204.0.VNERUXM/degas_ru_global_images_OS2.0.204.0.VNERUXM_20250918.0000.00_15.0_ru_681db208a7.tgz"
@@ -1639,13 +1739,17 @@
           "filename": "degas_ru_global_images_OS2.0.203.0.VNERUXM_20250814.0000.00_15.0_ru_ffb0730f38.tgz",
           "md5_prefix": "ffb0730f38",
           "md5": "ffb0730f38e55591392156668b190e57",
-          "sha256": null,
+          "sha256": "db6e0c7b9bc5be841b7a6be00b6c3a119c92708aedb78100fcc6e7699294eeb7",
           "size_bytes": 8428401384,
-          "status": "pending",
-          "release_tag": null,
-          "released_at": null,
-          "release_url": null,
-          "direct_urls": {},
+          "status": "released",
+          "release_tag": "OS2.0.203.0.VNERUXM",
+          "released_at": "2026-12-11T14:29:09Z",
+          "release_url": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/tag/OS2.0.203.0.VNERUXM",
+          "direct_urls": {
+            "boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.203.0.VNERUXM/boot.img",
+            "init_boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.203.0.VNERUXM/init_boot.img",
+            "SHA256SUMS": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.203.0.VNERUXM/SHA256SUMS"
+          },
           "mirror_urls": [
             "https://cdnorg.d.miui.com/OS2.0.203.0.VNERUXM/degas_ru_global_images_OS2.0.203.0.VNERUXM_20250814.0000.00_15.0_ru_ffb0730f38.tgz",
             "https://bn.d.miui.com/OS2.0.203.0.VNERUXM/degas_ru_global_images_OS2.0.203.0.VNERUXM_20250814.0000.00_15.0_ru_ffb0730f38.tgz"
@@ -1659,13 +1763,17 @@
           "filename": "degas_ru_global_images_OS2.0.202.0.VNERUXM_20250626.0000.00_15.0_ru_ceb92eb6d9.tgz",
           "md5_prefix": "ceb92eb6d9",
           "md5": "ceb92eb6d9bcf2a57e861b667fcc42a6",
-          "sha256": null,
+          "sha256": "2bad1eca44f5f19e6178faa909ebc47bea852d058e9b8524424d53e1f9477f2f",
           "size_bytes": 8427869562,
-          "status": "pending",
-          "release_tag": null,
-          "released_at": null,
-          "release_url": null,
-          "direct_urls": {},
+          "status": "released",
+          "release_tag": "OS2.0.202.0.VNERUXM",
+          "released_at": "2026-12-11T14:51:23Z",
+          "release_url": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/tag/OS2.0.202.0.VNERUXM",
+          "direct_urls": {
+            "boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.202.0.VNERUXM/boot.img",
+            "init_boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.202.0.VNERUXM/init_boot.img",
+            "SHA256SUMS": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.202.0.VNERUXM/SHA256SUMS"
+          },
           "mirror_urls": [
             "https://cdnorg.d.miui.com/OS2.0.202.0.VNERUXM/degas_ru_global_images_OS2.0.202.0.VNERUXM_20250626.0000.00_15.0_ru_ceb92eb6d9.tgz",
             "https://bn.d.miui.com/OS2.0.202.0.VNERUXM/degas_ru_global_images_OS2.0.202.0.VNERUXM_20250626.0000.00_15.0_ru_ceb92eb6d9.tgz"
@@ -1817,7 +1925,7 @@
       "name": "Taiwan",
       "code": "TWXM",
       "build_count": 20,
-      "released_count": 5,
+      "released_count": 12,
       "latest_version": "OS3.0.304.0.WNETWXM",
       "latest_released_version": "OS3.0.304.0.WNETWXM",
       "builds": [
@@ -1949,13 +2057,17 @@
           "filename": "degas_tw_global_images_OS3.0.1.0.WNETWXM_20260107.0000.00_16.0_tw_a6bd46f9d2.tgz",
           "md5_prefix": "a6bd46f9d2",
           "md5": "a6bd46f9d253b66db2d7f7b176355573",
-          "sha256": null,
+          "sha256": "e23f1155e3f1331fe8bed22c4369b749f9332a19b67231928373d0d86e151f6b",
           "size_bytes": 7596182879,
-          "status": "pending",
-          "release_tag": null,
-          "released_at": null,
-          "release_url": null,
-          "direct_urls": {},
+          "status": "released",
+          "release_tag": "OS3.0.1.0.WNETWXM",
+          "released_at": "2026-12-11T12:35:50Z",
+          "release_url": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/tag/OS3.0.1.0.WNETWXM",
+          "direct_urls": {
+            "boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS3.0.1.0.WNETWXM/boot.img",
+            "init_boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS3.0.1.0.WNETWXM/init_boot.img",
+            "SHA256SUMS": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS3.0.1.0.WNETWXM/SHA256SUMS"
+          },
           "mirror_urls": [
             "https://cdnorg.d.miui.com/OS3.0.1.0.WNETWXM/degas_tw_global_images_OS3.0.1.0.WNETWXM_20260107.0000.00_16.0_tw_a6bd46f9d2.tgz",
             "https://bn.d.miui.com/OS3.0.1.0.WNETWXM/degas_tw_global_images_OS3.0.1.0.WNETWXM_20260107.0000.00_16.0_tw_a6bd46f9d2.tgz"
@@ -1969,13 +2081,17 @@
           "filename": "degas_tw_global_images_OS2.0.207.0.VNETWXM_20251218.0000.00_15.0_tw_83f43836be.tgz",
           "md5_prefix": "83f43836be",
           "md5": "83f43836be4a0eeeb4fbd6f8e377840e",
-          "sha256": null,
+          "sha256": "243c8d5d51b562c07a5ab18ee624d13f290b348afc62cbb605db24c6ac891428",
           "size_bytes": 7211834357,
-          "status": "pending",
-          "release_tag": null,
-          "released_at": null,
-          "release_url": null,
-          "direct_urls": {},
+          "status": "released",
+          "release_tag": "OS2.0.207.0.VNETWXM",
+          "released_at": "2026-12-11T12:45:58Z",
+          "release_url": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/tag/OS2.0.207.0.VNETWXM",
+          "direct_urls": {
+            "boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.207.0.VNETWXM/boot.img",
+            "init_boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.207.0.VNETWXM/init_boot.img",
+            "SHA256SUMS": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.207.0.VNETWXM/SHA256SUMS"
+          },
           "mirror_urls": [
             "https://cdnorg.d.miui.com/OS2.0.207.0.VNETWXM/degas_tw_global_images_OS2.0.207.0.VNETWXM_20251218.0000.00_15.0_tw_83f43836be.tgz",
             "https://bn.d.miui.com/OS2.0.207.0.VNETWXM/degas_tw_global_images_OS2.0.207.0.VNETWXM_20251218.0000.00_15.0_tw_83f43836be.tgz"
@@ -1989,13 +2105,17 @@
           "filename": "degas_tw_global_images_OS2.0.206.0.VNETWXM_20251117.0000.00_15.0_tw_8f7203a607.tgz",
           "md5_prefix": "8f7203a607",
           "md5": "8f7203a60749ac18d3be359db51393bf",
-          "sha256": null,
+          "sha256": "b171cc200232de547ab3b4314a5a206ed188fd58e474e7fb697b27af53e0f5b3",
           "size_bytes": 7210937269,
-          "status": "pending",
-          "release_tag": null,
-          "released_at": null,
-          "release_url": null,
-          "direct_urls": {},
+          "status": "released",
+          "release_tag": "OS2.0.206.0.VNETWXM",
+          "released_at": "2026-12-11T13:02:38Z",
+          "release_url": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/tag/OS2.0.206.0.VNETWXM",
+          "direct_urls": {
+            "boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.206.0.VNETWXM/boot.img",
+            "init_boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.206.0.VNETWXM/init_boot.img",
+            "SHA256SUMS": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.206.0.VNETWXM/SHA256SUMS"
+          },
           "mirror_urls": [
             "https://cdnorg.d.miui.com/OS2.0.206.0.VNETWXM/degas_tw_global_images_OS2.0.206.0.VNETWXM_20251117.0000.00_15.0_tw_8f7203a607.tgz",
             "https://bn.d.miui.com/OS2.0.206.0.VNETWXM/degas_tw_global_images_OS2.0.206.0.VNETWXM_20251117.0000.00_15.0_tw_8f7203a607.tgz"
@@ -2009,13 +2129,17 @@
           "filename": "degas_tw_global_images_OS2.0.205.0.VNETWXM_20251015.0000.00_15.0_tw_60fcc32e5e.tgz",
           "md5_prefix": "60fcc32e5e",
           "md5": "60fcc32e5ee2b1f16c83afcc37547f69",
-          "sha256": null,
+          "sha256": "90fd4a53403570d1a466f892263d20d5cd8f013c117732e58c8b74f49a80d5f2",
           "size_bytes": 7212430762,
-          "status": "pending",
-          "release_tag": null,
-          "released_at": null,
-          "release_url": null,
-          "direct_urls": {},
+          "status": "released",
+          "release_tag": "OS2.0.205.0.VNETWXM",
+          "released_at": "2026-12-11T13:24:28Z",
+          "release_url": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/tag/OS2.0.205.0.VNETWXM",
+          "direct_urls": {
+            "boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.205.0.VNETWXM/boot.img",
+            "init_boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.205.0.VNETWXM/init_boot.img",
+            "SHA256SUMS": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.205.0.VNETWXM/SHA256SUMS"
+          },
           "mirror_urls": [
             "https://cdnorg.d.miui.com/OS2.0.205.0.VNETWXM/degas_tw_global_images_OS2.0.205.0.VNETWXM_20251015.0000.00_15.0_tw_60fcc32e5e.tgz",
             "https://bn.d.miui.com/OS2.0.205.0.VNETWXM/degas_tw_global_images_OS2.0.205.0.VNETWXM_20251015.0000.00_15.0_tw_60fcc32e5e.tgz"
@@ -2029,13 +2153,17 @@
           "filename": "degas_tw_global_images_OS2.0.204.0.VNETWXM_20250918.0000.00_15.0_tw_2faa5f4111.tgz",
           "md5_prefix": "2faa5f4111",
           "md5": "2faa5f4111ad35f4b44922fc0a13d476",
-          "sha256": null,
+          "sha256": "c855637f858277d4f0fb799aafd04d05b75cd78af054ab4a372643e47e762155",
           "size_bytes": 7211396966,
-          "status": "pending",
-          "release_tag": null,
-          "released_at": null,
-          "release_url": null,
-          "direct_urls": {},
+          "status": "released",
+          "release_tag": "OS2.0.204.0.VNETWXM",
+          "released_at": "2026-12-11T13:54:30Z",
+          "release_url": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/tag/OS2.0.204.0.VNETWXM",
+          "direct_urls": {
+            "boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.204.0.VNETWXM/boot.img",
+            "init_boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.204.0.VNETWXM/init_boot.img",
+            "SHA256SUMS": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.204.0.VNETWXM/SHA256SUMS"
+          },
           "mirror_urls": [
             "https://cdnorg.d.miui.com/OS2.0.204.0.VNETWXM/degas_tw_global_images_OS2.0.204.0.VNETWXM_20250918.0000.00_15.0_tw_2faa5f4111.tgz",
             "https://bn.d.miui.com/OS2.0.204.0.VNETWXM/degas_tw_global_images_OS2.0.204.0.VNETWXM_20250918.0000.00_15.0_tw_2faa5f4111.tgz"
@@ -2049,13 +2177,17 @@
           "filename": "degas_tw_global_images_OS2.0.203.0.VNETWXM_20250814.0000.00_15.0_tw_9e0b8ab070.tgz",
           "md5_prefix": "9e0b8ab070",
           "md5": "9e0b8ab0702f508007225c12d7e61b1d",
-          "sha256": null,
+          "sha256": "45ee4b52b9efed56dc35f6348fc7588d0c24f8700a90af4c3633c92b827bb477",
           "size_bytes": 7208332640,
-          "status": "pending",
-          "release_tag": null,
-          "released_at": null,
-          "release_url": null,
-          "direct_urls": {},
+          "status": "released",
+          "release_tag": "OS2.0.203.0.VNETWXM",
+          "released_at": "2026-12-11T14:16:36Z",
+          "release_url": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/tag/OS2.0.203.0.VNETWXM",
+          "direct_urls": {
+            "boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.203.0.VNETWXM/boot.img",
+            "init_boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.203.0.VNETWXM/init_boot.img",
+            "SHA256SUMS": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.203.0.VNETWXM/SHA256SUMS"
+          },
           "mirror_urls": [
             "https://cdnorg.d.miui.com/OS2.0.203.0.VNETWXM/degas_tw_global_images_OS2.0.203.0.VNETWXM_20250814.0000.00_15.0_tw_9e0b8ab070.tgz",
             "https://bn.d.miui.com/OS2.0.203.0.VNETWXM/degas_tw_global_images_OS2.0.203.0.VNETWXM_20250814.0000.00_15.0_tw_9e0b8ab070.tgz"
@@ -2069,13 +2201,17 @@
           "filename": "degas_tw_global_images_OS2.0.202.0.VNETWXM_20250626.0000.00_15.0_tw_b8b65e41fd.tgz",
           "md5_prefix": "b8b65e41fd",
           "md5": "b8b65e41fd1d5b76e1c484bdc7fbc49b",
-          "sha256": null,
+          "sha256": "a3c7cc8f9b2a3a7c8ed4fc8dc29aa1a384c4df0823020df169adb20c038106d8",
           "size_bytes": 7200384714,
-          "status": "pending",
-          "release_tag": null,
-          "released_at": null,
-          "release_url": null,
-          "direct_urls": {},
+          "status": "released",
+          "release_tag": "OS2.0.202.0.VNETWXM",
+          "released_at": "2026-12-11T14:44:34Z",
+          "release_url": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/tag/OS2.0.202.0.VNETWXM",
+          "direct_urls": {
+            "boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.202.0.VNETWXM/boot.img",
+            "init_boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.202.0.VNETWXM/init_boot.img",
+            "SHA256SUMS": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.202.0.VNETWXM/SHA256SUMS"
+          },
           "mirror_urls": [
             "https://cdnorg.d.miui.com/OS2.0.202.0.VNETWXM/degas_tw_global_images_OS2.0.202.0.VNETWXM_20250626.0000.00_15.0_tw_b8b65e41fd.tgz",
             "https://bn.d.miui.com/OS2.0.202.0.VNETWXM/degas_tw_global_images_OS2.0.202.0.VNETWXM_20250626.0000.00_15.0_tw_b8b65e41fd.tgz"
@@ -2247,7 +2383,7 @@
       "name": "Turkey",
       "code": "TRXM",
       "build_count": 20,
-      "released_count": 5,
+      "released_count": 12,
       "latest_version": "OS3.0.304.0.WNETRXM",
       "latest_released_version": "OS3.0.304.0.WNETRXM",
       "builds": [
@@ -2378,14 +2514,18 @@
           "hyperos": "3.0",
           "filename": "degas_tr_global_images_OS3.0.1.0.WNETRXM_20260108.0000.00_16.0_tr_7914f9cf6e.tgz",
           "md5_prefix": "7914f9cf6e",
-          "md5": null,
-          "sha256": null,
+          "md5": "7914f9cf6e1a4b6cf739b8c19e4eb502",
+          "sha256": "1621503ca382aad157aeb0abd4f2794cc0e672a99f0ece8f1ccae566f91c608d",
           "size_bytes": 8132267163,
-          "status": "pending",
-          "release_tag": null,
-          "released_at": null,
-          "release_url": null,
-          "direct_urls": {},
+          "status": "released",
+          "release_tag": "OS3.0.1.0.WNETRXM",
+          "released_at": "2026-12-11T12:32:41Z",
+          "release_url": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/tag/OS3.0.1.0.WNETRXM",
+          "direct_urls": {
+            "boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS3.0.1.0.WNETRXM/boot.img",
+            "init_boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS3.0.1.0.WNETRXM/init_boot.img",
+            "SHA256SUMS": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS3.0.1.0.WNETRXM/SHA256SUMS"
+          },
           "mirror_urls": [
             "https://cdnorg.d.miui.com/OS3.0.1.0.WNETRXM/degas_tr_global_images_OS3.0.1.0.WNETRXM_20260108.0000.00_16.0_tr_7914f9cf6e.tgz",
             "https://bn.d.miui.com/OS3.0.1.0.WNETRXM/degas_tr_global_images_OS3.0.1.0.WNETRXM_20260108.0000.00_16.0_tr_7914f9cf6e.tgz"
@@ -2398,14 +2538,18 @@
           "hyperos": "2.2",
           "filename": "degas_tr_global_images_OS2.0.207.0.VNETRXM_20251218.0000.00_15.0_tr_30f6ea1300.tgz",
           "md5_prefix": "30f6ea1300",
-          "md5": null,
-          "sha256": null,
+          "md5": "30f6ea13003812575d29b2f559bd7bd9",
+          "sha256": "b10d70b3d6b0524e75fbfe1845d3f07a002b79caae95611c9aac1d1b808dc748",
           "size_bytes": 7755727562,
-          "status": "pending",
-          "release_tag": null,
-          "released_at": null,
-          "release_url": null,
-          "direct_urls": {},
+          "status": "released",
+          "release_tag": "OS2.0.207.0.VNETRXM",
+          "released_at": "2026-12-11T12:50:34Z",
+          "release_url": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/tag/OS2.0.207.0.VNETRXM",
+          "direct_urls": {
+            "boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.207.0.VNETRXM/boot.img",
+            "init_boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.207.0.VNETRXM/init_boot.img",
+            "SHA256SUMS": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.207.0.VNETRXM/SHA256SUMS"
+          },
           "mirror_urls": [
             "https://cdnorg.d.miui.com/OS2.0.207.0.VNETRXM/degas_tr_global_images_OS2.0.207.0.VNETRXM_20251218.0000.00_15.0_tr_30f6ea1300.tgz",
             "https://bn.d.miui.com/OS2.0.207.0.VNETRXM/degas_tr_global_images_OS2.0.207.0.VNETRXM_20251218.0000.00_15.0_tr_30f6ea1300.tgz"
@@ -2418,14 +2562,18 @@
           "hyperos": "2.2",
           "filename": "degas_tr_global_images_OS2.0.206.0.VNETRXM_20251117.0000.00_15.0_tr_b15b1b1899.tgz",
           "md5_prefix": "b15b1b1899",
-          "md5": null,
-          "sha256": null,
+          "md5": "b15b1b1899f2fe019676646932436a81",
+          "sha256": "85ee0bd21318e5e3337299b755256a398d594902553fa32785e0be9fdac567c5",
           "size_bytes": 7755041040,
-          "status": "pending",
-          "release_tag": null,
-          "released_at": null,
-          "release_url": null,
-          "direct_urls": {},
+          "status": "released",
+          "release_tag": "OS2.0.206.0.VNETRXM",
+          "released_at": "2026-12-11T13:05:20Z",
+          "release_url": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/tag/OS2.0.206.0.VNETRXM",
+          "direct_urls": {
+            "boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.206.0.VNETRXM/boot.img",
+            "init_boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.206.0.VNETRXM/init_boot.img",
+            "SHA256SUMS": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.206.0.VNETRXM/SHA256SUMS"
+          },
           "mirror_urls": [
             "https://cdnorg.d.miui.com/OS2.0.206.0.VNETRXM/degas_tr_global_images_OS2.0.206.0.VNETRXM_20251117.0000.00_15.0_tr_b15b1b1899.tgz",
             "https://bn.d.miui.com/OS2.0.206.0.VNETRXM/degas_tr_global_images_OS2.0.206.0.VNETRXM_20251117.0000.00_15.0_tr_b15b1b1899.tgz"
@@ -2439,13 +2587,17 @@
           "filename": "degas_tr_global_images_OS2.0.205.0.VNETRXM_20251015.0000.00_15.0_tr_5fcbe11944.tgz",
           "md5_prefix": "5fcbe11944",
           "md5": "5fcbe1194492d2d09988631546e96f81",
-          "sha256": null,
+          "sha256": "c1ee9cb03dc89f99ef5f4dc806081ea39a9bd7f895048f4428934bfe54210f29",
           "size_bytes": 7784025120,
-          "status": "pending",
-          "release_tag": null,
-          "released_at": null,
-          "release_url": null,
-          "direct_urls": {},
+          "status": "released",
+          "release_tag": "OS2.0.205.0.VNETRXM",
+          "released_at": "2026-12-11T13:36:21Z",
+          "release_url": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/tag/OS2.0.205.0.VNETRXM",
+          "direct_urls": {
+            "boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.205.0.VNETRXM/boot.img",
+            "init_boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.205.0.VNETRXM/init_boot.img",
+            "SHA256SUMS": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.205.0.VNETRXM/SHA256SUMS"
+          },
           "mirror_urls": [
             "https://cdnorg.d.miui.com/OS2.0.205.0.VNETRXM/degas_tr_global_images_OS2.0.205.0.VNETRXM_20251015.0000.00_15.0_tr_5fcbe11944.tgz",
             "https://bn.d.miui.com/OS2.0.205.0.VNETRXM/degas_tr_global_images_OS2.0.205.0.VNETRXM_20251015.0000.00_15.0_tr_5fcbe11944.tgz"
@@ -2459,13 +2611,17 @@
           "filename": "degas_tr_global_images_OS2.0.204.0.VNETRXM_20250918.0000.00_15.0_tr_c6b8ad955e.tgz",
           "md5_prefix": "c6b8ad955e",
           "md5": "c6b8ad955ee3fc10a9e42eaa1bcd6ec1",
-          "sha256": null,
+          "sha256": "0ebf47a624564a7cc83aa865716c1144706f38e169b3dec493a8a507c987abf7",
           "size_bytes": 7783760185,
-          "status": "pending",
-          "release_tag": null,
-          "released_at": null,
-          "release_url": null,
-          "direct_urls": {},
+          "status": "released",
+          "release_tag": "OS2.0.204.0.VNETRXM",
+          "released_at": "2026-12-11T13:52:58Z",
+          "release_url": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/tag/OS2.0.204.0.VNETRXM",
+          "direct_urls": {
+            "boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.204.0.VNETRXM/boot.img",
+            "init_boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.204.0.VNETRXM/init_boot.img",
+            "SHA256SUMS": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.204.0.VNETRXM/SHA256SUMS"
+          },
           "mirror_urls": [
             "https://cdnorg.d.miui.com/OS2.0.204.0.VNETRXM/degas_tr_global_images_OS2.0.204.0.VNETRXM_20250918.0000.00_15.0_tr_c6b8ad955e.tgz",
             "https://bn.d.miui.com/OS2.0.204.0.VNETRXM/degas_tr_global_images_OS2.0.204.0.VNETRXM_20250918.0000.00_15.0_tr_c6b8ad955e.tgz"
@@ -2479,13 +2635,17 @@
           "filename": "degas_tr_global_images_OS2.0.203.0.VNETRXM_20250814.0000.00_15.0_tr_0f79264eeb.tgz",
           "md5_prefix": "0f79264eeb",
           "md5": "0f79264eebc6ede802b1ed7cb1088316",
-          "sha256": null,
+          "sha256": "ca76eaa1aeadf3f715792fcfe22d5cf12beb8062be3989b4d6c1f7f3b6040446",
           "size_bytes": 7775515152,
-          "status": "pending",
-          "release_tag": null,
-          "released_at": null,
-          "release_url": null,
-          "direct_urls": {},
+          "status": "released",
+          "release_tag": "OS2.0.203.0.VNETRXM",
+          "released_at": "2026-12-11T14:25:19Z",
+          "release_url": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/tag/OS2.0.203.0.VNETRXM",
+          "direct_urls": {
+            "boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.203.0.VNETRXM/boot.img",
+            "init_boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.203.0.VNETRXM/init_boot.img",
+            "SHA256SUMS": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.203.0.VNETRXM/SHA256SUMS"
+          },
           "mirror_urls": [
             "https://cdnorg.d.miui.com/OS2.0.203.0.VNETRXM/degas_tr_global_images_OS2.0.203.0.VNETRXM_20250814.0000.00_15.0_tr_0f79264eeb.tgz",
             "https://bn.d.miui.com/OS2.0.203.0.VNETRXM/degas_tr_global_images_OS2.0.203.0.VNETRXM_20250814.0000.00_15.0_tr_0f79264eeb.tgz"
@@ -2499,13 +2659,17 @@
           "filename": "degas_tr_global_images_OS2.0.202.0.VNETRXM_20250626.0000.00_15.0_tr_73f683d703.tgz",
           "md5_prefix": "73f683d703",
           "md5": "73f683d703d1d7ae14b5d6b0c39447db",
-          "sha256": null,
+          "sha256": "7300be81e7b47f1cbd57c76cab9ab0129f3a90be9f8c2db62ffbfbfe8ced225e",
           "size_bytes": 7763068895,
-          "status": "pending",
-          "release_tag": null,
-          "released_at": null,
-          "release_url": null,
-          "direct_urls": {},
+          "status": "released",
+          "release_tag": "OS2.0.202.0.VNETRXM",
+          "released_at": "2026-12-11T14:42:45Z",
+          "release_url": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/tag/OS2.0.202.0.VNETRXM",
+          "direct_urls": {
+            "boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.202.0.VNETRXM/boot.img",
+            "init_boot.img": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.202.0.VNETRXM/init_boot.img",
+            "SHA256SUMS": "https://github.com/nicodotgit/android_firmware_xiaomi_degas/releases/download/OS2.0.202.0.VNETRXM/SHA256SUMS"
+          },
           "mirror_urls": [
             "https://cdnorg.d.miui.com/OS2.0.202.0.VNETRXM/degas_tr_global_images_OS2.0.202.0.VNETRXM_20250626.0000.00_15.0_tr_73f683d703.tgz",
             "https://bn.d.miui.com/OS2.0.202.0.VNETRXM/degas_tr_global_images_OS2.0.202.0.VNETRXM_20250626.0000.00_15.0_tr_73f683d703.tgz"

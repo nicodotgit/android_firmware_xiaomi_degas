@@ -3,6 +3,20 @@
   "region": "eea",
   "builds": [
     {
+      "version": "OS4.0.2.0.XNEEUXM",
+      "build_date": "2026-11-14",
+      "android": "17.0",
+      "hyperos": "4.0",
+      "filename": "degas_eea_global_images_OS4.0.2.0.XNEEUXM_20261114.0000.00_17.0_eea_16b4547076.tgz",
+      "md5_prefix": "16b4547076",
+      "md5": "16b4547076e497617b825c720f31522d",
+      "sha256": "25493493b7012288f2d31f5894e225d52302ee7598b55e04954d7f957a22ee41",
+      "size_bytes": 8571380127,
+      "status": "released",
+      "release_tag": "OS4.0.2.0.XNEEUXM",
+      "released_at": "2026-12-11T12:37:01Z"
+    },
+    {
       "version": "OS3.0.306.0.WNEEUXM",
       "build_date": "2026-09-16",
       "android": "16.0",
@@ -136,11 +150,11 @@
       "filename": "degas_eea_global_images_OS2.0.207.0.VNEEUXM_20251010.0000.00_15.0_eea_45d24a9714.tgz",
       "md5_prefix": "45d24a9714",
       "md5": "45d24a9714abed9eec0589ba6c008e27",
-      "sha256": null,
+      "sha256": "86873d2eaef8fba27b32d16aaf83c8816b5acfe37e16c07ab661ac5816d65a6e",
       "size_bytes": 7925928513,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS2.0.207.0.VNEEUXM",
+      "released_at": "2026-12-11T12:51:27Z"
     },
     {
       "version": "OS2.0.206.0.VNEEUXM",
@@ -150,11 +164,11 @@
       "filename": "degas_eea_global_images_OS2.0.206.0.VNEEUXM_20250903.0000.00_15.0_eea_bedd50c74e.tgz",
       "md5_prefix": "bedd50c74e",
       "md5": "bedd50c74ee0b59e9942710413507e5f",
-      "sha256": null,
+      "sha256": "7920dc441966f988659b4ae07518f22359fc9370c29dd1a269b55686445e0ca5",
       "size_bytes": 7922496970,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS2.0.206.0.VNEEUXM",
+      "released_at": "2026-12-11T13:15:46Z"
     },
     {
       "version": "OS2.0.205.0.VNEEUXM",
@@ -164,11 +178,11 @@
       "filename": "degas_eea_global_images_OS2.0.205.0.VNEEUXM_20250813.0000.00_15.0_eea_f3e2ef6e53.tgz",
       "md5_prefix": "f3e2ef6e53",
       "md5": "f3e2ef6e530550566afbc2b2ef96002a",
-      "sha256": null,
+      "sha256": "8ccf32b747bc98ca8df0128caeb5f94c00a242237b3ad3c5497ffcb59e599e94",
       "size_bytes": 8029413660,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS2.0.205.0.VNEEUXM",
+      "released_at": "2026-12-11T13:41:13Z"
     },
     {
       "version": "OS2.0.204.0.VNEEUXM",
@@ -178,11 +192,11 @@
       "filename": "degas_eea_global_images_OS2.0.204.0.VNEEUXM_20250715.0000.00_15.0_eea_33673809da.tgz",
       "md5_prefix": "33673809da",
       "md5": "33673809daf691eebed0cb63bbb516ab",
-      "sha256": null,
+      "sha256": "8157659eb6736c47b3dba4eb2854335efd5f0c66997cd8b512ad685393dbbe7c",
       "size_bytes": 8023154919,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS2.0.204.0.VNEEUXM",
+      "released_at": "2026-12-11T14:13:57Z"
     },
     {
       "version": "OS2.0.203.0.VNEEUXM",
@@ -192,11 +206,11 @@
       "filename": "degas_eea_global_images_OS2.0.203.0.VNEEUXM_20250617.0000.00_15.0_eea_9c9bb0aa8b.tgz",
       "md5_prefix": "9c9bb0aa8b",
       "md5": "9c9bb0aa8b1676ad809e03d4bfb1c512",
-      "sha256": null,
+      "sha256": "e7856b38802851b5279cd61a631e2e4fbb9806d5c3fa812cb67d456ae9b9670e",
       "size_bytes": 8150752773,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS2.0.203.0.VNEEUXM",
+      "released_at": "2026-12-11T14:32:32Z"
     },
     {
       "version": "OS2.0.105.0.VNEEUXM",
