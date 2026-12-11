@@ -150,11 +150,11 @@
       "filename": "degas_id_global_images_OS2.0.201.0.VNEIDXM_20250619.0000.00_15.0_id_1b1ed7e873.tgz",
       "md5_prefix": "1b1ed7e873",
       "md5": "1b1ed7e873198f19c4b718263d375214",
-      "sha256": null,
+      "sha256": "3d4391ca209f4bf9664630e70d292e73df413e72bfef475ef6b72fbc8b00019b",
       "size_bytes": 7790087811,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS2.0.201.0.VNEIDXM",
+      "released_at": "2026-12-11T17:44:26Z"
     },
     {
       "version": "OS2.0.102.0.VNEIDXM",
@@ -164,11 +164,11 @@
       "filename": "degas_id_global_images_OS2.0.102.0.VNEIDXM_20250506.0000.00_15.0_id_6ef6c4c849.tgz",
       "md5_prefix": "6ef6c4c849",
       "md5": "6ef6c4c8490648a8ce95f3bd7211efc6",
-      "sha256": null,
+      "sha256": "0464f875b36740d3ddf8c87085e4290e94a6244f3b1c18ce11f41f6009600e9f",
       "size_bytes": 7774185065,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS2.0.102.0.VNEIDXM",
+      "released_at": "2026-12-11T18:16:55Z"
     },
     {
       "version": "OS2.0.101.0.VNEIDXM",
@@ -178,11 +178,11 @@
       "filename": "degas_id_global_images_OS2.0.101.0.VNEIDXM_20250326.0000.00_15.0_id_b1ed3c96a9.tgz",
       "md5_prefix": "b1ed3c96a9",
       "md5": "b1ed3c96a938540819fe9105d1a8d36d",
-      "sha256": null,
+      "sha256": "1c11e22ffcd468445b7baf70f3843770ca0a10d94e963f83e9542a907780b19d",
       "size_bytes": 7756952027,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS2.0.101.0.VNEIDXM",
+      "released_at": "2026-12-11T18:32:34Z"
     },
     {
       "version": "OS2.0.6.0.VNEIDXM",
@@ -192,11 +192,11 @@
       "filename": "degas_id_global_images_OS2.0.6.0.VNEIDXM_20250210.0000.00_15.0_id_fd54542849.tgz",
       "md5_prefix": "fd54542849",
       "md5": "fd545428495b6a9f26fdcf502c63a9c0",
-      "sha256": null,
+      "sha256": "2824b3ebb6afbf6ed2ef077e49ea5c1ca633bacb06c0dfec36b4fc9a6dafd178",
       "size_bytes": 7779228210,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS2.0.6.0.VNEIDXM",
+      "released_at": "2026-12-11T18:40:30Z"
     },
     {
       "version": "OS1.0.7.0.UNEIDXM",
@@ -206,11 +206,11 @@
       "filename": "degas_id_global_images_OS1.0.7.0.UNEIDXM_20241125.0000.00_14.0_id_962af24a5b.tgz",
       "md5_prefix": "962af24a5b",
       "md5": "962af24a5b8966f445e34b7916bf0eee",
-      "sha256": null,
+      "sha256": "ea9f592f2da898c98dce3afede9a4a16c57556f4dcc8b22bfdad8ff1bf1089ed",
       "size_bytes": 7176981894,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS1.0.7.0.UNEIDXM",
+      "released_at": "2026-12-11T19:43:46Z"
     },
     {
       "version": "OS1.0.5.0.UNEIDXM",

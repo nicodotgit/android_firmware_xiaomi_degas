@@ -164,11 +164,11 @@
       "filename": "degas_global_images_OS2.0.202.0.VNEMIXM_20250626.0000.00_15.0_global_bea07c0802.tgz",
       "md5_prefix": "bea07c0802",
       "md5": "bea07c0802259f74f61f42531e5b7e23",
-      "sha256": null,
+      "sha256": "2428b94749b851b8e259c9d9f32e6344e6e1d123727aa87fc826870ac095e0f3",
       "size_bytes": 8610279255,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS2.0.202.0.VNEMIXM",
+      "released_at": "2026-12-11T17:39:47Z"
     },
     {
       "version": "OS2.0.103.0.VNEMIXM",
@@ -178,11 +178,11 @@
       "filename": "degas_global_images_OS2.0.103.0.VNEMIXM_20250428.0000.00_15.0_global_513fde570d.tgz",
       "md5_prefix": "513fde570d",
       "md5": "513fde570df2d4d60cdc01cb8cd961e0",
-      "sha256": null,
+      "sha256": "70b0ea6818319c57cbb6e015ac0c17c1acf387f8ffdb0757d393519204109481",
       "size_bytes": 8727147626,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS2.0.103.0.VNEMIXM",
+      "released_at": "2026-12-11T17:40:44Z"
     },
     {
       "version": "OS2.0.102.0.VNEMIXM",
@@ -192,11 +192,11 @@
       "filename": "degas_global_images_OS2.0.102.0.VNEMIXM_20250326.0000.00_15.0_global_9f81a16493.tgz",
       "md5_prefix": "9f81a16493",
       "md5": "9f81a16493bed68805c21f021043e9b4",
-      "sha256": null,
+      "sha256": "8bba26baaa44a3a6851ef3201df9bc04f085afc230ba41123791d8d2f74a049b",
       "size_bytes": 8709663576,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS2.0.102.0.VNEMIXM",
+      "released_at": "2026-12-11T18:11:03Z"
     },
     {
       "version": "OS2.0.3.0.VNEMIXM",
@@ -206,11 +206,11 @@
       "filename": "degas_global_images_OS2.0.3.0.VNEMIXM_20250123.0000.00_15.0_global_36823a8468.tgz",
       "md5_prefix": "36823a8468",
       "md5": "36823a8468f9a809d0724dd34ea8f497",
-      "sha256": null,
+      "sha256": "36c1095fc285aee2b79b4e35f65ec4197f6e534aff4f50cbd0e80156d26cac4a",
       "size_bytes": 8679091262,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS2.0.3.0.VNEMIXM",
+      "released_at": "2026-12-11T19:01:28Z"
     },
     {
       "version": "OS2.0.2.0.VNEMIXM",
@@ -220,11 +220,11 @@
       "filename": "degas_global_images_OS2.0.2.0.VNEMIXM_20241219.0000.00_15.0_global_294e8195c3.tgz",
       "md5_prefix": "294e8195c3",
       "md5": "294e8195c3611d378e94251b3ab3dfbb",
-      "sha256": null,
+      "sha256": "ef3d9a3617a307ff08e31ec9c2749ce0b2d770bb34068943369fe21ee24df751",
       "size_bytes": 8184171442,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS2.0.2.0.VNEMIXM",
+      "released_at": "2026-12-11T19:18:22Z"
     },
     {
       "version": "OS1.0.8.0.UNEMIXM",
@@ -234,11 +234,11 @@
       "filename": "degas_global_images_OS1.0.8.0.UNEMIXM_20241115.0000.00_14.0_global_11b273fa9b.tgz",
       "md5_prefix": "11b273fa9b",
       "md5": "11b273fa9bf56646e9236369251dc102",
-      "sha256": null,
+      "sha256": "64b4add56241bfb14d3fd4f3d559ea1936b618b5236f8f08c9cc3533d493538d",
       "size_bytes": 7897492285,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS1.0.8.0.UNEMIXM",
+      "released_at": "2026-12-11T19:39:37Z"
     },
     {
       "version": "OS1.0.7.0.UNEMIXM",
@@ -248,11 +248,11 @@
       "filename": "degas_global_images_OS1.0.7.0.UNEMIXM_20241018.0000.00_14.0_global_0337322c8f.tgz",
       "md5_prefix": "0337322c8f",
       "md5": "0337322c8f63bd85a15531061c41547a",
-      "sha256": null,
+      "sha256": "8635062cd68c6b1341a9829e392d81949c14da937ed1ca54e2a8e0f3dd847d95",
       "size_bytes": 8177086193,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS1.0.7.0.UNEMIXM",
+      "released_at": "2026-12-11T19:51:52Z"
     },
     {
       "version": "OS1.0.6.0.UNEMIXM",

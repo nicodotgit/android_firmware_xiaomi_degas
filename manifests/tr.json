@@ -178,11 +178,11 @@
       "filename": "degas_tr_global_images_OS2.0.102.0.VNETRXM_20250506.0000.00_15.0_tr_2422b274f8.tgz",
       "md5_prefix": "2422b274f8",
       "md5": "2422b274f8e3edd4e549eb4966f4ce23",
-      "sha256": null,
+      "sha256": "9ff22febf441d5822ebf861ea35606c7b2547623c53a7812265cf19dd0bf19ff",
       "size_bytes": 7724775385,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS2.0.102.0.VNETRXM",
+      "released_at": "2026-12-11T17:59:31Z"
     },
     {
       "version": "OS2.0.101.0.VNETRXM",
@@ -192,11 +192,11 @@
       "filename": "degas_tr_global_images_OS2.0.101.0.VNETRXM_20250326.0000.00_15.0_tr_a43e442450.tgz",
       "md5_prefix": "a43e442450",
       "md5": "a43e442450a3cc4083958dad4022e6a1",
-      "sha256": null,
+      "sha256": "7db7867016d31a0b403c80c3bd938165043e2f48bca8908ffb81f0578f84340b",
       "size_bytes": 7785402288,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS2.0.101.0.VNETRXM",
+      "released_at": "2026-12-11T18:23:26Z"
     },
     {
       "version": "OS2.0.3.0.VNETRXM",
@@ -206,11 +206,11 @@
       "filename": "degas_tr_global_images_OS2.0.3.0.VNETRXM_20250123.0000.00_15.0_tr_e258ad7a0e.tgz",
       "md5_prefix": "e258ad7a0e",
       "md5": "e258ad7a0eab72c7ac28f2aedef756ce",
-      "sha256": null,
+      "sha256": "ca7ce1b522d94c779ffd807c74b3d114ef3d4e8ddac87603738689e3a6b9b577",
       "size_bytes": 7789958293,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS2.0.3.0.VNETRXM",
+      "released_at": "2026-12-11T18:55:19Z"
     },
     {
       "version": "OS2.0.2.0.VNETRXM",
@@ -220,11 +220,11 @@
       "filename": "degas_tr_global_images_OS2.0.2.0.VNETRXM_20250109.0000.00_15.0_tr_52e2ef0f63.tgz",
       "md5_prefix": "52e2ef0f63",
       "md5": "52e2ef0f6351f530fb9abdaf1e709b9a",
-      "sha256": null,
+      "sha256": "050adcfca82db3b81e5d996cf339e0e969e30d74839b820bc88c511a52f3963b",
       "size_bytes": 7761541283,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS2.0.2.0.VNETRXM",
+      "released_at": "2026-12-11T19:10:26Z"
     },
     {
       "version": "OS1.0.6.0.UNETRXM",
@@ -234,11 +234,11 @@
       "filename": "degas_tr_global_images_OS1.0.6.0.UNETRXM_20241125.0000.00_14.0_tr_f4b7dd390c.tgz",
       "md5_prefix": "f4b7dd390c",
       "md5": "f4b7dd390c4daabd4fae61c4c2a7a98a",
-      "sha256": null,
+      "sha256": "6a1d8853d6bf7ebec000a313b1a8925d987d9db1e93b28dcfe402ff63c07cb93",
       "size_bytes": 7025838625,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS1.0.6.0.UNETRXM",
+      "released_at": "2026-12-11T19:51:00Z"
     },
     {
       "version": "OS1.0.5.0.UNETRXM",

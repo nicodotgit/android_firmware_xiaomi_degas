@@ -164,11 +164,11 @@
       "filename": "degas_ru_global_images_OS2.0.102.0.VNERUXM_20250506.0000.00_15.0_ru_7917ed60d0.tgz",
       "md5_prefix": "7917ed60d0",
       "md5": "7917ed60d011999b8a339d09279b299a",
-      "sha256": null,
+      "sha256": "c2ab136a8657a1fed0c2baf951fa4ceccc8f2c7cb71dc87733c9bff8fdf0ac90",
       "size_bytes": 8472875176,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS2.0.102.0.VNERUXM",
+      "released_at": "2026-12-11T18:03:26Z"
     },
     {
       "version": "OS2.0.101.0.VNERUXM",
@@ -178,11 +178,11 @@
       "filename": "degas_ru_global_images_OS2.0.101.0.VNERUXM_20250326.0000.00_15.0_ru_fc19b64b6a.tgz",
       "md5_prefix": "fc19b64b6a",
       "md5": "fc19b64b6a6856e5e99b8c8185b5f4b7",
-      "sha256": null,
+      "sha256": "bdeba36ddae805328c69888c63a94420c774105f75e7d7381a2ee4b342ceb6a6",
       "size_bytes": 8455788676,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS2.0.101.0.VNERUXM",
+      "released_at": "2026-12-11T18:26:33Z"
     },
     {
       "version": "OS2.0.4.0.VNERUXM",
@@ -192,11 +192,11 @@
       "filename": "degas_ru_global_images_OS2.0.4.0.VNERUXM_20250210.0000.00_15.0_ru_29e2738713.tgz",
       "md5_prefix": "29e2738713",
       "md5": "29e27387134cfca99c8687f73309f30b",
-      "sha256": null,
+      "sha256": "162f029357ce7b55ecedf448f35c03514065ec8f9a8a8504a6aab50fe278f233",
       "size_bytes": 8455229423,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS2.0.4.0.VNERUXM",
+      "released_at": "2026-12-11T18:56:05Z"
     },
     {
       "version": "OS2.0.2.0.VNERUXM",
@@ -206,11 +206,11 @@
       "filename": "degas_ru_global_images_OS2.0.2.0.VNERUXM_20250113.0000.00_15.0_ru_85bba2fda1.tgz",
       "md5_prefix": "85bba2fda1",
       "md5": "85bba2fda195371bd084d148e922ef15",
-      "sha256": null,
+      "sha256": "a182816766f566c33f32e7badb84565e61d159434c7f1b70175356166564207f",
       "size_bytes": 8454476253,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS2.0.2.0.VNERUXM",
+      "released_at": "2026-12-11T19:13:31Z"
     },
     {
       "version": "OS1.0.6.0.UNERUXM",
@@ -220,11 +220,11 @@
       "filename": "degas_ru_global_images_OS1.0.6.0.UNERUXM_20241125.0000.00_14.0_ru_90086d6b72.tgz",
       "md5_prefix": "90086d6b72",
       "md5": "90086d6b72cabe77ad6e21e72f6005ee",
-      "sha256": null,
+      "sha256": "12cb82b6b6f9f871efb4ee4f9e86e59fa23dc63ccf3254f6263dec4ef0718735",
       "size_bytes": 7531988397,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS1.0.6.0.UNERUXM",
+      "released_at": "2026-12-11T19:58:06Z"
     },
     {
       "version": "OS1.0.3.0.UNERUXM",

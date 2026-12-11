@@ -178,11 +178,11 @@
       "filename": "degas_tw_global_images_OS2.0.102.0.VNETWXM_20250506.0000.00_15.0_tw_180577c179.tgz",
       "md5_prefix": "180577c179",
       "md5": "180577c17982fb815a00fa4936db3755",
-      "sha256": null,
+      "sha256": "ea15efbb57210f90b356a8e6373f2513de4564f832524a192840ec983561184e",
       "size_bytes": 7355505036,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS2.0.102.0.VNETWXM",
+      "released_at": "2026-12-11T17:57:42Z"
     },
     {
       "version": "OS2.0.101.0.VNETWXM",
@@ -192,11 +192,11 @@
       "filename": "degas_tw_global_images_OS2.0.101.0.VNETWXM_20250326.0000.00_15.0_tw_4062ce280b.tgz",
       "md5_prefix": "4062ce280b",
       "md5": "4062ce280b8150bdf2d988de720b8d0f",
-      "sha256": null,
+      "sha256": "71cb5facef0a403f4dda1d6af9a20f993b0730044ab3c42942683bf89fc9279c",
       "size_bytes": 7338486144,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS2.0.101.0.VNETWXM",
+      "released_at": "2026-12-11T18:16:17Z"
     },
     {
       "version": "OS2.0.2.0.VNETWXM",
@@ -206,11 +206,11 @@
       "filename": "degas_tw_global_images_OS2.0.2.0.VNETWXM_20250123.0000.00_15.0_tw_f7baca8673.tgz",
       "md5_prefix": "f7baca8673",
       "md5": "f7baca86739b4d9450e5f46e53bf312c",
-      "sha256": null,
+      "sha256": "28e51ff512ab1e387f36acd94f9767206c31001ef2445cd9b17cedbe56b1fd4a",
       "size_bytes": 7343820727,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS2.0.2.0.VNETWXM",
+      "released_at": "2026-12-11T19:01:45Z"
     },
     {
       "version": "OS2.0.1.0.VNETWXM",
@@ -220,11 +220,11 @@
       "filename": "degas_tw_global_images_OS2.0.1.0.VNETWXM_20250102.0000.00_15.0_tw_0997fbb1c1.tgz",
       "md5_prefix": "0997fbb1c1",
       "md5": "0997fbb1c154bdd62dc458d7503a12a7",
-      "sha256": null,
+      "sha256": "77a5eb1eccb93b63be7b7e3838930a2e83537b9ec1dd9374a0b9f06a3cc91e9c",
       "size_bytes": 7143995327,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS2.0.1.0.VNETWXM",
+      "released_at": "2026-12-11T19:25:07Z"
     },
     {
       "version": "OS1.0.6.0.UNETWXM",
@@ -234,11 +234,11 @@
       "filename": "degas_tw_global_images_OS1.0.6.0.UNETWXM_20241125.0000.00_14.0_tw_308bc18ccf.tgz",
       "md5_prefix": "308bc18ccf",
       "md5": "308bc18ccf8357581f1027c79242c22a",
-      "sha256": null,
+      "sha256": "42de172927476fbac50902cf63cc3e94024940da6d2560a0db43e7b07741d5c9",
       "size_bytes": 6781512729,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS1.0.6.0.UNETWXM",
+      "released_at": "2026-12-11T19:50:00Z"
     },
     {
       "version": "OS1.0.5.0.UNETWXM",

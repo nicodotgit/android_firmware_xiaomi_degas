@@ -220,11 +220,11 @@
       "filename": "degas_eea_global_images_OS2.0.105.0.VNEEUXM_20250418.0000.00_15.0_eea_c346f8cc87.tgz",
       "md5_prefix": "c346f8cc87",
       "md5": "c346f8cc8767e5506a5295c1ea590e4e",
-      "sha256": null,
+      "sha256": "8562bcb68236e70ac236035147461c2347a075172b091732cd52e7c7da4aed2d",
       "size_bytes": 8086061153,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS2.0.105.0.VNEEUXM",
+      "released_at": "2026-12-11T17:43:13Z"
     },
     {
       "version": "OS2.0.103.0.VNEEUXM",
@@ -234,11 +234,11 @@
       "filename": "degas_eea_global_images_OS2.0.103.0.VNEEUXM_20250313.0000.00_15.0_eea_3f5bf4f474.tgz",
       "md5_prefix": "3f5bf4f474",
       "md5": "3f5bf4f474be8bb57ef1faae8af560e3",
-      "sha256": null,
+      "sha256": "d8186212eb6c410aba81a49bd9875f9636ddbc5544a2df201d5822b64bdfc7f3",
       "size_bytes": 8078206076,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS2.0.103.0.VNEEUXM",
+      "released_at": "2026-12-11T17:56:27Z"
     },
     {
       "version": "OS2.0.5.0.VNEEUXM",
@@ -248,11 +248,11 @@
       "filename": "degas_eea_global_images_OS2.0.5.0.VNEEUXM_20250120.0000.00_15.0_eea_320d1f79a8.tgz",
       "md5_prefix": "320d1f79a8",
       "md5": "320d1f79a8045e365b1053dd7f346fac",
-      "sha256": null,
+      "sha256": "6f371e8a5b70ad89dad1052f558c8308f910cb7590481f3b4a1ba88094b8dd5a",
       "size_bytes": 8133890727,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS2.0.5.0.VNEEUXM",
+      "released_at": "2026-12-11T18:47:39Z"
     },
     {
       "version": "OS2.0.2.0.VNEEUXM",
@@ -262,11 +262,11 @@
       "filename": "degas_eea_global_images_OS2.0.2.0.VNEEUXM_20241127.0000.00_15.0_eea_efc0929e69.tgz",
       "md5_prefix": "efc0929e69",
       "md5": "efc0929e69e69425d4e76fe106aa6a63",
-      "sha256": null,
+      "sha256": "f40204a5edb9059b05eb91740882d45776015477c37433a2a61624c893d984da",
       "size_bytes": 7835114494,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS2.0.2.0.VNEEUXM",
+      "released_at": "2026-12-11T19:18:21Z"
     },
     {
       "version": "OS1.0.12.0.UNEEUXM",
@@ -275,12 +275,12 @@
       "hyperos": "1.0",
       "filename": "degas_eea_global_images_OS1.0.12.0.UNEEUXM_20241115.0000.00_14.0_eea_1ac4b87319.tgz",
       "md5_prefix": "1ac4b87319",
-      "md5": null,
-      "sha256": null,
+      "md5": "1ac4b8731979b5e557fd75b9ce9f45d4",
+      "sha256": "3c6376eba97cbbd4bd8d5798565c03c8b1baef92502b51cbb0ac75019dcfef4f",
       "size_bytes": 7465142023,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS1.0.12.0.UNEEUXM",
+      "released_at": "2026-12-11T19:28:19Z"
     },
     {
       "version": "OS1.0.11.0.UNEEUXM",
@@ -290,11 +290,11 @@
       "filename": "degas_eea_global_images_OS1.0.11.0.UNEEUXM_20241018.0000.00_14.0_eea_00f04d6ea0.tgz",
       "md5_prefix": "00f04d6ea0",
       "md5": "00f04d6ea048d1886601a900e0a5628b",
-      "sha256": null,
+      "sha256": "5d88c4b489424ca355b309c29d55cc4d989f5b38ba387f044f462e4f86c8bd1c",
       "size_bytes": 7741254775,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS1.0.11.0.UNEEUXM",
+      "released_at": "2026-12-11T19:38:00Z"
     },
     {
       "version": "OS1.0.10.0.UNEEUXM",
@@ -304,11 +304,11 @@
       "filename": "degas_eea_global_images_OS1.0.10.0.UNEEUXM_20240910.0000.00_14.0_eea_a19881c518.tgz",
       "md5_prefix": "a19881c518",
       "md5": "a19881c518775b1e5a92fca0008ce909",
-      "sha256": null,
+      "sha256": "a4e749c14b9062512a37daafe718fa0b4d3e1f9fbbf8a476823b093f8a15d6fd",
       "size_bytes": 7630669775,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS1.0.10.0.UNEEUXM",
+      "released_at": "2026-12-11T19:33:12Z"
     }
   ]
 }

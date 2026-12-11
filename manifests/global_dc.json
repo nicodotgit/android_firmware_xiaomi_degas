@@ -52,11 +52,11 @@
       "filename": "degas_dc_global_images_OS2.0.8.0.VNEMIDC_20250428.0000.00_15.0_global_dc_ff7a928061.tgz",
       "md5_prefix": "ff7a928061",
       "md5": "ff7a928061c359e90bcd542378d794c3",
-      "sha256": null,
+      "sha256": "65b0bc9b4e8a7eb89ac9674275975787cb26dc0b9b159d7bd67aa755f85ac26b",
       "size_bytes": 6822703158,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS2.0.8.0.VNEMIDC",
+      "released_at": "2026-12-11T18:36:30Z"
     },
     {
       "version": "OS2.0.5.0.VNEMIDC",
@@ -66,11 +66,11 @@
       "filename": "degas_dc_global_images_OS2.0.5.0.VNEMIDC_20250109.0000.00_15.0_global_dc_25289577d7.tgz",
       "md5_prefix": "25289577d7",
       "md5": "25289577d701899cad526196b549415a",
-      "sha256": null,
+      "sha256": "9a086fb80174d815e5632aab632c99d621f7bb8a0094e19dd87de76180a0ed7d",
       "size_bytes": 6820413769,
-      "status": "pending",
-      "release_tag": null,
-      "released_at": null
+      "status": "released",
+      "release_tag": "OS2.0.5.0.VNEMIDC",
+      "released_at": "2026-12-11T18:43:47Z"
     },
     {
       "version": "OS1.0.6.0.UNEMIDC",
